@@ -469,6 +469,7 @@
     "header": { "skip": "本文へ移動", "mainNav": "メインナビゲーション", "mobileNav": "モバイルナビゲーション", "consult": "カウンセリング予約", "phone": "電話相談", "openMenu": "メニューを開く", "closeMenu": "メニューを閉じる", "language": "言語を選択", "languages": { "ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語" } },
     "footer": { "menu": "メニュー", "service": "診療案内", "contact": "お問い合わせ", "location": "アクセス", "faq": "よくある質問", "privacy": "個人情報保護方針", "terms": "利用規約", "disclaimer": "本サイトの医療情報は一般的なご案内であり、診断や治療に代わるものではありません。施術結果や副作用には個人差があるため、必ず資格を持つ専門医にご相談ください。" },
     "mobileCta": { "phone": "電話相談", "directions": "アクセス", "consult": "相談予約" },
+    "inquiryBar": { "regionLabel": "簡単カウンセリングバー", "dismissLabel": "相談バーを閉じる" },
     "quickInquiry": { "dialogLabel": "簡単カウンセリング予約", "kicker": "Quick Inquiry", "title": "簡単カウンセリング予約", "closeLabel": "相談パネルを閉じる", "name": "お名前", "namePlaceholder": "お名前を入力してください", "phone": "電話番号", "category": "ご希望の施術", "categoryEmpty": "まだ決めていません", "method": "ご希望の連絡方法", "methods": ["電話", "KakaoTalk", "来院相談"], "message": "ご相談内容", "optional": "任意", "messagePlaceholder": "気になる点を簡単にご記入ください", "consent": "カウンセリングのための個人情報の収集・利用に同意します。", "consentDetail": "収集項目と保管期間は正式な方針でご案内します。", "details": "詳しく見る" },
     "services": { "tabLabel": "施術カテゴリー", "concerns": "よくあるお悩み", "detailsSuffix": "詳しく見る", "imageSuffix": "イメージ" },
     "marquee": { "imageSuffix": "カテゴリー画像", "reduced": "自動スクロール停止中（視差効果を軽減）", "pause": "自動スクロールを停止", "play": "自動スクロールを再開" },

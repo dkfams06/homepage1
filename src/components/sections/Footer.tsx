@@ -21,7 +21,7 @@ export function Footer({
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-line bg-bg pt-16 pb-28 md:pt-20 md:pb-14">
+    <footer className="border-t border-line bg-bg pt-16 pb-28 md:pt-20 md:pb-[calc(var(--inquiry-bar-h,0px)+3.5rem)]">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,2fr)] lg:gap-20">
           <div className="flex flex-col gap-5">

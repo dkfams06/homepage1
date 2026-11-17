@@ -14,7 +14,7 @@ export function FloatingContact({ content }: { content: Dictionary["contact"] })
     return () => window.removeEventListener("scroll", update);
   }, []);
   return (
-    <aside aria-label={content.floatingLabel} className="fixed right-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-20 flex flex-col items-center gap-2 md:right-5 md:bottom-6">
+    <aside aria-label={content.floatingLabel} className="fixed right-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-20 flex flex-col items-center gap-2 md:right-5 md:bottom-[calc(var(--inquiry-bar-h,0px)+1.5rem)]">
       <ContactChannels content={content} vertical />
       {showTop && (
         <button type="button" aria-label={content.backToTop} title={content.backToTop}

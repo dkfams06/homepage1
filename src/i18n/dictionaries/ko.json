@@ -469,6 +469,7 @@
     "header": { "skip": "본문으로 건너뛰기", "mainNav": "주요 메뉴", "mobileNav": "모바일 메뉴", "consult": "상담 신청", "phone": "전화 문의", "openMenu": "메뉴 열기", "closeMenu": "메뉴 닫기", "language": "언어 선택", "languages": { "ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語" } },
     "footer": { "menu": "Menu", "service": "Service", "contact": "Contact", "location": "오시는 길", "faq": "자주 묻는 질문", "privacy": "개인정보처리방침", "terms": "이용약관", "disclaimer": "본 사이트의 의료 정보는 일반적인 안내이며 진단이나 처방을 대신하지 않습니다. 시술 결과와 부작용은 개인에 따라 다를 수 있으므로 반드시 전문의와 상담하시기 바랍니다." },
     "mobileCta": { "phone": "전화 상담", "directions": "길찾기", "consult": "상담 신청" },
+    "inquiryBar": { "regionLabel": "하단 빠른 상담 바", "dismissLabel": "상담 바 닫기" },
     "quickInquiry": { "dialogLabel": "빠른 상담 신청", "kicker": "Quick Inquiry", "title": "빠른 상담 신청", "closeLabel": "상담 패널 닫기", "name": "이름", "namePlaceholder": "성함을 입력해 주세요", "phone": "연락처", "category": "관심 시술", "categoryEmpty": "아직 정하지 않았어요", "method": "상담 방식", "methods": ["전화 상담", "카카오톡 상담", "내원 상담"], "message": "간단한 문의 내용", "optional": "선택", "messagePlaceholder": "고민하시는 부분을 자유롭게 적어 주세요", "consent": "상담을 위한 개인정보 수집 및 이용에 동의합니다.", "consentDetail": "수집 항목과 보유 기간은 정식 정책 확정 후 안내합니다.", "details": "자세히 보기" },
     "services": { "tabLabel": "시술 카테고리", "concerns": "관련 고민", "detailsSuffix": "자세히 보기", "imageSuffix": "대표 이미지" },
     "marquee": { "imageSuffix": "카테고리 이미지", "reduced": "자동 이동 꺼짐 (모션 감소 설정)", "pause": "자동 이동 멈춤", "play": "자동 이동 재생" },

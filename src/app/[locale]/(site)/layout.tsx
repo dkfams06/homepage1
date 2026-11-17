@@ -5,6 +5,7 @@ import { QuickInquiry } from "@/components/QuickInquiry";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
 import { MobileCtaBar } from "@/components/MobileCtaBar";
+import { InquiryBar } from "@/components/InquiryBar";
 import { FloatingContact } from "@/components/FloatingContact";
 
 export default async function PublicLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
@@ -22,6 +23,13 @@ export default async function PublicLayout({ children, params }: { children: Rea
           ui={dictionary.ui.footer}
         />
         <MobileCtaBar site={dictionary.site} ui={dictionary.ui.mobileCta} />
+        <InquiryBar
+          locale={locale}
+          availability={dictionary.inquiryAvailability}
+          categories={dictionary.categories}
+          quick={dictionary.ui.quickInquiry}
+          ui={dictionary.ui.inquiryBar}
+        />
         <FloatingContact content={dictionary.contact} />
         <QuickInquiry
           locale={locale}

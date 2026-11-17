@@ -47,6 +47,45 @@ for (const locale of ["ko", "en", "zh", "ja"] as const) {
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(d.legal.privacy.title);
   });
 
+  test(`${locale}: desktop inquiry bar stays honest, opens the panel, and can be dismissed`, async ({ page, isMobile }) => {
+    await page.goto(`/${locale}`);
+    const bar = page.getByRole("complementary", { name: d.ui.inquiryBar.regionLabel });
+    // Mobile keeps the existing three-way CTA bar instead.
+    if (isMobile) {
+      await expect(bar).toBeHidden();
+      return;
+    }
+    await expect(bar).toBeVisible();
+    await expect(bar.getByText(d.inquiryAvailability.title, { exact: true })).toBeVisible();
+    await expect(bar.locator('input[name="name"]')).toBeDisabled();
+    await expect(bar.locator('input[name="consent"]')).toBeDisabled();
+    expect(await bar.locator('button[type="submit"]').count()).toBe(0);
+
+    const open = bar.getByRole("button", { name: d.inquiryAvailability.alternativeTitle, exact: true });
+    await open.click();
+    const dialog = page.getByRole("dialog", { name: d.ui.quickInquiry.dialogLabel });
+    await expect(dialog).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(open).toBeFocused();
+
+    // The floating channels sit above the bar, never underneath it.
+    const floating = await page.getByRole("complementary", { name: d.contact.floatingLabel }).boundingBox();
+    const barBox = await bar.boundingBox();
+    expect(floating!.y + floating!.height).toBeLessThanOrEqual(barBox!.y);
+
+    await bar.getByRole("button", { name: d.ui.inquiryBar.dismissLabel, exact: true }).click();
+    await expect(bar).toHaveCount(0);
+    await page.reload();
+    await expect(bar).toHaveCount(0);
+
+    // The inquiry page is the form itself, so the bar is not repeated there.
+    await page.evaluate(() => sessionStorage.clear());
+    await page.goto(`/${locale}/inquire`);
+    await expect(bar).toHaveCount(0);
+    await page.goto(`/${locale}/about`);
+    await expect(bar).toBeVisible();
+  });
+
   test(`${locale}: navigation stays localized and contact is merged`, async ({ page, isMobile }) => {
     await page.goto(`/${locale}/about`);
     if (isMobile) await page.locator('button[aria-controls="mobile-menu"]').click();

@@ -469,6 +469,7 @@
     "header": { "skip": "跳至主要内容", "mainNav": "主导航", "mobileNav": "移动端导航", "consult": "申请咨询", "phone": "电话咨询", "openMenu": "打开菜单", "closeMenu": "关闭菜单", "language": "选择语言", "languages": { "ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語" } },
     "footer": { "menu": "菜单", "service": "诊疗项目", "contact": "联系方式", "location": "来院路线", "faq": "常见问题", "privacy": "个人信息处理方针", "terms": "使用条款", "disclaimer": "本网站的医疗信息仅供一般参考，不能替代诊断或治疗。治疗效果及副作用因个人情况而异，请务必咨询具备资质的专科医生。" },
     "mobileCta": { "phone": "电话咨询", "directions": "路线导航", "consult": "申请咨询" },
+    "inquiryBar": { "regionLabel": "底部快速咨询栏", "dismissLabel": "关闭咨询栏" },
     "quickInquiry": { "dialogLabel": "快速咨询申请", "kicker": "Quick Inquiry", "title": "申请快速咨询", "closeLabel": "关闭咨询面板", "name": "姓名", "namePlaceholder": "请输入姓名", "phone": "联系电话", "category": "感兴趣的项目", "categoryEmpty": "尚未决定", "method": "希望的咨询方式", "methods": ["电话咨询", "KakaoTalk咨询", "到院咨询"], "message": "咨询内容", "optional": "选填", "messagePlaceholder": "请简单描述您希望咨询的问题", "consent": "我同意为咨询目的收集及使用个人信息。", "consentDetail": "收集项目及保存期限将在正式政策中公布。", "details": "查看详情" },
     "services": { "tabLabel": "诊疗项目分类", "concerns": "常见困扰", "detailsSuffix": "了解详情", "imageSuffix": "代表图片" },
     "marquee": { "imageSuffix": "分类图片", "reduced": "自动滚动已关闭（减少动态效果）", "pause": "暂停自动滚动", "play": "继续自动滚动" },
