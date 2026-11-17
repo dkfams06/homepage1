@@ -24,11 +24,9 @@ Maintain at least WCAG AA contrast. Known anchors: ink on background is about 14
 
 ## Typography
 
-- Use Cormorant Garamond for restrained English display text.
-- Use Noto Serif KR for Korean editorial headings.
-- Use Noto Sans KR for body text and controls.
-- Use Noto Serif SC and Noto Sans SC for Simplified Chinese.
-- Use Noto Serif JP and Noto Sans JP for Japanese.
+- Use the fonts most Korean plastic surgery sites use (compared across Onlif, Banobagi, ID, JK, Lavian, AB): Noto Sans KR for Korean headings and body text, and Montserrat for restrained English display text (kickers, logo, labels).
+- Use Noto Sans SC for Simplified Chinese and Noto Sans JP for Japanese, for both headings and body text.
+- Do not reintroduce serif or decorative display fonts without a deliberate design decision.
 - Keep headings short with generous line height. Limit paragraph measure to roughly 44–52 characters where practical.
 - Allow English, Simplified Chinese, and Japanese translations to render without clipping, fixed-height text boxes, or fragile forced line breaks.
 
