@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { FiPlus, FiRefreshCw, FiSearch } from "react-icons/fi";
+import { FiPlus, FiRefreshCw, FiSearch } from "@/components/ui/icons";
 import { adminRepository } from "@/lib/admin/repository";
 import { statuses, type Entity, type Filters, type Resource } from "@/lib/admin/types";
 import { adminKeys, useAdmin, useAdminDatabase, useAdminRefresh } from "./AdminProvider";

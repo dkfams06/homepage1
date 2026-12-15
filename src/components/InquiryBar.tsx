@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { openQuickInquiry } from "@/components/QuickInquiry";
 import { ctaClass } from "@/components/ui/Button";
 import { Checkbox, Select, TextField } from "@/components/ui/Form";
+import { FiX, iconSize } from "@/components/ui/icons";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { localizeHref, type Locale } from "@/i18n/config";
 
@@ -137,9 +138,9 @@ export function InquiryBar({
           onClick={dismiss}
           aria-label={ui.dismissLabel}
           title={ui.dismissLabel}
-          className="-mr-3 flex size-12 shrink-0 items-center justify-center text-title3 text-ink-muted transition-colors hover:text-ink lg:mt-6"
+          className="-mr-3 flex size-12 shrink-0 items-center justify-center text-ink-muted transition-colors hover:text-ink lg:mt-6"
         >
-          &times;
+          <FiX size={iconSize.lg} aria-hidden="true" />
         </button>
       </form>
     </aside>

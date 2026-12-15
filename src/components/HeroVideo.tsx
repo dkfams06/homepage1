@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { FaPause, FaPlay } from "react-icons/fa";
+import { FiPause, FiPlay, iconSize } from "@/components/ui/icons";
 import type { Dictionary } from "@/i18n/dictionaries";
 
 export function HeroVideo({ content }: { content: Dictionary["home"]["hero"]["video"] }) {
@@ -49,7 +49,7 @@ export function HeroVideo({ content }: { content: Dictionary["home"]["hero"]["vi
         }}
         className="absolute top-24 right-6 z-10 flex min-h-11 items-center gap-2 rounded-full border border-white/40 bg-ink/60 px-4 text-caption1 text-white transition-colors hover:bg-ink/80 md:top-28 md:right-10"
       >
-        {playing ? <FaPause size={10} aria-hidden="true" /> : <FaPlay size={10} aria-hidden="true" />}
+        {playing ? <FiPause size={iconSize.sm} aria-hidden="true" /> : <FiPlay size={iconSize.sm} aria-hidden="true" />}
         {playing ? content.pause : content.play}
       </button>
     </>

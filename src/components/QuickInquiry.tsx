@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { InquiryAlternatives } from "@/components/InquiryAlternatives";
 import { ctaClass } from "@/components/ui/Button";
 import { Checkbox, ChoiceChips, Select, TextArea, TextField } from "@/components/ui/Form";
+import { FiX, iconSize } from "@/components/ui/icons";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { localizeHref, type Locale } from "@/i18n/config";
 
@@ -117,9 +118,9 @@ export function QuickInquiry({
             type="button"
             onClick={close}
             aria-label={ui.closeLabel}
-            className="-mr-2 -mt-1 p-2 text-title3 text-ink-muted transition-colors hover:text-ink"
+            className="-mr-2 -mt-1 p-2 text-ink-muted transition-colors hover:text-ink"
           >
-            &times;
+            <FiX size={iconSize.lg} aria-hidden="true" />
           </button>
         </div>
 

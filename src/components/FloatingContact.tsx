@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { FaChevronUp } from "react-icons/fa";
+import { FiChevronUp, iconSize } from "@/components/ui/icons";
 import { ContactChannels } from "./ContactChannels";
 import type { Dictionary } from "@/i18n/dictionaries";
 
@@ -23,7 +23,7 @@ export function FloatingContact({ content }: { content: Dictionary["contact"] })
             window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
             document.getElementById("main")?.focus({ preventScroll: true });
           }}>
-          <FaChevronUp size={15} aria-hidden="true" />
+          <FiChevronUp size={iconSize.md} aria-hidden="true" />
         </button>
       )}
     </aside>

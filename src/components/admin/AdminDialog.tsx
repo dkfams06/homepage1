@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useId, useRef, type ReactNode } from "react";
-import { FiX } from "react-icons/fi";
+import { FiX } from "@/components/ui/icons";
 import { useAdmin } from "./AdminProvider";
 
 export function AdminDialog({ title, onClose, children, busy = false }: { title: string; onClose: () => void; children: ReactNode; busy?: boolean }) {

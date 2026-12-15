@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { FaChevronDown } from "react-icons/fa";
+import { FiChevronDown, iconSize } from "@/components/ui/icons";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 
@@ -29,7 +29,7 @@ export function HomeNavigation({ locale, content, solid = true, mobile = false, 
           {content.subLabel}
         </Link>
         <button ref={toggle} type="button" aria-label={content.toggle} aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className={`flex min-h-11 min-w-8 items-center justify-center ${solid ? "text-ink" : "text-white"}`}>
-          <FaChevronDown size={10} aria-hidden="true" className={`transition-transform ${open ? "rotate-180" : ""}`} />
+          <FiChevronDown size={iconSize.sm} aria-hidden="true" className={`transition-transform ${open ? "rotate-180" : ""}`} />
         </button>
       </div>
       <div id={id} hidden={!open} className={mobile ? "grid grid-cols-2 gap-1 pb-5" : "absolute top-full left-0 grid max-h-[calc(100dvh-100px)] w-72 grid-cols-1 overflow-y-auto border border-line bg-bg p-3 text-ink shadow-sm"}>

@@ -1,9 +1,8 @@
-import { FaWhatsapp, FaInstagram, FaPhoneAlt } from "react-icons/fa";
-import { SiKakaotalk, SiNaver } from "react-icons/si";
+import { FiPhone, SiInstagram, SiKakaotalk, SiNaver, SiWhatsapp, iconSize } from "@/components/ui/icons";
 import { contactDetails } from "@/content/contact";
 import type { Dictionary } from "@/i18n/dictionaries";
 
-const icons = { whatsapp: FaWhatsapp, kakao: SiKakaotalk, instagram: FaInstagram, naver: SiNaver, phone: FaPhoneAlt };
+const icons = { whatsapp: SiWhatsapp, kakao: SiKakaotalk, instagram: SiInstagram, naver: SiNaver, phone: FiPhone };
 
 /** Shows confirmed channels only; renders nothing when none is confirmed. */
 export function ContactChannels({ content, vertical = false }: { content: Dictionary["contact"]; vertical?: boolean }) {
@@ -19,7 +18,7 @@ export function ContactChannels({ content, vertical = false }: { content: Dictio
         return (
           <a key={key} href={href} aria-label={label} title={label} className={className}
             target={href.startsWith("https://") ? "_blank" : undefined} rel={href.startsWith("https://") ? "noopener noreferrer" : undefined}>
-            <Icon size={18} aria-hidden="true" />
+            <Icon size={iconSize.md} aria-hidden="true" />
           </a>
         );
       })}

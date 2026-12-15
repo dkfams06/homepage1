@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
-import { FiArrowUpRight, FiX } from "react-icons/fi";
+import { FiArrowUpRight, FiX, iconSize } from "@/components/ui/icons";
 
 export function DoctorProfileDialog({ name, detailsLabel, closeLabel, card, children }: {
   name: string;
@@ -36,7 +36,7 @@ export function DoctorProfileDialog({ name, detailsLabel, closeLabel, card, chil
         className="group block w-full text-left">
         {card}
         <span className="mt-6 flex items-center justify-between border-t border-line pt-5 text-label1 text-brand">
-          {detailsLabel}<FiArrowUpRight size={20} aria-hidden="true" />
+          {detailsLabel}<FiArrowUpRight size={iconSize.md} aria-hidden="true" />
         </span>
       </button>
       <dialog ref={dialog} id={id} aria-label={name}
@@ -52,7 +52,7 @@ export function DoctorProfileDialog({ name, detailsLabel, closeLabel, card, chil
         <div className="sticky top-0 z-10 flex justify-end bg-bg px-4 py-3">
           <button type="button" autoFocus onClick={() => setOpen(false)} aria-label={closeLabel}
             className="flex size-11 items-center justify-center rounded-full border border-line bg-bg hover:text-brand">
-            <FiX size={22} aria-hidden="true" />
+            <FiX size={iconSize.lg} aria-hidden="true" />
           </button>
         </div>
         <div className="p-6 pt-2 md:p-12 md:pt-4">

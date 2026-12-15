@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { FiArrowUpRight, FiUsers, FiLayers, FiFileText, FiMessageSquare } from "react-icons/fi";
+import { FiArrowUpRight, FiUsers, FiLayers, FiFileText, FiMessageSquare } from "@/components/ui/icons";
 import { resources } from "@/lib/admin/types";
 import { useAdmin, useAdminDatabase } from "./AdminProvider";
 import { buttonClass } from "./RecordEditor";

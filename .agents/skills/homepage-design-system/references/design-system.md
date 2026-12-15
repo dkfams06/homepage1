@@ -119,6 +119,14 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 - 안내·완료 메시지: `border-l-2 border-brand bg-bg-alt p-4 text-label1-reading`, `role="status"`.
 - 칩(전문 분야, 고민 항목): `border border-line-strong/60 px-3 py-1.5 text-caption1`(작게) 또는 `px-4 py-2 text-label1`(상세 페이지), `text-ink-muted`, 라운드 없음.
 
+### 아이콘
+
+- 아이콘은 `ui/icons.ts`에서만 가져온다. 다른 파일에서 `react-icons`를 직접 import하면 lint 오류가 난다.
+- 화면 아이콘은 Feather(`Fi*`) 한 세트만 쓴다. 닫기, 화살표, 재생·정지, 전화 등.
+- 서비스 로고(카카오톡, 네이버, 인스타그램, WhatsApp)만 Simple Icons(`Si*`)를 쓴다. 공식 모양을 바꾸지 않는다.
+- 크기는 `iconSize.sm`(16) · `md`(20) · `lg`(24)만 쓴다. 아이콘만 있는 버튼은 `aria-label`을 달고 아이콘에는 `aria-hidden`을 준다.
+- `×`, `→` 같은 글자를 아이콘 대신 쓰지 않는다. 필요한 아이콘이 없으면 Feather에서 골라 `ui/icons.ts`에 추가한다.
+
 ### 카드와 이미지
 
 - 카드 그리드: 바깥 `border border-line bg-line`, 칸 사이 `gap-px`로 1px 선을 만든다(`Differences`). 카드 하나는 `bg-bg` 또는 `bg-surface`, 그림자 없음.
@@ -188,7 +196,6 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 - 입력창: 관리자 화면(`admin/RecordEditor`, `AdminList`)은 아직 `ui/Form.tsx`가 아니라 자체 `inputClass`를 쓴다.
 - 그림자: 홈 내비게이션 드롭다운은 `shadow-sm`, 헤더 드롭다운은 `shadow-lg`다. 2단계 기준(`shadow-lg`)으로 맞춰야 한다. 의료진 프로필 다이얼로그는 그림자가 없고 뒤 배경이 `bg-ink/50`이라 3단계 기준과 다르다.
 - 임의 px 값: `max-w-[1280px]`, `max-w-[440px]`, `max-w-[1100px]`, `w-[280px]` 등 폭 값이 클래스에 직접 적혀 있다.
-- 아이콘: `react-icons`의 Feather(`fi`), Font Awesome(`fa`), Simple Icons(`si`) 세 세트가 섞여 있다. 하나로 정하지 않았다.
 
 ## Review checklist
 

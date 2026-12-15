@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import type { ReactNode } from "react";
-import { FiGrid, FiUsers, FiLayers, FiFileText, FiMessageSquare, FiArrowUpRight } from "react-icons/fi";
+import { FiGrid, FiUsers, FiLayers, FiFileText, FiMessageSquare, FiArrowUpRight } from "@/components/ui/icons";
 import { locales, switchLocalePath } from "@/i18n/config";
 import { useAdmin } from "./AdminProvider";
 
