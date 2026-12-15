@@ -62,14 +62,72 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 | `text-caption1` | 0.75rem (12) | 1rem | 0.0252em | 안내문, 메타 |
 | `text-caption2` | 0.6875rem (11) | 0.875rem | 0.0311em | 법적 고지 |
 
-## Layout and components
+## Layout
 
 - 최대 콘텐츠 폭 1280px, 좌우 여백은 반응형으로 넉넉하게.
 - `bg`와 `bg-alt`를 번갈아 섹션 리듬을 만든다. 장식용 배경 이미지나 그라데이션은 쓰지 않는다.
 - 섹션 제목 위에 영문 키커를 두지 않는다. 섹션은 H2 제목과 짧은 설명으로 시작한다.
-- 버튼 위계: `primary`(brand 채움) > `secondary`(테두리) > `quiet`(밑줄 링크). primary는 한 섹션에 하나.
-- 카드는 테두리(`border-line`)로 구분하고 그림자는 쓰지 않는다. 다이얼로그·플로팅 버튼처럼 실제로 겹쳐 뜨는 요소만 그림자를 허용한다.
 - 목록에 장식용 번호(01, 02)를 붙이지 않는다. 순서가 의미 있는 절차(Process)에만 숫자를 쓴다.
+
+## Components
+
+부품마다 쓰는 토큰 조합이다. 새 화면을 만들 때 조합을 새로 짜지 말고 이 표의 부품을 가져다 쓴다. 표에 없는 부품이 필요하면 `src/components/ui`에 만들고 이 표에 한 줄 추가한다.
+
+### 레이아웃 부품
+
+| 부품 | 파일 | 조합 |
+| --- | --- | --- |
+| `Container` | `ui/Section.tsx` | 최대 폭 1280, 좌우 `px-6` → `md:px-10` |
+| `Section` | `ui/Section.tsx` | `tone`: `base`(`bg-bg`) · `alt`(`bg-bg-alt`) · `surface`(`bg-surface`), 상하 `py-20` → `md:py-28` → `lg:py-32` |
+| `SectionHeading` | `ui/Section.tsx` | H2 `text-title2` → `sm:text-display3` → `md:text-display2`, 700. 설명 `text-body2-reading text-ink-muted`, 최대 46자 폭 |
+| `PageHero` | `ui/PageHero.tsx` | 배경 `bg-bg-alt`. H1 `text-display3` → `sm:text-display2` → `lg:text-display1`, 700. 설명 `text-body2-reading` → `md:text-body1-reading`, `text-ink-muted` |
+
+### 버튼
+
+`CtaLink`(링크)와 `InquiryButton`(상담 패널 열기)은 같은 `ctaClass(variant)`를 쓴다. 파일: `ui/Button.tsx`, `ui/InquiryButton.tsx`.
+
+| variant | 조합 | 쓰는 곳 |
+| --- | --- | --- |
+| `primary` | `bg-brand` 채움, 글자 흰색 `text-label1`, 안쪽 여백 `px-7 py-3.5`, hover `bg-brand-strong`, 라운드 없음 | 섹션에서 가장 중요한 동작 하나 |
+| `secondary` | 테두리 `border-ink/25`, 글자 `text-ink text-label1`, hover 테두리 `ink/60` + 배경 `ink/5` | primary 옆 대안 동작 |
+| `quiet` | 밑줄 `border-b border-brand/40`, 글자 `text-brand text-label1` | 본문 안 이동 링크, "더 보기" |
+
+- 원형 아이콘 버튼: `size-11`(44px 터치 영역), `rounded-full`, `border border-line bg-bg`. 플로팅 상담 버튼만 `bg-brand text-white`.
+- 아이콘만 있는 버튼은 반드시 `aria-label`을 사전 문구로 단다.
+
+### 입력과 상태
+
+| 부품 | 조합 |
+| --- | --- |
+| 입력창·선택창 | 높이 `h-12`, `border border-line bg-bg`, 글자 `text-label1 text-ink`, placeholder `text-ink-muted/60`, focus 시 `border-brand`, 라운드 없음 |
+| 라벨 | `text-label2 text-ink-muted`, 입력창 위 `gap-2`. 선택 항목은 라벨 뒤에 "(선택)"을 붙인다. placeholder를 라벨 대신 쓰지 않는다 |
+| 안내·완료 메시지 | `border-l-2 border-brand bg-bg-alt p-4 text-label1-reading`, `role="status"` |
+| 칩(전문 분야, 고민 항목) | `border border-line-strong/60 px-3 py-1.5 text-caption1`(작게) 또는 `px-4 py-2 text-label1`(상세 페이지), `text-ink-muted`, 라운드 없음 |
+
+### 카드와 이미지
+
+- 카드 그리드: 바깥 `border border-line bg-line`, 칸 사이 `gap-px`로 1px 선을 만든다(`Differences`). 카드 하나는 `bg-bg` 또는 `bg-surface`, 그림자 없음.
+- 이미지: `ImageFrame`·`AssetImage`만 쓴다. 비율을 지정하고 `object-cover`, 빈 상태 배경은 `bg-bg-alt`. 라운드 없음.
+
+## Elevation & Shapes
+
+### 높이 단계
+
+| 단계 | 요소 | 처리 |
+| --- | --- | --- |
+| 0 평면 | 섹션, 카드, 이미지, 칩 | 그림자 없음. `border-line`으로 구분 |
+| 1 고정 바 | 하단 상담 바(`InquiryBar`, `MobileCtaBar`) | 그림자 없음. `border-t border-line bg-bg/95 backdrop-blur-sm`, `z-20`·`z-30` |
+| 2 펼침 메뉴 | 헤더 드롭다운 | `border border-line bg-surface shadow-lg` |
+| 3 패널·다이얼로그 | 빠른 상담 패널, 의료진 프로필, 관리자 다이얼로그 | `shadow-xl` 이상, 뒤 배경 `bg-ink/40`, `z-50` |
+
+- 예외: 전후 비교 슬라이더 손잡이는 사진 위에서 보여야 하므로 `shadow-md`·`shadow-lg`를 쓴다.
+- 이 표에 없는 곳에 그림자를 넣지 않는다. 카드를 띄워 보이게 하려는 그림자는 장식이다.
+
+### 라운드
+
+- 공개 사이트는 직각이 기본이다. 버튼, 입력창, 카드, 칩, 이미지에 라운드를 주지 않는다.
+- `rounded-full`은 원형 아이콘 버튼, 히어로 영상 정지 버튼 같은 알약형 컨트롤, 상태 배지에만 쓴다.
+- 관리자 화면(`/admin`)은 도구 화면이라 별도 기준을 쓴다: 입력·버튼 `rounded-lg`, 카드·다이얼로그 `rounded-xl`. 이 기준을 공개 사이트로 가져오지 않는다.
 
 ## Motion
 
@@ -91,6 +149,31 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 - 메타데이터, 내비게이션, 폼 라벨, 검증·상태 문구, 접근성 라벨, 이미지 alt, 내부 URL을 모두 현지화한다.
 - 언어별로 날짜, 숫자, 연락처 표기를 맞춘다.
 - 텍스트가 130% 늘어나도 잘리지 않는지 확인한다.
+
+## Iteration guide
+
+에이전트가 화면을 고칠 때 따르는 순서다.
+
+1. `src/components/ui`와 위 Components 표에서 쓸 부품을 먼저 찾는다. 없으면 `ui`에 토큰만 써서 만들고 표에 추가한다.
+2. 섹션을 추가할 때는 배경 단계(`base`, `alt`, `surface`)부터 정한다. 바로 앞 섹션과 같은 톤을 이어 붙이지 않는다.
+3. 그다음 `SectionHeading`(제목과 설명), 내용, 동작 순서로 채운다. primary 버튼은 그 섹션에 하나만 둔다.
+4. 한 번에 부품 하나씩 고친다. 여러 부품을 한꺼번에 바꾸면 무엇이 화면을 깨뜨렸는지 찾기 어렵다.
+5. 토큰 값을 바꾸면 `src/app/globals.css`와 이 문서의 표를 같은 변경에서 함께 고친다.
+6. 화면은 데스크톱(1280 이상)과 모바일(375), `ko`와 가장 긴 언어(`en`), 중국어 글꼴(`zh`)에서 확인한다.
+7. Known gaps에 적힌 패턴은 본보기로 삼지 않는다. 해결한 항목은 그 변경에서 이 목록에서 지운다.
+
+## Known gaps
+
+아직 이 문서 기준에 맞지 않는 부분이다. 코드에 있다고 해서 따라 하지 않는다.
+
+- 이미지: `hero.png`와 일부 시술 이미지가 옛 브랜드(핑크 색감, 꽃 장식)다. 교체 전이다.
+- 문구: 사전 문구는 아직 새 문구 규칙 전이다. "A가 아니라 B" 대비 문장, 셋씩 나열, 아무 병원에나 붙는 문구, "확정 후 안내" 자리 채움이 남아 있다.
+- 사전 키: 메뉴의 영문 `label`과 대부분의 `kicker` 값은 화면에 쓰이지 않는다. 의료진 목록 메타 제목과 시술 사례 경로 표시는 아직 `kicker`를 읽는다.
+- 하드코딩: `ImageFrame`의 빈 상태 문구 "Image Pending"이 사전에 없다.
+- 입력창: 공통 `ui` 부품이 없다. `InquiryBar`, `QuickInquiry`, `admin/RecordEditor`가 각자 `inputClass`를 정의하고 높이·여백·focus 처리가 조금씩 다르다.
+- 그림자: 홈 내비게이션 드롭다운은 `shadow-sm`, 헤더 드롭다운은 `shadow-lg`다. 2단계 기준(`shadow-lg`)으로 맞춰야 한다. 의료진 프로필 다이얼로그는 그림자가 없고 뒤 배경이 `bg-ink/50`이라 3단계 기준과 다르다.
+- 임의 px 값: `max-w-[1280px]`, `max-w-[440px]`, `max-w-[1100px]`, `w-[280px]` 등 폭 값이 클래스에 직접 적혀 있다.
+- 아이콘: `react-icons`의 Feather(`fi`), Font Awesome(`fa`), Simple Icons(`si`) 세 세트가 섞여 있다. 하나로 정하지 않았다.
 
 ## Review checklist
 

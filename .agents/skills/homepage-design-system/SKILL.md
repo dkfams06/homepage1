@@ -10,7 +10,7 @@ Keep every page on the same tokens and patterns. The Design rules in `AGENTS.md`
 ## Workflow
 
 1. Read the Design rules in `AGENTS.md`.
-2. Read `references/design-system.md` for token values, the type scale, and the review checklist.
+2. Read `references/design-system.md` for token values, the type scale, component recipes, elevation and radius levels, the iteration guide, known gaps, and the review checklist. Follow its iteration guide, and never copy a pattern listed under Known gaps.
 3. Read `MAIN_PAGE_PLAN.md` when the task changes information architecture, section order, content policy, SEO structure, or asset requirements.
 4. Inspect `src/app/globals.css` and `src/components/ui/` before adding tokens or primitives. Reuse what exists; add a new primitive to `src/components/ui/` only when nothing fits.
 5. Treat Korean, English, Simplified Chinese, and Japanese as first-class layouts. Read the locale from the route and source every user-facing string from the locale dictionary.
@@ -32,4 +32,4 @@ Keep every page on the same tokens and patterns. The Design rules in `AGENTS.md`
 
 ## Reference
 
-Read [references/design-system.md](references/design-system.md) for tokens, typography, motion, image treatment, responsive behavior, and the review checklist.
+Read [references/design-system.md](references/design-system.md) for tokens, typography, components, elevation and shapes, motion, image treatment, localization, the iteration guide, known gaps, and the review checklist.
