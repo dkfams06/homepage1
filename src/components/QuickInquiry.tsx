@@ -108,22 +108,21 @@ export function QuickInquiry({
       >
         <div className="flex items-start justify-between border-b border-line px-7 py-6">
           <div className="flex flex-col gap-1.5">
-            <p className="kicker">{ui.kicker}</p>
-            <h2 className="font-serif text-xl">{ui.title}</h2>
+            <h2 className="text-heading2">{ui.title}</h2>
           </div>
           <button
             ref={closeRef}
             type="button"
             onClick={close}
             aria-label={ui.closeLabel}
-            className="-mr-2 -mt-1 p-2 text-2xl leading-none text-ink-muted transition-colors hover:text-ink"
+            className="-mr-2 -mt-1 p-2 text-title3 text-ink-muted transition-colors hover:text-ink"
           >
             &times;
           </button>
         </div>
 
         <form onSubmit={(event) => event.preventDefault()} className="flex flex-1 flex-col gap-5 overflow-y-auto px-7 py-7">
-          <div role="status" className="border-l-2 border-rose bg-bg-blush p-4 text-sm leading-relaxed">
+          <div role="status" className="border-l-2 border-brand bg-bg-alt p-4 text-label1-reading">
             <p className="mb-2 font-medium">{availability.title}</p>
             <p className="text-ink-muted">{availability.body}</p>
           </div>
@@ -165,14 +164,14 @@ export function QuickInquiry({
             </Field>
 
             <fieldset className="flex flex-col gap-3">
-              <legend className="mb-1 text-[13px] tracking-wide text-ink-muted">
+              <legend className="mb-1 text-label2 text-ink-muted">
                 {ui.method}
               </legend>
               <div className="flex flex-wrap gap-2">
                 {ui.methods.map((method, index) => (
                   <label
                     key={method}
-                    className="cursor-pointer border border-line px-4 py-2.5 text-[13px] transition-colors has-checked:border-rose has-checked:bg-rose-tint has-checked:text-rose-deep"
+                    className="cursor-pointer border border-line px-4 py-2.5 text-label2 transition-colors has-checked:border-brand has-checked:bg-brand-tint has-checked:text-brand-strong"
                   >
                     <input
                       type="radio"
@@ -197,16 +196,16 @@ export function QuickInquiry({
               />
             </Field>
 
-            <label className="mt-1 flex items-start gap-3 text-[13px] leading-relaxed text-ink-muted">
+            <label className="mt-1 flex items-start gap-3 text-label2 text-ink-muted">
               <input
                 type="checkbox"
                 name="consent"
                 required
-                className="mt-0.5 size-4 shrink-0 accent-[var(--color-rose)]"
+                className="mt-0.5 size-4 shrink-0 accent-[var(--color-brand)]"
               />
               <span>
                 {ui.consent}{" "}
-                <a href={localizeHref(locale, "/privacy")} className="text-rose underline underline-offset-2">
+                <a href={localizeHref(locale, "/privacy")} className="text-brand underline underline-offset-2">
                   {ui.details}
                 </a>
                 <br />
@@ -217,7 +216,7 @@ export function QuickInquiry({
             <button
               type="submit"
               disabled
-              className="mt-auto bg-rose px-7 py-4 text-sm tracking-wide text-white transition-colors hover:bg-rose-deep disabled:opacity-60"
+              className="mt-auto bg-brand px-7 py-4 text-label1 text-white transition-colors hover:bg-brand-strong disabled:opacity-60"
             >
               {availability.title}
             </button>
@@ -229,7 +228,7 @@ export function QuickInquiry({
 }
 
 const inputClass =
-  "w-full border border-line bg-bg px-4 py-3 text-[14px] text-ink transition-colors placeholder:text-ink-muted/60 focus:border-rose focus:outline-none";
+  "w-full border border-line bg-bg px-4 py-3 text-label1 text-ink transition-colors placeholder:text-ink-muted/60 focus:border-brand focus:outline-none";
 
 function Field({
   label,
@@ -246,7 +245,7 @@ function Field({
 }) {
   return (
     <div className="flex flex-col gap-2">
-      <label htmlFor={htmlFor} className="text-[13px] tracking-wide text-ink-muted">
+      <label htmlFor={htmlFor} className="text-label2 text-ink-muted">
         {label}
         {optional ? <span className="ml-1.5 text-ink-muted/60">({optionalLabel})</span> : null}
       </label>

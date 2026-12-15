@@ -25,9 +25,8 @@ export function HomeNavigation({ locale, content, solid = true, mobile = false, 
   return (
     <div ref={root} className={`relative ${mobile ? "border-b border-line" : ""}`} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
       <div className={`flex items-center ${mobile ? "justify-between py-3" : ""}`}>
-        <Link href={`/${locale}`} onClick={navigate} className={mobile ? "flex items-baseline gap-4" : `flex flex-col items-center text-[13px] tracking-[0.14em] uppercase ${solid ? "text-ink" : "text-white"}`}>
-          <span className={mobile ? "font-display text-3xl tracking-[0.1em] uppercase" : ""}>{content.label}</span>
-          <span className={mobile ? "text-[13px] text-ink-muted" : `text-[10px] tracking-normal ${solid ? "text-ink-muted" : "text-white/60"}`}>{content.subLabel}</span>
+        <Link href={`/${locale}`} onClick={navigate} className={mobile ? "flex items-baseline text-title3" : `flex min-h-11 items-center text-label1 font-medium ${solid ? "text-ink" : "text-white"}`}>
+          {content.subLabel}
         </Link>
         <button ref={toggle} type="button" aria-label={content.toggle} aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className={`flex min-h-11 min-w-8 items-center justify-center ${solid ? "text-ink" : "text-white"}`}>
           <FaChevronDown size={10} aria-hidden="true" className={`transition-transform ${open ? "rotate-180" : ""}`} />
@@ -35,7 +34,7 @@ export function HomeNavigation({ locale, content, solid = true, mobile = false, 
       </div>
       <div id={id} hidden={!open} className={mobile ? "grid grid-cols-2 gap-1 pb-5" : "absolute top-full left-0 grid max-h-[calc(100dvh-100px)] w-72 grid-cols-1 overflow-y-auto border border-line bg-bg p-3 text-ink shadow-sm"}>
         {content.sections.map((section) => (
-          <Link key={section.id} href={`/${locale}#${section.id}`} onClick={navigate} className="flex min-h-11 items-center px-3 py-2 text-[13px] leading-relaxed text-ink-muted transition-colors hover:bg-rose-tint hover:text-rose">
+          <Link key={section.id} href={`/${locale}#${section.id}`} onClick={navigate} className="flex min-h-11 items-center px-3 py-2 text-label2 text-ink-muted transition-colors hover:bg-brand-tint hover:text-brand">
             {section.label}
           </Link>
         ))}

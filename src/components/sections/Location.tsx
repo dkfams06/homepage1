@@ -18,23 +18,22 @@ export function Location({
   const mapSearch = contactDetails.directionsUrl;
 
   return (
-    <Section id="location" tone="blush">
+    <Section id="location" tone="alt">
       <Container>
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1fr)] lg:gap-20">
           <div className="flex flex-col gap-8">
             <Reveal className="flex flex-col gap-4">
-              <p className="kicker">{content.kicker}</p>
-              <h2 className="font-serif text-3xl sm:text-4xl">{content.heading}</h2>
+              <h2 className="text-title2 sm:text-display3">{content.heading}</h2>
             </Reveal>
 
             <Reveal delay={100}>
               <dl className="flex flex-col divide-y divide-line border-y border-line">
                 <Row term={ui.address}>
                   {site.address}
-                  <span className="mt-1 block text-[13px] text-ink-muted">{site.addressDetail}</span>
+                  <span className="mt-1 block text-label2 text-ink-muted">{site.addressDetail}</span>
                 </Row>
                 <Row term={ui.phone}>
-                  <AvailableLink href={site.phoneHref} className="text-rose underline underline-offset-4">
+                  <AvailableLink href={site.phoneHref} className="text-brand underline underline-offset-4">
                     {site.phone}
                   </AvailableLink>
                 </Row>
@@ -60,7 +59,7 @@ export function Location({
             </Reveal>
 
             <Reveal delay={160} className="flex flex-wrap items-center gap-3">
-              <AvailableLink href={mapSearch} className="border border-line px-6 py-3 text-sm">
+              <AvailableLink href={mapSearch} className="border border-line px-6 py-3 text-label1">
                 {ui.directions}
               </AvailableLink>
               <InquiryButton variant="primary">{ui.consult}</InquiryButton>
@@ -75,12 +74,12 @@ export function Location({
               role="img"
               aria-label={ui.mapLabel.replace("{name}", site.name).replace("{address}", site.address)}
             >
-              <span className="kicker text-ink/45">{ui.mapPending}</span>
-              <span className="text-[12px] text-ink/45">
+              <span className="text-label2 text-ink-subtle">{ui.mapPending}</span>
+              <span className="text-caption1 text-ink/45">
                 {ui.mapNotice}
               </span>
             </div>
-            <p className="border-l-2 border-champagne pl-4 text-[13px] leading-[1.85] text-ink-muted">
+            <p className="border-l-2 border-line-strong pl-4 text-label2 text-ink-muted">
               {site.landmark}
             </p>
           </Reveal>
@@ -93,8 +92,8 @@ export function Location({
 function Row({ term, children }: { term: string; children: React.ReactNode }) {
   return (
     <div className="grid gap-2 py-5 sm:grid-cols-[7rem_minmax(0,1fr)] sm:gap-6">
-      <dt className="text-[13px] tracking-wide text-ink-muted">{term}</dt>
-      <dd className="text-[14px] leading-[1.85]">{children}</dd>
+      <dt className="text-label2 text-ink-muted">{term}</dt>
+      <dd className="text-label1-reading">{children}</dd>
     </div>
   );
 }

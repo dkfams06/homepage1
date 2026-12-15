@@ -18,31 +18,30 @@ export function BodySection({
   locale: Locale;
 }) {
   return (
-    <Section id="body" tone="blush">
+    <Section id="body" tone="alt">
       <Container>
         <div className="grid items-center gap-12 md:gap-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:gap-24">
           <div className="flex flex-col gap-8">
             <Reveal className="flex flex-col gap-5">
-              <p className="kicker">{content.kicker}</p>
-              <h2 className="font-serif text-3xl leading-[1.38] font-medium text-balance sm:text-4xl md:text-[2.6rem]">
+              <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
                 {content.heading.map((line) => (
                   <span key={line} className="block">
                     {line}{" "}
                   </span>
                 ))}
               </h2>
-              <p className="max-w-[46ch] text-[15px] leading-[1.9] text-ink-muted">
+              <p className="max-w-[46ch] text-body2-reading text-ink-muted">
                 {content.description}
               </p>
             </Reveal>
 
             <Reveal delay={140} className="flex flex-col gap-5">
-              <h3 className="font-serif text-xl">{content.lead}</h3>
+              <h3 className="text-heading2">{content.lead}</h3>
               <ul className="flex flex-wrap gap-2">
                 {content.areas.map((area) => (
                   <li
                     key={area}
-                    className="border border-champagne/50 bg-bg px-4 py-2 text-[13px] tracking-wide text-ink-muted"
+                    className="border border-line-strong/50 bg-bg px-4 py-2 text-label2 text-ink-muted"
                   >
                     {area}
                   </li>

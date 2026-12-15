@@ -20,12 +20,12 @@ export function InquiryAlternatives({
   return (
     <div className={`flex flex-col gap-5 border border-line bg-bg p-6 ${className}`}>
       <div className="flex flex-col gap-2">
-        <p className="font-serif text-lg leading-snug">{availability.alternativeTitle}</p>
-        <p className="text-[13px] leading-relaxed text-ink-muted">{availability.alternativeBody}</p>
+        <p className="text-headline1">{availability.alternativeTitle}</p>
+        <p className="text-label2 text-ink-muted">{availability.alternativeBody}</p>
       </div>
       <AvailableLink
         href={site.phoneHref}
-        className="font-display text-2xl tracking-wide text-rose underline-offset-4 transition-colors hover:text-rose-deep hover:underline"
+        className="text-title3 text-brand underline-offset-4 transition-colors hover:text-brand-strong hover:underline"
       >
         {site.phone}
       </AvailableLink>

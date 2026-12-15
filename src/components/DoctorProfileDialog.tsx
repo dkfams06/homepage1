@@ -35,7 +35,7 @@ export function DoctorProfileDialog({ name, detailsLabel, closeLabel, card, chil
         aria-haspopup="dialog" aria-controls={id} aria-label={`${name} · ${detailsLabel}`}
         className="group block w-full text-left">
         {card}
-        <span className="mt-6 flex items-center justify-between border-t border-line pt-5 text-sm text-rose">
+        <span className="mt-6 flex items-center justify-between border-t border-line pt-5 text-label1 text-brand">
           {detailsLabel}<FiArrowUpRight size={20} aria-hidden="true" />
         </span>
       </button>
@@ -51,7 +51,7 @@ export function DoctorProfileDialog({ name, detailsLabel, closeLabel, card, chil
         className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-[1100px] overflow-y-auto overscroll-contain bg-bg p-0 text-ink backdrop:bg-ink/50">
         <div className="sticky top-0 z-10 flex justify-end bg-bg px-4 py-3">
           <button type="button" autoFocus onClick={() => setOpen(false)} aria-label={closeLabel}
-            className="flex size-11 items-center justify-center rounded-full border border-line bg-bg hover:text-rose">
+            className="flex size-11 items-center justify-center rounded-full border border-line bg-bg hover:text-brand">
             <FiX size={22} aria-hidden="true" />
           </button>
         </div>

@@ -20,11 +20,10 @@ export function Team({
   locale: Locale;
 }) {
   return (
-    <Section id="team" tone="blush">
+    <Section id="team" tone="alt">
       <Container>
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-16">
           <SectionHeading
-            kicker={content.kicker}
             heading={content.heading}
             description={content.description}
             className="md:max-w-[52ch]"
@@ -49,22 +48,22 @@ export function Team({
                 />
                 <div className="flex flex-col gap-3">
                   <div className="flex flex-col gap-1">
-                    <h3 className="font-serif text-xl transition-colors group-hover:text-rose">
+                    <h3 className="text-heading2 transition-colors group-hover:text-brand">
                       {doctor.name}
                     </h3>
-                    <p className="text-[13px] text-ink-muted">{doctor.role}</p>
+                    <p className="text-label2 text-ink-muted">{doctor.role}</p>
                   </div>
                   <ul className="flex flex-wrap gap-1.5">
                     {doctor.specialties.map((specialty) => (
                       <li
                         key={specialty}
-                        className="border border-champagne/50 px-2.5 py-1 text-[12px] text-ink-muted"
+                        className="border border-line-strong/50 px-2.5 py-1 text-caption1 text-ink-muted"
                       >
                         {specialty}
                       </li>
                     ))}
                   </ul>
-                  <p className="text-[14px] leading-[1.85] text-ink-muted">
+                  <p className="text-label1-reading text-ink-muted">
                     &ldquo;{doctor.philosophy}&rdquo;
                   </p>
                 </div>

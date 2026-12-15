@@ -57,18 +57,13 @@ export function ServiceExplorerTabs({
                 setActiveId(categories[next].id);
                 document.getElementById(`${baseId}-tab-${categories[next].id}`)?.focus();
               }}
-              className={`shrink-0 snap-start border px-5 py-3 text-left text-[15px] whitespace-nowrap transition-colors duration-300 lg:w-full lg:border-0 lg:border-b lg:border-line lg:px-0 lg:py-5 ${
+              className={`shrink-0 snap-start border px-5 py-3 text-left text-body2 whitespace-nowrap transition-colors duration-300 lg:w-full lg:border-0 lg:border-b lg:border-line lg:px-0 lg:py-5 ${
                 selected
-                  ? "border-rose bg-rose-tint text-rose-deep lg:bg-transparent lg:text-rose"
+                  ? "border-brand bg-brand-tint text-brand-strong lg:bg-transparent lg:text-brand"
                   : "border-line text-ink-muted hover:text-ink"
               }`}
             >
-              <span className="flex items-baseline gap-3">
-                <span className="font-serif">{category.name}</span>
-                <span className="font-display text-[11px] tracking-[0.18em] uppercase opacity-60">
-                  {category.nameEn}
-                </span>
-              </span>
+              {category.name}
             </button>
           );
         })}
@@ -92,17 +87,17 @@ export function ServiceExplorerTabs({
 
         <div className="flex flex-col gap-6">
           <div className="flex flex-col gap-3">
-            <h3 className="font-serif text-2xl md:text-[1.75rem]">{active.lead}</h3>
-            <p className="text-[15px] leading-[1.9] text-ink-muted">{active.description}</p>
+            <h3 className="text-title3 md:text-title2">{active.lead}</h3>
+            <p className="text-body2-reading text-ink-muted">{active.description}</p>
           </div>
 
           <div className="flex flex-col gap-3">
-            <p className="text-[13px] tracking-wide text-ink-muted/80">{ui.concerns}</p>
+            <p className="text-label2 text-ink-muted/80">{ui.concerns}</p>
             <ul className="flex flex-wrap gap-2">
               {active.concerns.map((concern) => (
                 <li
                   key={concern}
-                  className="bg-rose-tint px-3.5 py-1.5 text-[13px] text-rose-deep"
+                  className="bg-brand-tint px-3.5 py-1.5 text-label2 text-brand-strong"
                 >
                   {concern}
                 </li>
@@ -112,7 +107,7 @@ export function ServiceExplorerTabs({
 
           <Link
             href={localizeHref(locale, active.href)}
-            className="mt-1 self-start border-b border-rose/40 pb-1 text-sm tracking-wide text-rose transition-colors hover:border-rose"
+            className="mt-1 self-start border-b border-brand/40 pb-1 text-label1 text-brand transition-colors hover:border-brand"
           >
             {locale === "ko" ? `${active.name} ${ui.detailsSuffix}` : `${ui.detailsSuffix}: ${active.name}`}
           </Link>

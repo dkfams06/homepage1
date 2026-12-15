@@ -12,7 +12,7 @@ export function ContactChannels({ content, vertical = false }: { content: Dictio
         const Icon = icons[key];
         const href = contactDetails.channels[key];
         const label = content.channels[key];
-        const className = "flex size-11 shrink-0 items-center justify-center rounded-full border border-line bg-bg text-ink-muted transition-colors hover:border-rose hover:text-rose";
+        const className = "flex size-11 shrink-0 items-center justify-center rounded-full border border-line bg-bg text-ink-muted transition-colors hover:border-brand hover:text-brand";
         return href ? (
           <a key={key} href={href} aria-label={label} title={label} className={className}
             target={href.startsWith("https://") ? "_blank" : undefined} rel={href.startsWith("https://") ? "noopener noreferrer" : undefined}>

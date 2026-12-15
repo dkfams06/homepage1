@@ -28,7 +28,6 @@ export default async function DoctorsPage({ params }: Props) {
   return (
     <>
       <PageHero
-        kicker={dictionary.home.team.kicker}
         heading={dictionary.home.team.heading}
         description={dictionary.home.team.description}
       />
@@ -46,11 +45,11 @@ export default async function DoctorsPage({ params }: Props) {
                     className="transition-transform duration-700 ease-[var(--ease-soft)] group-hover:scale-[1.02]"
                   />
                   <div className="flex flex-col gap-3">
-                    <h2 className="font-serif text-2xl transition-colors group-hover:text-rose">{doctor.name}</h2>
-                    <p className="text-sm text-ink-muted">{doctor.role}</p>
+                    <h2 className="text-title3 transition-colors group-hover:text-brand">{doctor.name}</h2>
+                    <p className="text-label1 text-ink-muted">{doctor.role}</p>
                     <ul className="flex flex-wrap gap-2">
                       {doctor.specialties.map((specialty) => (
-                        <li key={specialty} className="border border-champagne/50 px-3 py-1.5 text-xs text-ink-muted">
+                        <li key={specialty} className="border border-line-strong/50 px-3 py-1.5 text-caption1 text-ink-muted">
                           {specialty}
                         </li>
                       ))}

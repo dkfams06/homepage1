@@ -1,16 +1,16 @@
 ---
 name: homepage-image-generation
-description: Plan, generate, review, and save AI-created raster imagery for the LIAN plastic-surgery website. Use when creating or revising hero-adjacent editorials, treatment-category images, body or inquiry visuals, blog thumbnails, or other project image slots. Use Codex built-in image generation without an API key, match the approved hero art direction, and never fabricate clinical evidence, doctors, facilities, credentials, patients, or testimonials.
+description: Plan, generate, review, and save AI-created raster imagery for the LIAN plastic-surgery website. Use when creating or revising hero-adjacent editorials, treatment-category images, body or inquiry visuals, blog thumbnails, or other project image slots. Use Codex built-in image generation without an API key, match the neutral daylight art direction in the image manifest, and never fabricate clinical evidence, doctors, facilities, credentials, patients, or testimonials.
 ---
 
 # Homepage Image Generation
 
-Create a coherent beauty-editorial image system that matches the approved hero while preserving medical trust.
+Create a coherent, calm image system that fits the white and brand-blue site while preserving medical trust.
 
 ## Workflow
 
 1. Read `references/image-manifest.md` to identify the exact slot, ratio, pixel target, output path, and whether generation is allowed.
-2. Inspect `public/images/hero.png` with the image viewer before the first generation in a task. Treat it as a style reference, not an edit target, unless the user explicitly requests an edit.
+2. Read the style anchor in `references/image-manifest.md` before the first generation in a task. `public/images/hero.png` is from the previous brand; do not use it as a style reference.
 3. Use the built-in image generation tool. Do not use an API key, SDK, CLI generator, or one-off script for normal project generation.
 4. Generate each distinct asset with its own prompt and its exact web composition. Do not use one generic batch prompt for different slots.
 5. Review anatomy, skin texture, crop safety, negative space, lighting, palette, unwanted text, and similarity to a real identifiable person.
@@ -24,12 +24,12 @@ Create a coherent beauty-editorial image system that matches the approved hero w
 Use case: photorealistic-natural  
 Asset type: LIAN plastic-surgery website `<slot>`  
 Primary request: Create `<subject and scene>`  
-Reference: Match the lighting, warmth, refined calm, realistic skin, and blush floral editorial mood of `public/images/hero.png` without copying its exact person or composition  
+Reference: Follow the style anchor in `references/image-manifest.md`: soft natural daylight, clean neutral whites, calm and precise  
 Composition: `<ratio, subject placement, crop-safe area, HTML text negative space>`  
 Lighting: soft natural daylight  
-Palette: warm ivory, blush pink, peach rose, subtle champagne beige  
+Palette: clean white, cool light gray, true-to-life skin tones, optional small cool-blue accent  
 Constraints: adult Korean or East Asian subject when a person is required; realistic anatomy and skin; no embedded copy  
-Avoid: plastic skin, exaggerated surgery cues, needles, blood, bruising, watermark, logo, text, neon pink, purple lighting, anatomy errors, celebrity likeness, clinical before-and-after implications
+Avoid: plastic skin, exaggerated surgery cues, needles, blood, bruising, watermark, logo, text, pink or cream color cast, flowers, neon pink, purple lighting, anatomy errors, celebrity likeness, clinical before-and-after implications
 
 Keep prompts concrete and concise. Do not put Korean or English UI copy inside the generated image; the website renders text as localized HTML.
 

@@ -30,19 +30,18 @@ export default async function InquirePage({ params }: Props) {
 
   return (
     <>
-      <Section tone="blush" className="pt-32 md:pt-40">
+      <Section tone="alt" className="pt-32 md:pt-40">
         <Container>
           <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(320px,0.8fr)] lg:gap-24">
             <Reveal className="flex flex-col gap-7">
-              <p className="kicker">{content.kicker}</p>
-              <h1 className="font-serif text-4xl leading-[1.3] font-medium text-balance sm:text-5xl">
+              <h1 className="text-display3 font-bold text-balance sm:text-display2">
                 {content.heading.map((line) => (
                   <span key={line} className="block">{line}{" "}</span>
                 ))}
               </h1>
-              <p className="max-w-[48ch] text-[15px] leading-[1.95] text-ink-muted">{content.description}</p>
+              <p className="max-w-[48ch] text-body2-reading text-ink-muted">{content.description}</p>
               <InquiryButton variant="primary" className="self-start">{content.primaryCta.label}</InquiryButton>
-              <p className="text-sm leading-relaxed text-ink-muted">
+              <p className="text-label1-reading text-ink-muted">
                 {content.hoursNotice}
                 <br />
                 {content.responseNotice}
@@ -54,7 +53,7 @@ export default async function InquirePage({ params }: Props) {
               />
               <Link
                 href={localizeHref(locale, "/about/faq")}
-                className="self-start border-b border-rose/40 pb-1 text-sm tracking-wide text-rose transition-colors hover:border-rose"
+                className="self-start border-b border-brand/40 pb-1 text-label1 text-brand transition-colors hover:border-brand"
               >
                 {dictionary.faq.linkLabel}
               </Link>

@@ -29,8 +29,7 @@ export function Philosophy({
 
           <div className="order-1 flex flex-col gap-8 lg:order-2">
             <Reveal className="flex flex-col gap-5">
-              <p className="kicker">{content.kicker}</p>
-              <h2 className="font-serif text-3xl leading-[1.38] font-medium text-balance sm:text-4xl md:text-[2.6rem]">
+              <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
                 {content.heading.map((line) => (
                   <span key={line} className="block">
                     {line}{" "}
@@ -41,7 +40,7 @@ export function Philosophy({
 
             <Reveal className="flex flex-col gap-5" delay={120}>
               {content.paragraphs.map((paragraph) => (
-                <p key={paragraph} className="max-w-[52ch] text-[15px] leading-[1.95] text-ink-muted">
+                <p key={paragraph} className="max-w-[52ch] text-body2-reading text-ink-muted">
                   {paragraph}
                 </p>
               ))}
@@ -50,8 +49,8 @@ export function Philosophy({
             <Reveal delay={200}>
               <ul className="flex flex-col gap-3.5 border-t border-line pt-8">
                 {content.principles.map((principle) => (
-                  <li key={principle} className="flex items-start gap-3.5 text-[14px] leading-relaxed">
-                    <span aria-hidden="true" className="mt-2.5 block h-px w-5 shrink-0 bg-champagne" />
+                  <li key={principle} className="flex items-start gap-3.5 text-label1-reading">
+                    <span aria-hidden="true" className="mt-2.5 block h-px w-5 shrink-0 bg-line-strong" />
                     {principle}
                   </li>
                 ))}

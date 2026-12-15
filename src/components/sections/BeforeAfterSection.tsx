@@ -31,11 +31,10 @@ export function BeforeAfterSection({
 
           <div className="flex flex-col gap-8">
             <Reveal className="flex flex-col gap-5">
-              <p className="kicker">{content.kicker}</p>
-              <h2 className="font-serif text-3xl leading-[1.38] font-medium text-balance sm:text-4xl md:text-[2.5rem]">
+              <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
                 {content.heading}
               </h2>
-              <p className="max-w-[46ch] text-[15px] leading-[1.9] text-ink-muted">
+              <p className="max-w-[46ch] text-body2-reading text-ink-muted">
                 {content.description}
               </p>
             </Reveal>
@@ -49,15 +48,15 @@ export function BeforeAfterSection({
                   { term: ui.condition, value: content.condition },
                 ].map((item) => (
                   <div key={item.term} className="flex flex-col gap-2 bg-bg p-5">
-                    <dt className="text-[12px] tracking-wide text-ink-muted/80">{item.term}</dt>
-                    <dd className="text-[14px] leading-relaxed">{item.value}</dd>
+                    <dt className="text-caption1 text-ink-muted/80">{item.term}</dt>
+                    <dd className="text-label1-reading">{item.value}</dd>
                   </div>
                 ))}
               </dl>
             </Reveal>
 
             <Reveal delay={180} className="flex flex-col gap-5">
-              <p className="border-l-2 border-champagne pl-4 text-[13px] leading-[1.85] text-ink-muted">
+              <p className="border-l-2 border-line-strong pl-4 text-label2 text-ink-muted">
                 {content.disclaimer}
               </p>
               <CtaLink href={content.cta.href} locale={locale} variant="quiet" className="self-start">

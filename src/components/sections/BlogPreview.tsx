@@ -24,8 +24,7 @@ export function BlogPreview({
       <Container>
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <Reveal className="flex flex-col gap-4">
-            <p className="kicker">{content.kicker}</p>
-            <h2 className="font-serif text-3xl sm:text-4xl">{content.heading}</h2>
+            <h2 className="text-title2 sm:text-display3">{content.heading}</h2>
           </Reveal>
           <Reveal className="shrink-0">
             <CtaLink href={content.cta.href} locale={locale} variant="quiet">
@@ -47,8 +46,8 @@ export function BlogPreview({
                     className="transition-transform duration-700 ease-[var(--ease-soft)] group-hover:scale-[1.02]"
                   />
                   <div className="flex flex-col gap-3">
-                    <div className="flex items-center gap-3 text-[12px] text-ink-muted">
-                      <span className="text-rose">{post.category}</span>
+                    <div className="flex items-center gap-3 text-caption1 text-ink-muted">
+                      <span className="text-brand">{post.category}</span>
                       <span aria-hidden="true">·</span>
                       <time dateTime={post.date}>
                         {new Intl.DateTimeFormat(localeTags[locale], {
@@ -59,10 +58,10 @@ export function BlogPreview({
                         }).format(new Date(`${post.date}T00:00:00+09:00`))}
                       </time>
                     </div>
-                    <h3 className="font-serif text-lg leading-snug text-balance transition-colors group-hover:text-rose">
+                    <h3 className="text-headline1 text-balance transition-colors group-hover:text-brand">
                       {post.title}
                     </h3>
-                    <p className="text-[14px] leading-[1.85] text-ink-muted">{post.excerpt}</p>
+                    <p className="text-label1-reading text-ink-muted">{post.excerpt}</p>
                   </div>
                 </Link>
               </article>

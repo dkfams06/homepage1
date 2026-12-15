@@ -28,7 +28,6 @@ export default async function ServicePage({ params }: Props) {
   return (
     <>
       <PageHero
-        kicker={dictionary.home.services.kicker}
         heading={dictionary.home.services.heading}
         description={dictionary.home.services.description}
       />
@@ -46,9 +45,8 @@ export default async function ServicePage({ params }: Props) {
                     className="transition-transform duration-700 ease-[var(--ease-soft)] group-hover:scale-[1.02]"
                   />
                   <div className="flex flex-col gap-2">
-                    <p className="font-display text-xs tracking-[0.2em] text-champagne uppercase">{category.nameEn}</p>
-                    <h2 className="font-serif text-2xl transition-colors group-hover:text-rose">{category.name}</h2>
-                    <p className="text-sm leading-[1.85] text-ink-muted">{category.description}</p>
+                    <h2 className="text-title3 transition-colors group-hover:text-brand">{category.name}</h2>
+                    <p className="text-label1-reading text-ink-muted">{category.description}</p>
                   </div>
                 </Link>
               </Reveal>

@@ -30,7 +30,7 @@ export function ImageFrame({
 }: ImageFrameProps) {
   return (
     <div
-      className={`relative overflow-hidden bg-bg-blush ${className}`}
+      className={`relative overflow-hidden bg-bg-alt ${className}`}
       style={{ aspectRatio: ratio }}
     >
       {ready ? (
@@ -49,9 +49,9 @@ export function ImageFrame({
           role="img"
           aria-label={alt}
         >
-          <span className="kicker text-ink/45">Image Pending</span>
-          <span className="font-mono text-[11px] leading-relaxed break-all text-ink/40">{src}</span>
-          <span className="text-[11px] text-ink/35">{ratio}</span>
+          <span className="text-label2 text-ink-subtle">Image Pending</span>
+          <span className="font-mono text-caption2 break-all text-ink/40">{src}</span>
+          <span className="text-caption2 text-ink/35">{ratio}</span>
         </div>
       )}
     </div>

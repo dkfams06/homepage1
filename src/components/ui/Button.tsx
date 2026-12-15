@@ -13,11 +13,11 @@ const base =
 
 const variants: Record<CtaVariant, string> = {
   primary:
-    "bg-rose px-7 py-3.5 text-sm tracking-wide text-white hover:bg-rose-deep",
+    "bg-brand px-7 py-3.5 text-label1 text-white hover:bg-brand-strong",
   secondary:
-    "border border-ink/25 px-7 py-3.5 text-sm tracking-wide text-ink hover:border-ink/60 hover:bg-ink/5",
+    "border border-ink/25 px-7 py-3.5 text-label1 text-ink hover:border-ink/60 hover:bg-ink/5",
   quiet:
-    "border-b border-rose/40 pb-1 text-sm tracking-wide text-rose hover:border-rose",
+    "border-b border-brand/40 pb-1 text-label1 text-brand hover:border-brand",
 };
 
 export function CtaLink({

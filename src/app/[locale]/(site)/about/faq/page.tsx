@@ -47,14 +47,14 @@ export default async function FaqPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      <PageHero kicker={content.kicker} heading={content.heading} description={content.description} />
+      <PageHero heading={content.heading} description={content.description} />
 
       <Section tone="base">
         <Container>
           <div className="max-w-4xl">
             <FaqAccordion groups={content.groups} />
             <Reveal delay={120}>
-              <p className="mt-14 border-t border-line pt-8 text-[13px] leading-relaxed text-ink-muted/80">
+              <p className="mt-14 border-t border-line pt-8 text-label2 text-ink-muted/80">
                 {content.notice}
               </p>
             </Reveal>

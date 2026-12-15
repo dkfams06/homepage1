@@ -25,20 +25,20 @@ export function MobileCtaBar({
       <div className="grid grid-cols-3">
         <AvailableLink
           href={site.phoneHref}
-          className="flex min-h-14 items-center justify-center border-r border-line text-[13px] tracking-wide"
+          className="flex min-h-14 items-center justify-center border-r border-line text-label2"
         >
           {ui.phone}
         </AvailableLink>
         <AvailableLink
           href={mapSearch}
-          className="flex min-h-14 items-center justify-center border-r border-line text-[13px] tracking-wide"
+          className="flex min-h-14 items-center justify-center border-r border-line text-label2"
         >
           {ui.directions}
         </AvailableLink>
         <button
           type="button"
           onClick={openQuickInquiry}
-          className="flex min-h-14 items-center justify-center bg-rose text-[13px] tracking-wide text-white"
+          className="flex min-h-14 items-center justify-center bg-brand text-label2 text-white"
         >
           {ui.consult}
         </button>

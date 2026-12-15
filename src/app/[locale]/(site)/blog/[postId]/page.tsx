@@ -40,12 +40,12 @@ export default async function PostPage({ params }: Props) {
 
   return (
     <article>
-      <section className="bg-bg-blush pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="bg-bg-alt pt-32 pb-16 md:pt-40 md:pb-24">
         <Container className="max-w-4xl">
           <Reveal className="flex flex-col gap-6 text-center">
-            <p className="kicker">{post.category}</p>
-            <h1 className="font-serif text-4xl leading-[1.3] font-medium text-balance sm:text-5xl">{post.title}</h1>
-            <time dateTime={post.date} className="text-sm text-ink-muted">{date}</time>
+            <p className="text-label2 font-semibold text-brand">{post.category}</p>
+            <h1 className="text-display3 font-bold text-balance sm:text-display2">{post.title}</h1>
+            <time dateTime={post.date} className="text-label1 text-ink-muted">{date}</time>
           </Reveal>
         </Container>
       </section>
@@ -55,8 +55,8 @@ export default async function PostPage({ params }: Props) {
             <AssetImage src={post.image} alt={post.imageAlt} ratio="4/3" sizes="(min-width: 1024px) 896px, 100vw" />
           </Reveal>
           <Reveal delay={100} className="mx-auto mt-12 flex max-w-[68ch] flex-col gap-8 md:mt-16">
-            <p className="font-serif text-xl leading-[1.9] text-ink">{post.excerpt}</p>
-            <p className="border-l-2 border-champagne pl-5 text-sm leading-[1.9] text-ink-muted">
+            <p className="text-heading2 text-ink">{post.excerpt}</p>
+            <p className="border-l-2 border-line-strong pl-5 text-label1-reading text-ink-muted">
               {dictionary.ui.footer.disclaimer}
             </p>
           </Reveal>

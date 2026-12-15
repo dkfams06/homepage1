@@ -18,7 +18,7 @@ export function FloatingContact({ content }: { content: Dictionary["contact"] })
       <ContactChannels content={content} vertical />
       {showTop && (
         <button type="button" aria-label={content.backToTop} title={content.backToTop}
-          className="flex size-11 items-center justify-center rounded-full bg-rose text-white transition-colors hover:bg-rose-deep"
+          className="flex size-11 items-center justify-center rounded-full bg-brand text-white transition-colors hover:bg-brand-strong"
           onClick={() => {
             window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
             document.getElementById("main")?.focus({ preventScroll: true });

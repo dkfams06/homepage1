@@ -64,7 +64,7 @@ export function Header({
     <>
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100 focus:bg-surface focus:px-5 focus:py-3 focus:text-sm"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100 focus:bg-surface focus:px-5 focus:py-3 focus:text-label1"
       >
         {ui.skip}
       </a>
@@ -77,7 +77,7 @@ export function Header({
         <div className="mx-auto flex h-18 w-full max-w-[1280px] items-center justify-between px-6 md:h-20 md:px-10">
           <Link
             href={`/${locale}`}
-            className={`font-display text-xl tracking-[0.18em] uppercase transition-colors ${
+            className={`text-heading2 transition-colors ${
               solid ? "text-ink" : "text-white"
             }`}
           >
@@ -90,14 +90,11 @@ export function Header({
               <Link
                 key={item.href}
                 href={localizeHref(locale, item.href)}
-                className={`group flex flex-col items-center gap-0.5 text-[13px] tracking-[0.14em] uppercase transition-colors ${
-                  solid ? "text-ink hover:text-rose" : "text-white/90 hover:text-white"
+                className={`flex min-h-11 items-center text-label1 font-medium transition-colors ${
+                  solid ? "text-ink hover:text-brand" : "text-white/90 hover:text-white"
                 }`}
               >
-                {item.label}
-                <span className={`text-[10px] tracking-normal ${solid ? "text-ink-muted" : "text-white/60"}`}>
-                  {item.subLabel}
-                </span>
+                {item.subLabel}
               </Link>
             ))}
           </nav>
@@ -110,12 +107,12 @@ export function Header({
                 aria-expanded={languageOpen}
                 aria-haspopup="menu"
                 aria-label={ui.language}
-                className={`flex min-h-11 items-center gap-1.5 px-2 text-[11px] tracking-[0.14em] transition-colors ${
+                className={`flex min-h-11 items-center gap-1.5 px-2 text-caption2 transition-colors ${
                   solid ? "text-ink-muted hover:text-ink" : "text-white/80 hover:text-white"
                 }`}
               >
                 {locale.toUpperCase()}
-                <span aria-hidden="true" className={`text-[9px] transition-transform ${languageOpen ? "rotate-180" : ""}`}>
+                <span aria-hidden="true" className={`text-caption2 transition-transform ${languageOpen ? "rotate-180" : ""}`}>
                   ▾
                 </span>
               </button>
@@ -137,19 +134,19 @@ export function Header({
                       setLanguageOpen(false);
                       setMenuOpen(false);
                     }}
-                    className={`flex items-center justify-between gap-5 px-3 py-2.5 text-[12px] whitespace-nowrap transition-colors hover:bg-rose-tint ${
-                      optionLocale === locale ? "text-rose" : "text-ink-muted"
+                    className={`flex items-center justify-between gap-5 px-3 py-2.5 text-caption1 whitespace-nowrap transition-colors hover:bg-brand-tint ${
+                      optionLocale === locale ? "text-brand" : "text-ink-muted"
                     }`}
                   >
                     <span>{ui.languages[optionLocale]}</span>
-                    <span className="text-[10px] tracking-wider uppercase opacity-60">{optionLocale}</span>
+                    <span className="text-caption2 opacity-60">{optionLocale}</span>
                   </Link>
                 ))}
               </div>
             </div>
             <AvailableLink
               href={site.phoneHref}
-              className={`hidden text-[13px] tracking-wide transition-colors md:block ${
+              className={`hidden text-label2 transition-colors md:block ${
                 solid ? "text-ink-muted hover:text-ink" : "text-white/80 hover:text-white"
               }`}
             >
@@ -158,7 +155,7 @@ export function Header({
             <button
               type="button"
               onClick={openQuickInquiry}
-              className="hidden bg-rose px-5 py-2.5 text-[13px] tracking-wide text-white transition-colors hover:bg-rose-deep sm:block"
+              className="hidden bg-brand px-5 py-2.5 text-label2 text-white transition-colors hover:bg-brand-strong sm:block"
             >
               {ui.consult}
             </button>
@@ -200,10 +197,9 @@ export function Header({
               key={item.href}
               href={localizeHref(locale, item.href)}
               onClick={() => setMenuOpen(false)}
-              className="flex items-baseline gap-4 border-b border-line py-5"
+              className="flex items-baseline border-b border-line py-5"
             >
-              <span className="font-display text-3xl tracking-[0.1em] uppercase">{item.label}</span>
-              <span className="text-[13px] text-ink-muted">{item.subLabel}</span>
+              <span className="text-title3">{item.subLabel}</span>
             </Link>
           ))}
         </nav>
@@ -215,13 +211,13 @@ export function Header({
               setMenuOpen(false);
               openQuickInquiry();
             }}
-            className="bg-rose px-6 py-4 text-sm tracking-wide text-white"
+            className="bg-brand px-6 py-4 text-label1 text-white"
           >
             {ui.consult}
           </button>
           <AvailableLink
             href={site.phoneHref}
-            className="border border-ink/20 px-6 py-4 text-center text-sm tracking-wide"
+            className="border border-ink/20 px-6 py-4 text-center text-label1"
           >
             {ui.phone} {site.phone}
           </AvailableLink>

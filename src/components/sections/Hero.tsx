@@ -43,14 +43,13 @@ export function Hero({
       {/* 텍스트 가독성을 위한 약한 그라데이션 오버레이 — §6.1 이미지 배치 주의사항 */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/65 via-ink/25 to-ink/10 md:bg-gradient-to-r md:from-ink/60 md:via-ink/20 md:to-transparent"
+        className="absolute inset-0 -z-10 bg-ink/45"
       />
 
       <Container className="pt-32 pb-12 md:pt-40 md:pb-20">
         <div className="flex max-w-[640px] flex-col gap-7">
-          <p className="kicker text-white/80">{content.kicker}</p>
 
-          <h1 className="font-serif text-[2.1rem] leading-[1.32] font-medium text-white text-balance sm:text-5xl md:text-[3.4rem] md:leading-[1.24]">
+          <h1 className="text-title1 font-bold text-white text-balance sm:text-display2 md:text-display1">
             {content.headline.map((line) => (
               <span key={line} className="block">
                 {line}{" "}
@@ -58,7 +57,7 @@ export function Hero({
             ))}
           </h1>
 
-          <p className="max-w-[44ch] text-[15px] leading-[1.9] text-white/85">
+          <p className="max-w-[44ch] text-body2-reading text-white/85">
             {content.description}
           </p>
 
@@ -83,7 +82,7 @@ export function Hero({
             {content.trust.map((item) => (
               <li
                 key={item}
-                className="flex-1 py-4 text-[13px] tracking-wide text-white/85 sm:px-6 sm:py-5 sm:text-center sm:first:pl-0 sm:last:pr-0"
+                className="flex-1 py-4 text-label2 text-white/85 sm:px-6 sm:py-5 sm:text-center sm:first:pl-0 sm:last:pr-0"
               >
                 {item}
               </li>

@@ -3,12 +3,10 @@ import { Container } from "./Section";
 import { Reveal } from "./Reveal";
 
 export function PageHero({
-  kicker,
   heading,
   description,
   image,
 }: {
-  kicker: string;
   heading: string | string[];
   description?: string;
   image?: { src: string; alt: string; ratio?: string };
@@ -16,7 +14,7 @@ export function PageHero({
   const lines = Array.isArray(heading) ? heading : [heading];
 
   return (
-    <section className="bg-bg-blush pt-32 pb-20 md:pt-40 md:pb-28">
+    <section className="bg-bg-alt pt-32 pb-20 md:pt-40 md:pb-28">
       <Container>
         <div
           className={
@@ -26,8 +24,7 @@ export function PageHero({
           }
         >
           <Reveal className="flex flex-col gap-6">
-            <p className="kicker">{kicker}</p>
-            <h1 className="font-serif text-4xl leading-[1.25] font-medium text-balance sm:text-5xl lg:text-6xl">
+            <h1 className="text-display3 font-bold text-balance sm:text-display2 lg:text-display1">
               {lines.map((line) => (
                 <span key={line} className="block">
                   {line}{" "}
@@ -35,7 +32,7 @@ export function PageHero({
               ))}
             </h1>
             {description ? (
-              <p className="max-w-[52ch] text-[15px] leading-[1.95] text-ink-muted md:text-base">
+              <p className="max-w-[52ch] text-body2-reading text-ink-muted md:text-body1-reading">
                 {description}
               </p>
             ) : null}

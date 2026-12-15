@@ -23,8 +23,7 @@ export function CategoryMarquee({
     <section id="categories" className="overflow-hidden bg-bg py-20 md:py-28 lg:py-32">
       <Container>
         <Reveal className="flex flex-col gap-4">
-          <p className="kicker">{content.kicker}</p>
-          <h2 className="font-serif text-2xl sm:text-3xl">{content.heading}</h2>
+          <h2 className="text-title3 sm:text-title2">{content.heading}</h2>
         </Reveal>
       </Container>
 

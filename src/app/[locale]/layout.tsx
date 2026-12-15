@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { fontVariables } from "../fonts";
+import "../fonts";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale, locales } from "@/i18n/config";
 import "../globals.css";
@@ -44,10 +44,7 @@ export default async function LocaleLayout({
   if (!isLocale(locale)) notFound();
 
   return (
-    <html
-      lang={locale}
-      className={fontVariables}
-    >
+    <html lang={locale}>
       <body>
         {children}
       </body>

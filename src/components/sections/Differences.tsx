@@ -8,31 +8,26 @@ export function Differences({ content }: { content: Dictionary["home"]["differen
     <Section id="differences" tone="base">
       <Container>
         <SectionHeading
-          kicker={content.kicker}
           heading={content.heading}
           align="center"
           className="mx-auto max-w-[36ch]"
         />
 
         <ul className="mt-14 grid gap-px border border-line bg-line sm:grid-cols-2 md:mt-20">
-          {content.items.map((item, index) => (
+          {content.items.map((item) => (
             <Reveal
               as="li"
               key={item.title}
-              delay={index * 90}
-              className="flex flex-col gap-4 bg-bg p-8 md:p-11"
+              className="flex flex-col gap-3 bg-bg p-8 md:p-10"
             >
-              <span className="font-display text-sm tracking-[0.2em] text-champagne">
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <h3 className="font-serif text-xl leading-snug">{item.title}</h3>
-              <p className="text-[14px] leading-[1.9] text-ink-muted">{item.description}</p>
+              <h3 className="text-heading2">{item.title}</h3>
+              <p className="text-label1-reading text-ink-muted">{item.description}</p>
             </Reveal>
           ))}
         </ul>
 
         <Reveal delay={160}>
-          <p className="mt-8 text-[13px] leading-relaxed text-ink-muted/80">
+          <p className="mt-8 text-label2 text-ink-muted/80">
             {content.notice}
           </p>
         </Reveal>

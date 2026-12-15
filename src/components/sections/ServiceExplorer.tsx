@@ -20,10 +20,9 @@ export function ServiceExplorer({
   const readyMap = resolveAssets(categories.map((category) => category.image));
 
   return (
-    <Section id="services" tone="blush">
+    <Section id="services" tone="alt">
       <Container>
         <SectionHeading
-          kicker={content.kicker}
           heading={content.heading}
           description={content.description}
         />

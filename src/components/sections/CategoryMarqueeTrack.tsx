@@ -148,10 +148,7 @@ export function CategoryMarqueeTrack({
               className="transition-transform duration-700 ease-[var(--ease-soft)] group-hover:scale-[1.02]"
             />
             <div className="mt-4 flex flex-col gap-1">
-              <span className="font-display text-[11px] tracking-[0.2em] text-champagne uppercase">
-                {category.nameEn}
-              </span>
-              <span className="font-serif text-lg transition-colors group-hover:text-rose">
+              <span className="text-headline1 transition-colors group-hover:text-brand">
                 {category.name}
               </span>
             </div>
@@ -166,7 +163,7 @@ export function CategoryMarqueeTrack({
           onClick={() => setPlaying((value) => !value)}
           aria-pressed={!playing}
           disabled={reducedMotion}
-          className="border border-line px-4 py-2 text-[12px] tracking-wide text-ink-muted transition-colors hover:border-ink/40 hover:text-ink disabled:opacity-45"
+          className="border border-line px-4 py-2 text-caption1 text-ink-muted transition-colors hover:border-ink/40 hover:text-ink disabled:opacity-45"
         >
           {reducedMotion
             ? ui.reduced

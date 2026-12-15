@@ -95,8 +95,8 @@ export function InquiryBar({
         className="mx-auto flex w-full max-w-[1280px] items-center gap-5 px-10 py-3 lg:items-start xl:gap-7"
       >
         <div className="flex shrink-0 flex-col gap-1 self-center">
-          <p className="font-serif text-lg leading-snug">{quick.title}</p>
-          <p className="text-[12px] tracking-wide text-rose">{availability.title}</p>
+          <p className="text-headline1">{quick.title}</p>
+          <p className="text-caption1 text-brand">{availability.title}</p>
         </div>
 
         <fieldset disabled className="hidden min-w-0 flex-1 flex-col gap-2 lg:flex">
@@ -133,17 +133,17 @@ export function InquiryBar({
             </Field>
           </div>
 
-          <label className="flex items-start gap-2.5 text-[12px] leading-relaxed text-ink-muted">
+          <label className="flex items-start gap-2.5 text-caption1 text-ink-muted">
             <input
               type="checkbox"
               name="consent"
-              className="mt-0.5 size-4 shrink-0 accent-[var(--color-rose)]"
+              className="mt-0.5 size-4 shrink-0 accent-[var(--color-brand)]"
             />
             <span>
               {quick.consent}{" "}
               <Link
                 href={localizeHref(locale, "/privacy")}
-                className="text-rose underline underline-offset-2"
+                className="text-brand underline underline-offset-2"
               >
                 {quick.details}
               </Link>
@@ -165,7 +165,7 @@ export function InquiryBar({
           onClick={dismiss}
           aria-label={ui.dismissLabel}
           title={ui.dismissLabel}
-          className="-mr-3 flex size-12 shrink-0 items-center justify-center text-2xl leading-none text-ink-muted transition-colors hover:text-ink lg:mt-6"
+          className="-mr-3 flex size-12 shrink-0 items-center justify-center text-title3 text-ink-muted transition-colors hover:text-ink lg:mt-6"
         >
           &times;
         </button>
@@ -175,7 +175,7 @@ export function InquiryBar({
 }
 
 const inputClass =
-  "h-12 w-full border border-line bg-bg px-3 text-[14px] text-ink placeholder:text-ink-muted/60 disabled:cursor-not-allowed";
+  "h-12 w-full border border-line bg-bg px-3 text-label1 text-ink placeholder:text-ink-muted/60 disabled:cursor-not-allowed";
 
 function Field({
   label,
@@ -188,7 +188,7 @@ function Field({
 }) {
   return (
     <div className="flex min-w-0 flex-col gap-1.5">
-      <label htmlFor={htmlFor} className="truncate text-[12px] leading-[1.125rem] tracking-wide text-ink-muted">
+      <label htmlFor={htmlFor} className="truncate text-caption1 text-ink-muted">
         {label}
       </label>
       {children}

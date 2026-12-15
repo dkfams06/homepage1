@@ -21,20 +21,19 @@ export function InquireCta({
   locale: Locale;
 }) {
   return (
-    <Section id="inquire" tone="blush">
+    <Section id="inquire" tone="alt">
       <Container>
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:gap-20">
           <div className="flex flex-col gap-8">
             <Reveal className="flex flex-col gap-5">
-              <p className="kicker">{content.kicker}</p>
-              <h2 className="font-serif text-3xl leading-[1.38] font-medium text-balance sm:text-4xl md:text-[2.6rem]">
+              <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
                 {content.heading.map((line) => (
                   <span key={line} className="block">
                     {line}{" "}
                   </span>
                 ))}
               </h2>
-              <p className="max-w-[44ch] text-[15px] leading-[1.9] text-ink-muted">
+              <p className="max-w-[44ch] text-body2-reading text-ink-muted">
                 {content.description}
               </p>
             </Reveal>
@@ -47,9 +46,9 @@ export function InquireCta({
             </Reveal>
 
             <Reveal delay={190}>
-              <p className="text-[13px] leading-relaxed text-ink-muted">
+              <p className="text-label2 text-ink-muted">
                 {content.phoneLabel}{" "}
-                <AvailableLink href={site.phoneHref} className="text-rose underline underline-offset-4">
+                <AvailableLink href={site.phoneHref} className="text-brand underline underline-offset-4">
                   {site.phone}
                 </AvailableLink>
                 <br />

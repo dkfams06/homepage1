@@ -12,7 +12,6 @@ export function Process({ content }: { content: Dictionary["home"]["process"] })
     <Section id="process" tone="surface">
       <Container>
         <SectionHeading
-          kicker={content.kicker}
           heading={content.heading}
           description={content.description}
         />
@@ -26,23 +25,23 @@ export function Process({ content }: { content: Dictionary["home"]["process"] })
               className="grid gap-4 border-t border-line py-8 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.5fr)] md:gap-12 md:py-10"
             >
               <div className="flex items-baseline gap-5">
-                <span aria-hidden="true" className="font-display text-sm tracking-[0.2em] text-champagne">
+                <span aria-hidden="true" className="text-label1 text-ink-subtle">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h3 className="font-serif text-xl leading-snug">{step.title}</h3>
+                <h3 className="text-heading2">{step.title}</h3>
               </div>
               <div className="flex flex-col gap-3 md:pt-1">
-                <p className="max-w-[52ch] text-[14px] leading-[1.9] text-ink-muted">
+                <p className="max-w-[52ch] text-label1-reading text-ink-muted">
                   {step.description}
                 </p>
-                <p className="text-[13px] tracking-wide text-rose">{step.note}</p>
+                <p className="text-label2 text-brand">{step.note}</p>
               </div>
             </Reveal>
           ))}
         </ol>
 
         <Reveal delay={160}>
-          <p className="mt-8 text-[13px] leading-relaxed text-ink-muted/80">{content.notice}</p>
+          <p className="mt-8 text-label2 text-ink-muted/80">{content.notice}</p>
         </Reveal>
       </Container>
     </Section>

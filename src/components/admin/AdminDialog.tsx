@@ -27,7 +27,7 @@ export function AdminDialog({ title, onClose, children, busy = false }: { title:
     }}
     className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-2rem)] max-w-3xl overflow-y-auto rounded-xl border border-line bg-surface p-0 text-ink shadow-xl backdrop:bg-ink/40">
     <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-line bg-surface px-6 py-4">
-      <h2 id={id} className="font-serif text-xl">{title}</h2>
+      <h2 id={id} className="text-heading2">{title}</h2>
       <button type="button" autoFocus disabled={busy} onClick={onClose} aria-label={d.close} className="flex size-10 items-center justify-center rounded border border-line"><FiX aria-hidden="true" /></button>
     </div>
     <div className="p-6">{children}</div>

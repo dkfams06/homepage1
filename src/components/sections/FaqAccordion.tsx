@@ -13,7 +13,7 @@ export function FaqAccordion({ groups }: { groups: Dictionary["faq"]["groups"] }
           <Reveal>
             <h2
               id={`faq-${group.id}`}
-              className="font-serif text-2xl leading-snug md:text-[1.75rem]"
+              className="text-title3 md:text-title2"
             >
               {group.label}
             </h2>
@@ -29,15 +29,15 @@ export function FaqAccordion({ groups }: { groups: Dictionary["faq"]["groups"] }
               >
                 <details className="group">
                   <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
-                    <h3 className="text-[15px] leading-[1.7] font-medium">{item.question}</h3>
+                    <h3 className="text-body2-reading font-medium">{item.question}</h3>
                     <span
                       aria-hidden="true"
-                      className="mt-0.5 shrink-0 text-xl leading-none text-champagne transition-transform duration-300 ease-[var(--ease-soft)] group-open:rotate-45"
+                      className="mt-0.5 shrink-0 text-heading2 text-ink-subtle transition-transform duration-300 ease-[var(--ease-soft)] group-open:rotate-45"
                     >
                       +
                     </span>
                   </summary>
-                  <p className="max-w-[62ch] pb-7 text-[14px] leading-[1.95] text-ink-muted">
+                  <p className="max-w-[62ch] pb-7 text-label1-reading text-ink-muted">
                     {item.answer}
                   </p>
                 </details>

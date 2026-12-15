@@ -78,17 +78,17 @@ export function BeforeAfterCompare({
         </div>
 
         {content.isIllustration && <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[8%] min-h-14 bg-bg" />}
-        <span className="absolute top-4 left-4 bg-ink/70 px-3 py-1.5 text-[12px] tracking-[0.14em] text-white uppercase">
+        <span className="absolute top-4 left-4 bg-ink/70 px-3 py-1.5 text-caption1 text-white">
           {ui.before}
         </span>
-        <span className="absolute top-4 right-4 bg-rose/85 px-3 py-1.5 text-[12px] tracking-[0.14em] text-white uppercase">
+        <span className="absolute top-4 right-4 bg-brand/85 px-3 py-1.5 text-caption1 text-white">
           {ui.after}
         </span>
 
         {/* 중앙 구분선과 핸들 */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-y-0 w-px bg-white/90 shadow-[0_0_12px_rgba(0,0,0,0.25)]"
+          className="pointer-events-none absolute inset-y-0 w-px bg-white/90 shadow-md"
           style={{ left: `${position}%` }}
         >
           <span className="absolute top-1/2 left-1/2 flex size-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/70 bg-white/90 text-ink shadow-lg md:size-11">
@@ -112,14 +112,14 @@ export function BeforeAfterCompare({
           className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
         />
         {content.isIllustration && (
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-ink px-4 py-5 text-center text-[13px] leading-relaxed text-white">
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-ink px-4 py-5 text-center text-label2 text-white">
             {content.notice}
           </div>
         )}
       </div>
 
       {/* §11 접근성 — 이미지에만 의존하지 않고 현재 상태를 텍스트로 제공한다 */}
-      <p aria-live="polite" className="text-[13px] text-ink-muted">
+      <p aria-live="polite" className="text-label2 text-ink-muted">
         {ui.status
           .replace("{before}", String(position))
           .replace("{after}", String(100 - position))}

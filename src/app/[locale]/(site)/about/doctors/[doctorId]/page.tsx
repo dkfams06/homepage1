@@ -33,7 +33,7 @@ export default async function DoctorPage({ params }: Props) {
   if (!doctor) notFound();
 
   return (
-    <Section tone="blush" className="pt-32 md:pt-40">
+    <Section tone="alt" className="pt-32 md:pt-40">
       <Container>
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(320px,0.75fr)_minmax(0,1fr)] lg:gap-24">
           <Reveal>
@@ -45,19 +45,18 @@ export default async function DoctorPage({ params }: Props) {
             />
           </Reveal>
           <Reveal delay={100} className="flex flex-col gap-7">
-            <p className="kicker">{dictionary.home.team.kicker}</p>
             <div className="flex flex-col gap-2">
-              <h1 className="font-serif text-4xl font-medium sm:text-5xl">{doctor.name}</h1>
-              <p className="text-sm text-ink-muted">{doctor.role}</p>
+              <h1 className="text-display3 font-bold sm:text-display2">{doctor.name}</h1>
+              <p className="text-label1 text-ink-muted">{doctor.role}</p>
             </div>
             <ul className="flex flex-wrap gap-2">
               {doctor.specialties.map((specialty) => (
-                <li key={specialty} className="border border-champagne/60 bg-bg px-4 py-2 text-sm text-ink-muted">
+                <li key={specialty} className="border border-line-strong/60 bg-bg px-4 py-2 text-label1 text-ink-muted">
                   {specialty}
                 </li>
               ))}
             </ul>
-            <blockquote className="max-w-[42ch] border-l-2 border-champagne pl-6 font-serif text-xl leading-[1.7]">
+            <blockquote className="max-w-[42ch] border-l-2 border-line-strong pl-6 text-heading2">
               {doctor.philosophy}
             </blockquote>
             <InquiryButton variant="primary" className="self-start">

@@ -21,13 +21,11 @@ export function Container({
  * §12 SEO — 섹션 제목은 H2, 하위 항목은 H3로 계층화한다.
  */
 export function SectionHeading({
-  kicker,
   heading,
   description,
   align = "left",
   className = "",
 }: {
-  kicker?: string;
   heading: ReactNode;
   description?: string;
   align?: "left" | "center";
@@ -37,13 +35,12 @@ export function SectionHeading({
 
   return (
     <Reveal className={`flex flex-col gap-5 ${alignment} ${className}`}>
-      {kicker ? <p className="kicker">{kicker}</p> : null}
-      <h2 className="font-serif text-3xl leading-[1.35] font-medium text-balance sm:text-4xl md:text-[2.75rem]">
+      <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
         {heading}
       </h2>
       {description ? (
         <p
-          className={`max-w-[46ch] text-[15px] leading-[1.85] text-ink-muted ${
+          className={`max-w-[46ch] text-body2-reading text-ink-muted ${
             align === "center" ? "mx-auto" : ""
           }`}
         >
@@ -62,13 +59,13 @@ export function Section({
   children,
 }: {
   id?: string;
-  tone?: "base" | "blush" | "surface";
+  tone?: "base" | "alt" | "surface";
   className?: string;
   children: ReactNode;
 }) {
   const tones = {
     base: "bg-bg",
-    blush: "bg-bg-blush",
+    alt: "bg-bg-alt",
     surface: "bg-surface",
   } as const;
 

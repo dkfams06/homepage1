@@ -47,7 +47,7 @@ export function HeroVideo({ content }: { content: Dictionary["home"]["hero"]["vi
           if (playing) video.current.pause();
           else void video.current.play().catch(() => { setVisible(false); setPlaying(false); });
         }}
-        className="absolute top-24 right-6 z-10 flex min-h-11 items-center gap-2 rounded-full border border-white/40 bg-ink/60 px-4 text-xs text-white transition-colors hover:bg-ink/80 md:top-28 md:right-10"
+        className="absolute top-24 right-6 z-10 flex min-h-11 items-center gap-2 rounded-full border border-white/40 bg-ink/60 px-4 text-caption1 text-white transition-colors hover:bg-ink/80 md:top-28 md:right-10"
       >
         {playing ? <FaPause size={10} aria-hidden="true" /> : <FaPlay size={10} aria-hidden="true" />}
         {playing ? content.pause : content.play}

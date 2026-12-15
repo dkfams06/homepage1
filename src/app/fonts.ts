@@ -1,33 +1,3 @@
-import { Montserrat, Noto_Sans_JP, Noto_Sans_KR, Noto_Sans_SC } from "next/font/google";
-
-// 국내 성형외과 사이트(온리프 포함 비교 6곳)에서 가장 흔한 조합:
-// 한글·본문·제목은 Noto Sans KR, 영문 표시용은 Montserrat.
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-montserrat",
-  display: "swap",
-});
-
-const sansKr = Noto_Sans_KR({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "700"],
-  variable: "--font-sans-kr",
-  display: "swap",
-});
-
-const sansSc = Noto_Sans_SC({
-  weight: ["300", "400", "500", "700"],
-  variable: "--font-sans-sc",
-  display: "swap",
-  preload: false,
-});
-
-const sansJp = Noto_Sans_JP({
-  weight: ["300", "400", "500", "700"],
-  variable: "--font-sans-jp",
-  display: "swap",
-  preload: false,
-});
-
-export const fontVariables = `${montserrat.variable} ${sansKr.variable} ${sansSc.variable} ${sansJp.variable}`;
+// Pretendard JP 가변 글꼴(한국어·영어·일본어)을 직접 호스팅한다.
+// 동적 서브셋이라 페이지에 쓰인 글자 묶음만 내려받는다. 중국어는 globals.css에서 시스템 글꼴로 대체한다.
+import "pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.css";

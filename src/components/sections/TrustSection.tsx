@@ -19,7 +19,6 @@ export function TrustSection({
     <Section id="trust" tone="base">
       <Container>
         <SectionHeading
-          kicker={content.kicker}
           heading={content.heading}
           description={content.description}
           align="center"
@@ -33,9 +32,9 @@ export function TrustSection({
               delay={index * 80}
               className="flex flex-col items-center gap-2 bg-bg px-6 py-9 text-center"
             >
-              <dt className="text-[13px] tracking-wide text-ink-muted">{fact.label}</dt>
-              <dd className="font-display text-4xl text-rose">{fact.value}</dd>
-              <p className="text-[11px] leading-relaxed text-ink-muted/70">{fact.basis}</p>
+              <dt className="text-label2 text-ink-muted">{fact.label}</dt>
+              <dd className="text-display3 text-brand">{fact.value}</dd>
+              <p className="text-caption2 text-ink-muted/70">{fact.basis}</p>
             </Reveal>
           ))}
         </dl>
@@ -48,11 +47,11 @@ export function TrustSection({
               delay={index * 90}
               className="flex flex-col justify-between gap-6 border border-line bg-surface p-8"
             >
-              <blockquote className="font-serif text-[17px] leading-[1.85]">
+              <blockquote className="text-headline2">
                 &ldquo;{review.quote}&rdquo;
               </blockquote>
-              <footer className="flex items-center gap-3 text-[13px] text-ink-muted">
-                <span aria-hidden="true" className="block h-px w-6 bg-champagne" />
+              <footer className="flex items-center gap-3 text-label2 text-ink-muted">
+                <span aria-hidden="true" className="block h-px w-6 bg-line-strong" />
                 <span>
                   {review.author} · {review.meta}
                 </span>
@@ -62,7 +61,7 @@ export function TrustSection({
         </ul>
 
         <Reveal delay={140}>
-          <p className="mt-8 text-center text-[12px] leading-relaxed text-ink-muted/75">
+          <p className="mt-8 text-center text-caption1 text-ink-muted/75">
             {content.notice}
           </p>
         </Reveal>
