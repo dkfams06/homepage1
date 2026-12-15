@@ -2,27 +2,32 @@
 
 /* ---------------------------------------------------------------
    디자인 토큰 — AGENTS.md Design rules
-   색: 몽타주 coolNeutral 회색 단계 + 브랜드 블루 #1746A2
+   색: 크림·모래 바탕, 네이비 강조 섹션, 브랜드 블루 #1746A2
    글자: 몽타주 타이포 체계 (packages/theme/src/theme/typography)
    값을 바꿀 때는 references/design-system.md 표도 함께 고친다.
    --------------------------------------------------------------- */
 @theme {
-  --color-bg: #ffffff;
-  --color-bg-alt: #f7f7f8;
-  --color-surface: #ffffff;
-  --color-ink: #171719;
-  --color-ink-muted: #5a5c63;
-  --color-ink-subtle: #70737c;
-  --color-line: #e1e2e4;
-  --color-line-strong: #c2c4c8;
+  --color-bg: #f6f1e9;
+  --color-bg-alt: #ece4d6;
+  --color-surface: #fbf8f3;
+  --color-ink: #26221e;
+  --color-ink-muted: #5c554c;
+  --color-ink-subtle: #6a6257;
+  --color-line: #ddd3c3;
+  --color-line-strong: #c5b9a6;
   --color-brand: #1746a2;
   --color-brand-strong: #103478;
-  --color-brand-tint: #edf2fa;
-  /* 상태 색. 몽타주 red·green 계열을 작은 글자에서도 4.5:1이 되도록 어둡게 했다. */
-  --color-negative: #d32f2f;
-  --color-positive: #0f7a30;
+  --color-brand-tint: #e3e9f3;
+  /* 강조 섹션(페이지당 하나)과 그 위의 글자색 */
+  --color-deep: #14284f;
+  --color-on-deep: #f6f1e9;
+  --color-on-deep-muted: #c3cbda;
+  /* 상태 색. 크림·모래 바탕 모두에서 4.5:1 이상 */
+  --color-negative: #b3261e;
+  --color-positive: #0b6b2b;
 
   --font-sans: "Pretendard JP Variable", "Pretendard JP", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif KR", "Hiragino Mincho ProN", "Yu Mincho", "Songti SC", "SimSun", ui-serif, serif;
 
   /* Tailwind 기본 글자 크기를 지우고 몽타주 토큰만 남긴다. */
   --text-*: initial;
@@ -115,10 +120,17 @@
     text-rendering: optimizeLegibility;
   }
 
-  /* 몽타주 기준: 제목은 굵게. 크기별 굵기는 클래스로 덮어쓴다. */
+  /* 페이지·섹션 제목만 세리프. 일본어·중국어는 시스템 명조·송체를 먼저 쓴다. */
   h1,
   h2 {
-    font-weight: 700;
+    font-family: var(--font-serif);
+    font-weight: 500;
+  }
+  html[lang="ja"] :is(h1, h2) {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", var(--font-serif);
+  }
+  html[lang="zh"] :is(h1, h2) {
+    font-family: "Songti SC", "SimSun", var(--font-serif);
   }
   h3,
   h4 {
@@ -136,24 +148,13 @@
     outline-offset: 3px;
     border-radius: 2px;
   }
+  /* 네이비 섹션에서는 포커스 링을 밝은 색으로 바꾼다. */
+  [data-tone="deep"] :focus-visible {
+    outline-color: var(--color-on-deep);
+  }
 }
 
 @layer utilities {
-  .marquee-track {
-    animation: marquee var(--marquee-duration, 60s) linear infinite;
-  }
-  .marquee-paused .marquee-track {
-    animation-play-state: paused;
-  }
-  @keyframes marquee {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(-50%);
-    }
-  }
-
   /* 자리표시자 — 이미지가 아직 없을 때 비율만 유지한다 */
   .placeholder-weave {
     background-color: var(--color-bg-alt);
@@ -164,9 +165,6 @@
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
-  }
-  .marquee-track {
-    animation: none;
   }
   *,
   *::before,

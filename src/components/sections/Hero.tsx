@@ -49,7 +49,7 @@ export function Hero({
       <Container className="pt-32 pb-12 md:pt-40 md:pb-20">
         <div className="flex max-w-[640px] flex-col gap-7">
 
-          <h1 className="text-title1 font-bold text-white text-balance sm:text-display2 md:text-display1">
+          <h1 className="text-title1 text-white text-balance sm:text-display2 md:text-display1">
             {content.headline.map((line) => (
               <span key={line} className="block">
                 {line}{" "}

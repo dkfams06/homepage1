@@ -78,7 +78,7 @@ export default async function PostPage({ params }: Props) {
         <Container className="max-w-4xl">
           <Reveal className="flex flex-col gap-6 text-center">
             <p className="text-label2 font-semibold text-brand">{post.category}</p>
-            <h1 className="text-display3 font-bold text-balance sm:text-display2">{post.title}</h1>
+            <h1 className="text-display3 text-balance sm:text-display2">{post.title}</h1>
             <time dateTime={post.date} className="text-label1 text-ink-muted">{date}</time>
           </Reveal>
         </Container>

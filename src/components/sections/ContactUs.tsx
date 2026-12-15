@@ -23,7 +23,7 @@ export function ContactUs({ content, site, ui }: { content: Dictionary["contact"
 
   return (
     <div id="location">
-    <Section id="contact" tone="surface">
+    <Section id="contact" tone="alt">
       <Container>
         <SectionHeading heading={content.heading} description={content.description} className="mb-12" />
         <div className={contactDetails.mapEmbedUrl ? "grid gap-10 lg:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)] lg:gap-14" : "max-w-2xl"}>

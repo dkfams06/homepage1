@@ -142,11 +142,10 @@
     "subLabel": "ホーム",
     "toggle": "ホームのセクション",
     "sections": [
-      {"id": "philosophy", "label": "診療理念"},
-      {"id": "services", "label": "主な施術"},
-      {"id": "team", "label": "医師紹介の試案"},
-      {"id": "blog", "label": "ブログ"},
-      {"id": "contact", "label": "お問い合わせ先"}
+      {"id": "services", "label": "お悩み別の診療"},
+      {"id": "philosophy", "label": "診療の考え方"},
+      {"id": "differences", "label": "クリニック選びの確認事項"},
+      {"id": "contact", "label": "連絡先"}
     ]
   },
   "contact": {
@@ -200,8 +199,7 @@
       "cta": {"label": "クリニック紹介を見る", "href": "/about"},
       "image": {"src": "/images/philosophy.jpg", "alt": "自然光が差し込む落ち着いた空間で、カウンセリングの準備が整えられた様子"}
     },
-    "services": {"heading": "お悩みに合う施術を探す", "description": "分野を選ぶと、代表的な施術と関連するお悩みを確認できます。詳しい説明は各診療ページにあります。"},
-    "marquee": {"heading": "診療分野をすべて見る"},
+    "services": {"heading": "いまのお悩みに近い言葉を選んでください", "description": "選んだ分野の診療案内につながります。どこから見ればよいか迷うときは、いちばん気になる部分から選んでください。"},
     "beforeAfter": {
       "heading": "AI仮想画像で見る比較画面",
       "description": "AIで生成した架空の人物の2つの表現です。スライダーを動かして比較できますが、実際の患者や施術結果を示すものではありません。",
@@ -214,15 +212,6 @@
       "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI仮想比較画像B・実際の患者ではありません"},
       "isIllustration": true,
       "notice": "AI仮想比較・実際の施術結果ではありません"
-    },
-    "body": {
-      "heading": ["ボディの脂肪吸引、", "部位ごとに確認すること"],
-      "description": "同じ体重でも、脂肪のつく位置によって体型の見え方は変わります。カウンセリングでは、減らす部位と残す部位を先に決めます。",
-      "lead": "体型に合わせたボディデザイン",
-      "areas": ["腹部", "ウエスト", "太もも", "二の腕", "背中・ブラライン"],
-      "primaryCta": {"label": "ボディのカウンセリングを申し込む", "href": "#inquire"},
-      "secondaryCta": {"label": "ボディ診療を見る", "href": "/service/body"},
-      "image": {"src": "/images/body-feature.jpg", "alt": "柔らかな自然光の中、控えめな構図で身体のラインを表現したイメージ"}
     },
     "differences": {
       "heading": "クリニック選びで確認したい4つのこと",
@@ -305,6 +294,7 @@
       "name": "目元整形",
       "nameEn": "Eyes",
       "lead": "自然癒着二重術",
+      "quote": "目が小さく、重たく見えます",
       "description": "目の方向やまぶたの厚さ、眉と目の距離まで確認し、自然なラインを設計します。",
       "concerns": ["眠そうな目元", "左右差", "修正手術", "眼瞼矯正"],
       "image": "/images/category-eyes.jpg",
@@ -315,6 +305,7 @@
       "name": "鼻整形",
       "nameEn": "Nose",
       "lead": "鼻筋・鼻先のオーダーメイド整形",
+      "quote": "横顔で鼻が低く見えます",
       "description": "正面と横顔の印象をあわせて見て、鼻筋の高さと鼻先の形を決めます。",
       "concerns": ["低い鼻筋", "丸い鼻先", "曲がった鼻", "鼻の修正手術"],
       "image": "/images/category-nose.jpg",
@@ -325,6 +316,7 @@
       "name": "輪郭形成",
       "nameEn": "Contour",
       "lead": "頬骨・エラの輪郭手術",
+      "quote": "顔が大きく、角ばって見えます",
       "description": "骨の大きさ、顔の長さ、軟部組織をあわせて見て、手術の範囲を決めます。",
       "concerns": ["顔幅", "角張った顎", "頬骨の張り", "左右差"],
       "image": "/images/category-contour.jpg",
@@ -335,6 +327,7 @@
       "name": "リフトアップ",
       "nameEn": "Lifting",
       "lead": "フェイスリフト・糸リフト",
+      "quote": "フェイスラインがたるみ、疲れて見えます",
       "description": "たるみの原因が皮膚、脂肪、深部組織のどこにあるかを見極めて方法を選びます。",
       "concerns": ["ほうれい線", "フェイスラインのたるみ", "頬のボリューム減少", "首のしわ"],
       "image": "/images/category-lifting.jpg",
@@ -345,6 +338,7 @@
       "name": "肌・プチ整形",
       "nameEn": "Skin",
       "lead": "レーザー・注入治療",
+      "quote": "肌のトーンときめが整いません",
       "description": "ダウンタイムと日常生活へ戻る時期を確認し、施術の強度を調整します。",
       "concerns": ["色素", "毛穴", "小じわ", "肌の弾力"],
       "image": "/images/category-skin.jpg",
@@ -355,6 +349,7 @@
       "name": "ボディ",
       "nameEn": "Body",
       "lead": "体型別ボディデザイン",
+      "quote": "運動しても一部だけ細くなりません",
       "description": "部位ごとの脂肪のつき方を確認し、減らす所と残す所を決めます。",
       "concerns": ["腹部", "太もも", "二の腕", "産後の体型"],
       "image": "/images/category-body.jpg",
@@ -482,7 +477,6 @@
       "details": "詳しく見る"
     },
     "services": {"tabLabel": "施術カテゴリー", "concerns": "よくあるお悩み", "detailsSuffix": "詳しく見る", "imageSuffix": "イメージ"},
-    "marquee": {"imageSuffix": "カテゴリー画像", "reduced": "自動スクロール停止中（視差効果を軽減）", "pause": "自動スクロールを停止", "play": "自動スクロールを再開"},
     "beforeAfter": {
       "before": "仮想A",
       "after": "仮想B",

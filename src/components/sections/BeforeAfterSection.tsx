@@ -31,7 +31,7 @@ export function BeforeAfterSection({
 
           <div className="flex flex-col gap-8">
             <Reveal className="flex flex-col gap-5">
-              <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
+              <h2 className="text-title2 text-balance sm:text-display3 md:text-display2">
                 {content.heading}
               </h2>
               <p className="max-w-[46ch] text-body2-reading text-ink-muted">

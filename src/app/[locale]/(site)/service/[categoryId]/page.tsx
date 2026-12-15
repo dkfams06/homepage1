@@ -57,7 +57,7 @@ export default async function CategoryPage({ params }: Props) {
         })} />
         <section className="bg-bg-alt pt-32 pb-8 md:pt-40 md:pb-12">
           <Container>
-            <h1 className="mt-5 max-w-3xl text-display3 font-bold text-balance sm:text-display2">
+            <h1 className="mt-5 max-w-3xl text-display3 text-balance sm:text-display2">
               {dictionary.home.beforeAfter.heading}
             </h1>
           </Container>
@@ -99,7 +99,7 @@ export default async function CategoryPage({ params }: Props) {
           </Reveal>
           <Reveal delay={100} className="flex flex-col gap-7">
             <div className="flex flex-col gap-4">
-              <h1 className="text-display3 font-bold sm:text-display2">{category.name}</h1>
+              <h1 className="text-display3 sm:text-display2">{category.name}</h1>
               <h2 className="text-title3 text-brand">{category.lead}</h2>
               <p className="max-w-[50ch] text-body2-reading text-ink-muted">{category.description}</p>
             </div>

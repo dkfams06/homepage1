@@ -24,7 +24,7 @@ export function PageHero({
           }
         >
           <Reveal className="flex flex-col gap-6">
-            <h1 className="text-display3 font-bold text-balance sm:text-display2 lg:text-display1">
+            <h1 className="text-display3 text-balance sm:text-display2 lg:text-display1">
               {lines.map((line) => (
                 <span key={line} className="block">
                   {line}{" "}

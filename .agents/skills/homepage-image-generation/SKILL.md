@@ -1,6 +1,6 @@
 ---
 name: homepage-image-generation
-description: Plan, generate, review, and save AI-created raster imagery for the LIAN plastic-surgery website. Use when creating or revising hero-adjacent editorials, treatment-category images, body or inquiry visuals, blog thumbnails, or other project image slots. Use Codex built-in image generation without an API key, match the neutral daylight art direction in the image manifest, and never fabricate clinical evidence, doctors, facilities, credentials, patients, or testimonials.
+description: Plan, generate, review, and save AI-created raster imagery for the LIAN plastic-surgery website. Use when creating or revising hero-adjacent editorials, treatment-category images, body or inquiry visuals, blog thumbnails, or other project image slots. Use Codex built-in image generation without an API key, match the warm daylight close-up art direction in the image manifest, and never fabricate clinical evidence, doctors, facilities, credentials, patients, or testimonials.
 ---
 
 # Homepage Image Generation
@@ -27,9 +27,9 @@ Primary request: Create `<subject and scene>`
 Reference: Follow the style anchor in `references/image-manifest.md`: soft natural daylight, clean neutral whites, calm and precise  
 Composition: `<ratio, subject placement, crop-safe area, HTML text negative space>`  
 Lighting: soft natural daylight  
-Palette: clean white, cool light gray, true-to-life skin tones, optional small cool-blue accent  
+Palette: warm natural daylight, soft sand and linen neutrals that sit on a cream page, true-to-life skin tones, optional deep navy accent  
 Constraints: adult Korean or East Asian subject when a person is required; realistic anatomy and skin; no embedded copy  
-Avoid: plastic skin, exaggerated surgery cues, needles, blood, bruising, watermark, logo, text, pink or cream color cast, flowers, neon pink, purple lighting, anatomy errors, celebrity likeness, clinical before-and-after implications
+Avoid: plastic skin, exaggerated surgery cues, needles, blood, bruising, watermark, logo, text, pink or orange color cast, flowers, neon pink, purple lighting, anatomy errors, celebrity likeness, clinical before-and-after implications
 
 Keep prompts concrete and concise. Do not put Korean or English UI copy inside the generated image; the website renders text as localized HTML.
 

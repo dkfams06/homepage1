@@ -47,7 +47,7 @@ export default async function InquirePage({ params }: Props) {
         <Container>
           <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(320px,0.8fr)] lg:gap-24">
             <Reveal className="flex flex-col gap-7">
-              <h1 className="text-display3 font-bold text-balance sm:text-display2">
+              <h1 className="text-display3 text-balance sm:text-display2">
                 {content.heading.map((line) => (
                   <span key={line} className="block">{line}{" "}</span>
                 ))}

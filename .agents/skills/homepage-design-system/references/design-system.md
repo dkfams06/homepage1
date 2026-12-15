@@ -4,39 +4,44 @@
 
 ## Design idea
 
-깨끗한 흰 배경, 한 가지 파란 브랜드 색, Pretendard와 몽타주 타이포 체계로 정돈된 정보형 클리닉 사이트. 장식보다 정보의 순서와 읽기 편한 문장으로 신뢰를 만든다.
+따뜻한 크림 바탕, 세리프 제목, 네이비 강조 섹션 하나로 차분한 에디토리얼 클리닉 사이트를 만든다. 섹션 수를 줄이고 한 화면에 메시지 하나만 둔다. 사용자가 자기 고민을 고르면 맞는 진료 페이지로 이어진다.
 
-참고한 외부 시스템:
+참고한 외부 자료:
 
-- 원티드 몽타주(montage-web, MIT): 타이포 체계, coolNeutral 회색 단계. 패키지는 설치하지 않고 값만 옮겼다.
+- 원티드 몽타주(montage-web, MIT): 타이포 크기 체계, 폼 부품 패턴. 패키지는 설치하지 않고 값만 옮겼다.
 - 당근 SEED(seed-design, Apache-2.0): 모바일 상호작용 패턴과 headless 동작 참고용.
+- 국내 눈 성형 전문 클리닉 사이트: 상황별로 먼저 나누는 메뉴, 사용자 말투의 고민 선택 카드, 밝은 섹션과 어두운 섹션의 교차. 구조만 참고하고 로고·문구·사진·색은 가져오지 않는다.
 
 ## Color tokens
 
 `src/app/globals.css`의 `@theme`에 정의한다. 컴포넌트는 Tailwind 클래스(`bg-brand`, `text-ink-muted` 등)로만 참조한다.
 
-| Token | Value | Source | Use |
-| --- | --- | --- | --- |
-| `--color-bg` | `#FFFFFF` | common 100 | 기본 배경 |
-| `--color-bg-alt` | `#F7F7F8` | coolNeutral 99 | 교차 섹션 배경 |
-| `--color-surface` | `#FFFFFF` | common 100 | 카드, 입력창 |
-| `--color-ink` | `#171719` | coolNeutral 10 | 본문, 제목 |
-| `--color-ink-muted` | `#5A5C63` | coolNeutral 40 | 보조 문장 |
-| `--color-ink-subtle` | `#70737C` | coolNeutral 50 | 캡션, 메타 정보 |
-| `--color-line` | `#E1E2E4` | coolNeutral 96 | 기본 테두리, 구분선 |
-| `--color-line-strong` | `#C2C4C8` | coolNeutral 90 | 강조 구분선, 입력창 테두리 |
-| `--color-brand` | `#1746A2` | LIAN brand | 주요 버튼, 링크, 포커스 |
-| `--color-brand-strong` | `#103478` | brand 진하게 | 주요 버튼 hover |
-| `--color-brand-tint` | `#EDF2FA` | brand 옅게 | 선택 상태, 조용한 배지 |
-| `--color-negative` | `#D32F2F` | 몽타주 red를 어둡게 | 입력 오류 테두리와 오류 문구 |
-| `--color-positive` | `#0F7A30` | 몽타주 green을 어둡게 | 완료·성공 문구 |
+| Token | Value | Use |
+| --- | --- | --- |
+| `--color-bg` | `#F6F1E9` | 기본 바탕(크림) |
+| `--color-bg-alt` | `#ECE4D6` | 교차 섹션 바탕(모래색) |
+| `--color-surface` | `#FBF8F3` | 카드, 입력창, 패널 |
+| `--color-ink` | `#26221E` | 본문, 제목 |
+| `--color-ink-muted` | `#5C554C` | 보조 문장 |
+| `--color-ink-subtle` | `#6A6257` | 캡션, 메타 정보, placeholder |
+| `--color-line` | `#DDD3C3` | 기본 테두리, 구분선 |
+| `--color-line-strong` | `#C5B9A6` | 강조 구분선, 입력창 테두리 |
+| `--color-brand` | `#1746A2` | 주요 버튼, 링크, 포커스 |
+| `--color-brand-strong` | `#103478` | 주요 버튼 hover |
+| `--color-brand-tint` | `#E3E9F3` | 선택 상태, 조용한 배지 |
+| `--color-deep` | `#14284F` | 강조 섹션 바탕(네이비), 페이지당 하나 |
+| `--color-on-deep` | `#F6F1E9` | 네이비 위 제목·본문 |
+| `--color-on-deep-muted` | `#C3CBDA` | 네이비 위 보조 문장 |
+| `--color-negative` | `#B3261E` | 입력 오류 테두리와 오류 문구 |
+| `--color-positive` | `#0B6B2B` | 완료·성공 문구 |
 
-Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on brand 약 8.4:1, negative on bg 약 5.0:1, positive on bg 약 5.5:1. 몽타주 원래 값(`#FF4242` 3.4:1, `#00BF40` 2.5:1)은 작은 글자 대비가 모자라 쓰지 않는다. `ink-subtle`은 12px 이상 보조 정보에만 쓴다.
+Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.3:1(bg-alt 위 4.8:1), brand 7.7:1, negative 5.8:1, positive 5.9:1. 흰 글자 on brand 8.6:1, on-deep on deep 12.9:1, on-deep-muted on deep 8.9:1. 모래색 `bg-alt` 위에서도 모든 글자색이 4.5:1을 넘는다.
 
 ## Typography
 
-- Font: Pretendard JP(한국어·영어·일본어). 중국어는 `PingFang SC`, `Microsoft YaHei` 등 시스템 글꼴로 대체한다.
-- Weights: 400, 500, 600, 700. 제목은 600 또는 700.
+- 본문 글꼴: Pretendard JP(한국어·영어·일본어). 중국어는 `PingFang SC`, `Microsoft YaHei` 등 시스템 글꼴로 대체한다.
+- 제목 글꼴: H1·H2만 `font-serif`(Noto Serif KR, `@fontsource/noto-serif-kr` 500·600). 일본어는 `Hiragino Mincho ProN`·`Yu Mincho`, 중국어는 `Songti SC`·`SimSun` 시스템 글꼴로 대체한다. 전역 스타일에서 h1·h2에 적용되어 있으므로 컴포넌트에서 따로 지정하지 않는다.
+- Weights: 400, 500, 600, 700. 세리프 제목은 500(큰 제목) 또는 600(작은 제목). 산세리프 H3은 600.
 - 아래 토큰 외의 글자 크기(`text-sm`, `text-[14px]` 등)는 쓰지 않는다. Tailwind 기본 크기는 `@theme`에서 제거했다.
 - 줄높이와 자간은 토큰에 포함되어 있다. `leading-*`, `tracking-*`를 덧붙이지 않는다.
 
@@ -67,7 +72,9 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 ## Layout
 
 - 최대 콘텐츠 폭 1280px, 좌우 여백은 반응형으로 넉넉하게.
-- `bg`와 `bg-alt`를 번갈아 섹션 리듬을 만든다. 장식용 배경 이미지나 그라데이션은 쓰지 않는다.
+- `bg`(크림)와 `bg-alt`(모래)를 번갈아 섹션 리듬을 만든다. 페이지에서 가장 중요한 메시지 하나만 `deep`(네이비) 섹션으로 둔다. 장식용 배경 이미지, 그라데이션, 물결 구분선은 쓰지 않는다.
+- 한 화면에 메시지 하나. 홈은 히어로 → 고민 선택 → 진료 원칙(네이비) → 병원 고를 때 확인할 것 → 상담 순서로 짧게 둔다.
+- 사진은 크게 자른 클로즈업 한 장을 섹션의 주인공으로 쓴다. 작은 사진 여러 장을 격자로 늘어놓지 않는다.
 - 섹션 제목 위에 영문 키커를 두지 않는다. 섹션은 H2 제목과 짧은 설명으로 시작한다.
 - 목록에 장식용 번호(01, 02)를 붙이지 않는다. 순서가 의미 있는 절차(Process)에만 숫자를 쓴다.
 
@@ -80,8 +87,9 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 | 부품 | 파일 | 조합 |
 | --- | --- | --- |
 | `Container` | `ui/Section.tsx` | 최대 폭 1280, 좌우 `px-6` → `md:px-10` |
-| `Section` | `ui/Section.tsx` | `tone`: `base`(`bg-bg`) · `alt`(`bg-bg-alt`) · `surface`(`bg-surface`), 상하 `py-20` → `md:py-28` → `lg:py-32` |
-| `SectionHeading` | `ui/Section.tsx` | H2 `text-title2` → `sm:text-display3` → `md:text-display2`, 700. 설명 `text-body2-reading text-ink-muted`, 최대 46자 폭 |
+| `Section` | `ui/Section.tsx` | `tone`: `base`(`bg-bg`) · `alt`(`bg-bg-alt`) · `surface`(`bg-surface`) · `deep`(`bg-deep text-on-deep`, 페이지당 하나), 상하 `py-20` → `md:py-28` → `lg:py-32` |
+| `SectionHeading` | `ui/Section.tsx` | H2 세리프 500, `text-title2` → `sm:text-display3` → `md:text-display2`. 설명 `text-body2-reading text-ink-muted`(네이비 위에서는 `text-on-deep-muted`), 최대 46자 폭. `onDeep`으로 네이비 섹션용 색을 쓴다 |
+| `ConcernCards` | `sections/ConcernCards.tsx` | 사용자 말투의 고민 문장(세리프 아님, `text-heading1`)과 태그 칩, 진료 페이지로 가는 `quiet` 링크. 카드는 `bg-surface border-line` |
 | `PageHero` | `ui/PageHero.tsx` | 배경 `bg-bg-alt`. H1 `text-display3` → `sm:text-display2` → `lg:text-display1`, 700. 설명 `text-body2-reading` → `md:text-body1-reading`, `text-ink-muted` |
 
 ### 버튼

@@ -146,7 +146,7 @@ test("faq is reachable from the footer, expands, and exposes structured data", a
 });
 
 test("comparison supports keyboard and pointer dragging", async ({ page }) => {
-  await page.goto("/en");
+  await page.goto("/en/service/eyes");
   const slider = page.locator('#comparison input[type="range"]');
   await slider.scrollIntoViewIfNeeded();
   await slider.focus();
@@ -165,31 +165,12 @@ test("comparison supports keyboard and pointer dragging", async ({ page }) => {
   expect(Number(await slider.inputValue())).toBeLessThanOrEqual(30);
 });
 
-test("marquee respects reduced motion and preserves localized links", async ({ page }) => {
+test("concern cards link every category with the locale kept", async ({ page }) => {
   await page.goto("/en");
-  const pause = page.locator("#categories button");
-  await expect(pause).toBeDisabled();
-  await expect(pause).toHaveText(en.ui.marquee.reduced);
-  const scroller = page.locator("#categories .overflow-x-auto");
-  const start = await scroller.evaluate(el => el.scrollLeft);
-  await page.waitForTimeout(250);
-  expect(await scroller.evaluate(el => el.scrollLeft)).toBe(start);
-  await expect(page.locator('#categories a:not([aria-hidden="true"])').first()).toHaveAttribute("href", "/en/service/eyes");
-});
-
-test("marquee pause control stops automatic movement", async ({ page }) => {
-  await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto("/en");
-  const pause = page.locator("#categories button");
-  await pause.scrollIntoViewIfNeeded();
-  await expect(pause).toBeEnabled();
-  await pause.click();
-  await expect(pause).toHaveAttribute("aria-pressed", "true");
-  const scroller = page.locator("#categories .overflow-x-auto");
-  const start = await scroller.evaluate(el => el.scrollLeft);
-  await page.waitForTimeout(250);
-  expect(await scroller.evaluate(el => el.scrollLeft)).toBe(start);
-  await pause.click();
-  await expect(pause).toHaveAttribute("aria-pressed", "false");
-  await expect.poll(() => scroller.evaluate(el => el.scrollLeft)).toBeGreaterThan(start);
+  const cards = page.locator("#services > div > ul > li");
+  await expect(cards).toHaveCount(en.categories.length);
+  for (const [index, category] of en.categories.entries()) {
+    await expect(cards.nth(index)).toContainText(category.quote);
+    await expect(cards.nth(index).locator("a")).toHaveAttribute("href", `/en${category.href}`);
+  }
 });

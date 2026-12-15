@@ -1,6 +1,6 @@
 ---
 name: homepage-design-system
-description: Apply the LIAN plastic-surgery website's design system. Use for any UI, UX, page, component, responsive layout, interaction, content presentation, accessibility, or visual review task in this repository. White and cool-neutral surfaces, one brand blue (#1746A2), Pretendard with the Montage type scale, token-only values, and locale-aware implementation for every user-facing feature.
+description: Apply the LIAN plastic-surgery website's design system. Use for any UI, UX, page, component, responsive layout, interaction, content presentation, accessibility, or visual review task in this repository. Warm cream surfaces with one navy emphasis section per page, serif H1/H2 (Noto Serif KR) over Pretendard body text with the Montage type scale, one brand blue (#1746A2), token-only values, and locale-aware implementation for every user-facing feature.
 ---
 
 # Homepage Design System
@@ -23,7 +23,8 @@ Keep every page on the same tokens and patterns. The Design rules in `AGENTS.md`
 - Use only theme tokens for color, type size, spacing, and radius. No hex, rgb, or arbitrary px classes in components.
 - One brand color, `--color-brand` (#1746A2). One brand-filled button per section.
 - Use only the Montage type tokens (`text-display1` … `text-caption2`). Do not add `leading-*` or `tracking-*` on top of them.
-- No English letter-spaced kickers above headings, cream or ivory backgrounds, serif headings, italic emphasis, tilted cards, gradients, decorative shadows, decorative 01/02/03 numbering, or blanket reveal animations.
+- Serif only on H1 and H2. No English letter-spaced kickers above headings, italic emphasis, tilted cards, gradients, wave dividers, decorative shadows, decorative 01/02/03 numbering, intro screens, scroll-jacking, or blanket reveal animations.
+- Take structure and patterns from reference sites, never their logo, copy, photos, or color combination.
 - Keep one H1 per page and preserve semantic heading order.
 - Keep visible copy outside components in localized content dictionaries.
 - Preserve `prefers-reduced-motion` behavior and keyboard access for interactive UI.

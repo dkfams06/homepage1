@@ -24,23 +24,26 @@ export function SectionHeading({
   heading,
   description,
   align = "left",
+  onDeep = false,
   className = "",
 }: {
   heading: ReactNode;
   description?: string;
   align?: "left" | "center";
+  /** 네이비(deep) 섹션 안에서 쓸 때 설명 글자색을 바꾼다. */
+  onDeep?: boolean;
   className?: string;
 }) {
   const alignment = align === "center" ? "items-center text-center" : "items-start";
 
   return (
     <Reveal className={`flex flex-col gap-5 ${alignment} ${className}`}>
-      <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
+      <h2 className="text-title2 text-balance sm:text-display3 md:text-display2">
         {heading}
       </h2>
       {description ? (
         <p
-          className={`max-w-[46ch] text-body2-reading text-ink-muted ${
+          className={`max-w-[46ch] text-body2-reading ${onDeep ? "text-on-deep-muted" : "text-ink-muted"} ${
             align === "center" ? "mx-auto" : ""
           }`}
         >
@@ -59,7 +62,7 @@ export function Section({
   children,
 }: {
   id?: string;
-  tone?: "base" | "alt" | "surface";
+  tone?: "base" | "alt" | "surface" | "deep";
   className?: string;
   children: ReactNode;
 }) {
@@ -67,10 +70,12 @@ export function Section({
     base: "bg-bg",
     alt: "bg-bg-alt",
     surface: "bg-surface",
+    // 페이지에서 가장 중요한 메시지 하나에만 쓴다.
+    deep: "bg-deep text-on-deep",
   } as const;
 
   return (
-    <section id={id} className={`${tones[tone]} py-20 md:py-28 lg:py-32 ${className}`}>
+    <section id={id} data-tone={tone} className={`${tones[tone]} py-20 md:py-28 lg:py-32 ${className}`}>
       {children}
     </section>
   );

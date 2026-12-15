@@ -21,12 +21,12 @@ export function InquireCta({
   locale: Locale;
 }) {
   return (
-    <Section id="inquire" tone="alt">
+    <Section id="inquire" tone="base">
       <Container>
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:gap-20">
           <div className="flex flex-col gap-8">
             <Reveal className="flex flex-col gap-5">
-              <h2 className="text-title2 font-bold text-balance sm:text-display3 md:text-display2">
+              <h2 className="text-title2 text-balance sm:text-display3 md:text-display2">
                 {content.heading.map((line) => (
                   <span key={line} className="block">
                     {line}{" "}

@@ -9,7 +9,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
  */
 export function Process({ content }: { content: Dictionary["home"]["process"] }) {
   return (
-    <Section id="process" tone="surface">
+    <Section id="process" tone="alt">
       <Container>
         <SectionHeading
           heading={content.heading}

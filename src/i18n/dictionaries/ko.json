@@ -146,10 +146,9 @@
     "subLabel": "홈",
     "toggle": "메인페이지 섹션",
     "sections": [
-      {"id": "philosophy", "label": "진료 철학"},
-      {"id": "services", "label": "핵심 시술"},
-      {"id": "team", "label": "의료진 소개 시안"},
-      {"id": "blog", "label": "블로그"},
+      {"id": "services", "label": "고민별 진료"},
+      {"id": "philosophy", "label": "진료 원칙"},
+      {"id": "differences", "label": "병원 고를 때 확인할 것"},
       {"id": "contact", "label": "연락처"}
     ]
   },
@@ -208,8 +207,7 @@
       "cta": {"label": "병원 소개 보기", "href": "/about"},
       "image": {"src": "/images/philosophy.jpg", "alt": "자연광이 드는 공간에서 상담을 준비하는 모습"}
     },
-    "services": {"heading": "고민에 맞는 시술 찾기", "description": "관심 분야를 고르면 대표 시술과 관련 고민을 볼 수 있습니다. 자세한 설명은 진료 페이지에 있습니다."},
-    "marquee": {"heading": "진료 분야 전체 보기"},
+    "services": {"heading": "지금 고민과 가까운 문장을 고르세요", "description": "고른 분야의 진료 안내로 이어집니다. 어디서부터 볼지 정하지 못했다면 가장 신경 쓰이는 부분부터 고르세요."},
     "beforeAfter": {
       "heading": "AI 가상 이미지로 보는 비교 화면",
       "description": "AI로 만든 가상 인물의 두 가지 표현입니다. 슬라이더를 움직여 비교할 수 있으며 실제 환자나 시술 결과를 나타내지 않습니다.",
@@ -222,15 +220,6 @@
       "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI 가상 비교 이미지 B · 실제 환자 아님"},
       "isIllustration": true,
       "notice": "AI 가상 비교 · 실제 시술 결과 아님"
-    },
-    "body": {
-      "heading": ["바디 지방 성형,", "부위별로 확인할 것"],
-      "description": "같은 체중이라도 지방이 놓인 위치에 따라 체형이 달라 보입니다. 상담에서는 줄일 부위와 남길 부위를 먼저 정합니다.",
-      "lead": "체형별 지방 성형",
-      "areas": ["복부", "허리", "허벅지", "팔뚝", "등 · 브라라인"],
-      "primaryCta": {"label": "바디 상담 신청하기", "href": "#inquire"},
-      "secondaryCta": {"label": "바디 진료 보기", "href": "/service/body"},
-      "image": {"src": "/images/body-feature.jpg", "alt": "부드러운 자연광 아래 바디 라인을 절제된 구도로 표현한 이미지"}
     },
     "differences": {
       "heading": "병원을 고를 때 확인할 네 가지",
@@ -313,6 +302,7 @@
       "name": "눈 성형",
       "nameEn": "Eyes",
       "lead": "자연유착 쌍꺼풀",
+      "quote": "눈이 작고 답답해 보여요",
       "description": "눈매의 방향과 두께, 이마와 눈썹의 거리까지 함께 보고 라인을 설계합니다.",
       "concerns": ["졸려 보이는 눈", "짝눈", "재수술", "눈매 교정"],
       "image": "/images/category-eyes.jpg",
@@ -323,6 +313,7 @@
       "name": "코 성형",
       "nameEn": "Nose",
       "lead": "맞춤 콧대·코끝 성형",
+      "quote": "옆모습에서 코가 낮아 보여요",
       "description": "정면과 측면 인상을 함께 보고 콧대 높이와 코끝 모양을 정합니다.",
       "concerns": ["낮은 콧대", "복코", "휜코", "코 재수술"],
       "image": "/images/category-nose.jpg",
@@ -333,6 +324,7 @@
       "name": "안면 윤곽",
       "nameEn": "Contour",
       "lead": "광대 · 사각턱 윤곽 수술",
+      "quote": "얼굴이 넓고 각져 보여요",
       "description": "뼈의 크기와 얼굴 길이, 연부 조직을 함께 보고 수술 범위를 정합니다.",
       "concerns": ["넓은 얼굴", "각진 턱", "돌출 광대", "비대칭"],
       "image": "/images/category-contour.jpg",
@@ -343,6 +335,7 @@
       "name": "리프팅",
       "nameEn": "Lifting",
       "lead": "안면 거상·실 리프팅",
+      "quote": "턱선이 처지고 피곤해 보여요",
       "description": "처짐의 원인이 피부인지 지방인지 근막인지 구분한 뒤 방법을 정합니다.",
       "concerns": ["팔자 주름", "턱선 처짐", "볼 꺼짐", "목주름"],
       "image": "/images/category-lifting.jpg",
@@ -353,6 +346,7 @@
       "name": "피부 · 쁘띠",
       "nameEn": "Skin",
       "lead": "레이저 · 주사 시술",
+      "quote": "피부 톤과 결이 고르지 않아요",
       "description": "회복 기간과 일상 복귀 시점을 먼저 확인하고 시술 강도를 조절합니다.",
       "concerns": ["색소", "모공", "잔주름", "피부 탄력"],
       "image": "/images/category-skin.jpg",
@@ -363,6 +357,7 @@
       "name": "바디",
       "nameEn": "Body",
       "lead": "체형별 지방 성형",
+      "quote": "운동해도 한 부위만 빠지지 않아요",
       "description": "부위별 지방 분포를 확인하고 줄일 곳과 남길 곳을 정합니다.",
       "concerns": ["복부", "허벅지", "팔뚝", "출산 후 체형"],
       "image": "/images/category-body.jpg",
@@ -490,7 +485,6 @@
       "details": "자세히 보기"
     },
     "services": {"tabLabel": "시술 카테고리", "concerns": "관련 고민", "detailsSuffix": "자세히 보기", "imageSuffix": "대표 이미지"},
-    "marquee": {"imageSuffix": "카테고리 이미지", "reduced": "자동 이동 꺼짐 (모션 감소 설정)", "pause": "자동 이동 멈춤", "play": "자동 이동 재생"},
     "beforeAfter": {
       "before": "가상 A",
       "after": "가상 B",

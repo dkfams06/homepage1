@@ -126,11 +126,10 @@
     "subLabel": "首页",
     "toggle": "首页版块",
     "sections": [
-      {"id": "philosophy", "label": "诊疗理念"},
-      {"id": "services", "label": "核心项目"},
-      {"id": "team", "label": "医疗团队介绍草案"},
-      {"id": "blog", "label": "博客"},
-      {"id": "contact", "label": "联系我们"}
+      {"id": "services", "label": "按困扰查看诊疗"},
+      {"id": "philosophy", "label": "诊疗原则"},
+      {"id": "differences", "label": "选择医院时确认"},
+      {"id": "contact", "label": "联系方式"}
     ]
   },
   "contact": {
@@ -184,8 +183,7 @@
       "cta": {"label": "查看医院介绍", "href": "/about"},
       "image": {"src": "/images/philosophy.jpg", "alt": "自然光照入的安静空间，已做好咨询准备"}
     },
-    "services": {"heading": "按困扰查找项目", "description": "选择感兴趣的领域，可查看代表项目和相关困扰。详细说明请见各诊疗页面。"},
-    "marquee": {"heading": "查看全部诊疗领域"},
+    "services": {"heading": "选择最接近您困扰的一句话", "description": "选择后将进入该领域的诊疗说明。如果不知道从哪里开始，请先选择最在意的部分。"},
     "beforeAfter": {
       "heading": "用AI虚拟图像查看对比画面",
       "description": "同一虚拟人物的两种AI生成图像。可拖动滑块进行比较；图像不代表真实患者或治疗效果。",
@@ -198,15 +196,6 @@
       "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI虚拟对比图B · 非真实患者"},
       "isIllustration": true,
       "notice": "AI虚拟对比 · 非真实治疗效果"
-    },
-    "body": {
-      "heading": ["身体吸脂塑形，", "按部位需要确认的事项"],
-      "description": "即使体重相同，脂肪分布的位置不同，体形看起来也不同。咨询时会先确定要减少和保留的部位。",
-      "lead": "基于体型的脂肪塑形",
-      "areas": ["腹部", "腰部", "大腿", "上臂", "背部及内衣线"],
-      "primaryCta": {"label": "申请身体咨询", "href": "#inquire"},
-      "secondaryCta": {"label": "查看身体诊疗", "href": "/service/body"},
-      "image": {"src": "/images/body-feature.jpg", "alt": "柔和自然光下，以克制构图呈现身体线条的画面"}
     },
     "differences": {
       "heading": "选择医院时要确认的四件事",
@@ -281,6 +270,7 @@
       "name": "眼部整形",
       "nameEn": "Eyes",
       "lead": "自然粘连双眼皮",
+      "quote": "眼睛显得小又不够有神",
       "description": "综合考虑眼裂方向、眼睑厚度以及眉眼间距后设计自然线条。",
       "concerns": ["眼神显疲惫", "双眼不对称", "修复手术", "眼睑矫正"],
       "image": "/images/category-eyes.jpg",
@@ -291,6 +281,7 @@
       "name": "鼻部整形",
       "nameEn": "Nose",
       "lead": "定制鼻梁与鼻尖塑形",
+      "quote": "侧面看鼻子显得低",
       "description": "同时查看正面和侧面印象，确定鼻梁高度和鼻尖形状。",
       "concerns": ["鼻梁偏低", "鼻头宽大", "鼻部歪斜", "鼻修复"],
       "image": "/images/category-nose.jpg",
@@ -301,6 +292,7 @@
       "name": "面部轮廓",
       "nameEn": "Contour",
       "lead": "颧骨与下颌角轮廓手术",
+      "quote": "脸显得宽而有棱角",
       "description": "综合考虑骨骼大小、面部长度和软组织，确定手术范围。",
       "concerns": ["面部偏宽", "下颌角明显", "颧骨突出", "面部不对称"],
       "image": "/images/category-contour.jpg",
@@ -311,6 +303,7 @@
       "name": "面部提升",
       "nameEn": "Lifting",
       "lead": "面部拉皮与线雕提升",
+      "quote": "下颌线下垂，看起来疲惫",
       "description": "先判断松弛源自皮肤、脂肪还是深层组织，再选择合适方法。",
       "concerns": ["法令纹", "下颌线松弛", "面部凹陷", "颈纹"],
       "image": "/images/category-lifting.jpg",
@@ -321,6 +314,7 @@
       "name": "皮肤与微整形",
       "nameEn": "Skin",
       "lead": "激光与注射治疗",
+      "quote": "肤色和肤质不均匀",
       "description": "根据恢复期与回归日常生活的时间安排，调整治疗强度。",
       "concerns": ["色素问题", "毛孔", "细纹", "皮肤弹性"],
       "image": "/images/category-skin.jpg",
@@ -331,6 +325,7 @@
       "name": "身体塑形",
       "nameEn": "Body",
       "lead": "个性化身体轮廓塑形",
+      "quote": "运动后某个部位还是瘦不下来",
       "description": "确认各部位的脂肪分布，决定要减少和保留的位置。",
       "concerns": ["腹部", "大腿", "上臂", "产后体型"],
       "image": "/images/category-body.jpg",
@@ -458,7 +453,6 @@
       "details": "查看详情"
     },
     "services": {"tabLabel": "诊疗项目分类", "concerns": "常见困扰", "detailsSuffix": "了解详情", "imageSuffix": "代表图片"},
-    "marquee": {"imageSuffix": "分类图片", "reduced": "自动滚动已关闭（减少动态效果）", "pause": "暂停自动滚动", "play": "继续自动滚动"},
     "beforeAfter": {
       "before": "虚拟A",
       "after": "虚拟B",

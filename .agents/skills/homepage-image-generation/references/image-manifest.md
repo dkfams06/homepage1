@@ -2,9 +2,9 @@
 
 ## Style anchor
 
-The site was rebranded to white and cool-neutral surfaces with one brand blue (#1746A2). `public/images/hero.png` (pink peony editorial) belongs to the previous brand and is scheduled for replacement; do not use it as a style reference.
+The site uses warm cream surfaces, serif headings, one navy emphasis section per page and one brand blue (#1746A2). `public/images/hero.png` (pink peony editorial) belongs to the previous brand and is scheduled for replacement; do not use it as a style reference.
 
-Match this direction for every new image: soft natural daylight, clean neutral whites and cool light grays, true-to-life skin tones, realistic texture, calm composition, and restrained depth of field. Small cool-blue accents are allowed; no pink or cream color casts, no flowers or decorative props.
+Match this direction for every new image: soft warm daylight, close crops (eye, profile, hand, fabric) that can fill a section, sand and linen neutrals that sit on the cream page, true-to-life skin tones, realistic texture, and restrained depth of field. A deep navy accent is allowed; no pink or orange color cast, no flowers or decorative props. Do not imitate another clinic's photography.
 
 ## Generative slots
 
@@ -39,6 +39,6 @@ Actual clinic interiors, equipment, credentials, testimonial people, or patient 
 - Realistic eyes, teeth, ears, hands, limbs, hair, and skin
 - No recognizable celebrity or supplied-person imitation
 - No clinical-result implication
-- Palette and light follow the neutral daylight style anchor
+- Palette and light follow the warm daylight close-up style anchor
 - Important subject matter remains clear when center-cropped
 - Selected project-bound asset is stored at the manifest path

@@ -158,11 +158,10 @@
     "subLabel": "Home",
     "toggle": "Homepage sections",
     "sections": [
-      {"id": "philosophy", "label": "Our philosophy"},
-      {"id": "services", "label": "Treatments"},
-      {"id": "team", "label": "Medical team draft"},
-      {"id": "blog", "label": "Journal"},
-      {"id": "contact", "label": "Contact us"}
+      {"id": "services", "label": "Treatments by concern"},
+      {"id": "philosophy", "label": "Our principles"},
+      {"id": "differences", "label": "Choosing a clinic"},
+      {"id": "contact", "label": "Contact"}
     ]
   },
   "contact": {
@@ -224,10 +223,9 @@
       "image": {"src": "/images/philosophy.jpg", "alt": "A calm, naturally lit space prepared for a consultation"}
     },
     "services": {
-      "heading": "Find a procedure for your concern",
-      "description": "Choose an area to see its main procedures and related concerns. Each treatment page has the full details."
+      "heading": "Pick the sentence closest to your concern",
+      "description": "It leads to the treatment guide for that area. If you are not sure where to start, pick what bothers you most."
     },
-    "marquee": {"heading": "See all treatment areas"},
     "beforeAfter": {
       "heading": "A comparison view using AI-generated images",
       "description": "Two AI-generated variations of a fictional person. Move the slider to compare them. These are not a real patient or treatment results.",
@@ -240,15 +238,6 @@
       "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI comparison image B · not a real patient"},
       "isIllustration": true,
       "notice": "AI illustration · not a real treatment result"
-    },
-    "body": {
-      "heading": ["Body liposculpture:", "what to check for each area"],
-      "description": "At the same weight, where fat sits changes how a figure looks. In consultation we first decide which areas to reduce and which to keep.",
-      "lead": "Proportion-led body contouring",
-      "areas": ["Abdomen", "Waist", "Thighs", "Upper arms", "Back & bra line"],
-      "primaryCta": {"label": "Request a body consultation", "href": "#inquire"},
-      "secondaryCta": {"label": "See body treatments", "href": "/service/body"},
-      "image": {"src": "/images/body-feature.jpg", "alt": "A restrained editorial image of a body silhouette in soft natural light"}
     },
     "differences": {
       "heading": "Four things to check when choosing a clinic",
@@ -370,6 +359,7 @@
       "name": "Eye Surgery",
       "nameEn": "Eyes",
       "lead": "Natural-adhesion eyelid surgery",
+      "quote": "My eyes look small and heavy",
       "description": "We consider eye direction, lid thickness, and the distance between brow and eye before defining a crease.",
       "concerns": ["Tired-looking eyes", "Asymmetry", "Revision", "Ptosis"],
       "image": "/images/category-eyes.jpg",
@@ -380,6 +370,7 @@
       "name": "Rhinoplasty",
       "nameEn": "Nose",
       "lead": "Personalized bridge and tip refinement",
+      "quote": "My nose looks flat from the side",
       "description": "We look at the front and side profile together to set bridge height and tip shape.",
       "concerns": ["Low bridge", "Wide tip", "Deviated nose", "Revision"],
       "image": "/images/category-nose.jpg",
@@ -390,6 +381,7 @@
       "name": "Facial Contour",
       "nameEn": "Contour",
       "lead": "Cheekbone and jaw contouring",
+      "quote": "My face looks wide and angular",
       "description": "We consider bone size, face length and soft tissue together to set the scope of surgery.",
       "concerns": ["Wide face", "Angular jaw", "Prominent cheekbones", "Asymmetry"],
       "image": "/images/category-contour.jpg",
@@ -400,6 +392,7 @@
       "name": "Lifting",
       "nameEn": "Lifting",
       "lead": "Facelift and thread lifting",
+      "quote": "My jawline sags and I look tired",
       "description": "We identify whether laxity comes from skin, volume, or deeper tissue before choosing an approach.",
       "concerns": ["Smile lines", "Jawline laxity", "Volume loss", "Neck lines"],
       "image": "/images/category-lifting.jpg",
@@ -410,6 +403,7 @@
       "name": "Skin & Injectables",
       "nameEn": "Skin",
       "lead": "Laser and injectable treatments",
+      "quote": "My skin tone and texture are uneven",
       "description": "Downtime and your return to daily life guide the intensity and sequence of care.",
       "concerns": ["Pigmentation", "Pores", "Fine lines", "Elasticity"],
       "image": "/images/category-skin.jpg",
@@ -420,6 +414,7 @@
       "name": "Body",
       "nameEn": "Body",
       "lead": "Individualized body contouring",
+      "quote": "One area won't slim down even with exercise",
       "description": "We check fat distribution by area and decide where to reduce and where to keep.",
       "concerns": ["Abdomen", "Thighs", "Upper arms", "Post-pregnancy shape"],
       "image": "/images/category-body.jpg",
@@ -547,7 +542,6 @@
       "details": "View details"
     },
     "services": {"tabLabel": "Treatment categories", "concerns": "Common concerns", "detailsSuffix": "Learn more", "imageSuffix": "representative image"},
-    "marquee": {"imageSuffix": "category image", "reduced": "Auto-scroll off (reduced motion)", "pause": "Pause auto-scroll", "play": "Resume auto-scroll"},
     "beforeAfter": {
       "before": "Concept A",
       "after": "Concept B",

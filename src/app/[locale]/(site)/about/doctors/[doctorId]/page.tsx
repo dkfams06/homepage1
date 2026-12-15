@@ -67,7 +67,7 @@ export default async function DoctorPage({ params }: Props) {
           </Reveal>
           <Reveal delay={100} className="flex flex-col gap-7">
             <div className="flex flex-col gap-2">
-              <h1 className="text-display3 font-bold sm:text-display2">{doctor.name}</h1>
+              <h1 className="text-display3 sm:text-display2">{doctor.name}</h1>
               <p className="text-label1 text-ink-muted">{doctor.role}</p>
             </div>
             <ul className="flex flex-wrap gap-2">
