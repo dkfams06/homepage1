@@ -28,8 +28,10 @@
 | `--color-brand` | `#1746A2` | LIAN brand | 주요 버튼, 링크, 포커스 |
 | `--color-brand-strong` | `#103478` | brand 진하게 | 주요 버튼 hover |
 | `--color-brand-tint` | `#EDF2FA` | brand 옅게 | 선택 상태, 조용한 배지 |
+| `--color-negative` | `#D32F2F` | 몽타주 red를 어둡게 | 입력 오류 테두리와 오류 문구 |
+| `--color-positive` | `#0F7A30` | 몽타주 green을 어둡게 | 완료·성공 문구 |
 
-Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on brand 약 8.4:1. `ink-subtle`은 12px 이상 보조 정보에만 쓴다.
+Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on brand 약 8.4:1, negative on bg 약 5.0:1, positive on bg 약 5.5:1. 몽타주 원래 값(`#FF4242` 3.4:1, `#00BF40` 2.5:1)은 작은 글자 대비가 모자라 쓰지 않는다. `ink-subtle`은 12px 이상 보조 정보에만 쓴다.
 
 ## Typography
 
@@ -97,12 +99,25 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 
 ### 입력과 상태
 
-| 부품 | 조합 |
+입력 부품은 `ui/Form.tsx`만 쓴다. 몽타주 TextField 패턴대로 라벨, 입력, 도움말·오류 문구를 한 부품에 묶었다. 페이지 안에서 `<input>`에 클래스를 직접 짜지 않는다.
+
+| 부품 | 쓰는 곳 |
 | --- | --- |
-| 입력창·선택창 | 높이 `h-12`, `border border-line bg-bg`, 글자 `text-label1 text-ink`, placeholder `text-ink-muted/60`, focus 시 `border-brand`, 라운드 없음 |
-| 라벨 | `text-label2 text-ink-muted`, 입력창 위 `gap-2`. 선택 항목은 라벨 뒤에 "(선택)"을 붙인다. placeholder를 라벨 대신 쓰지 않는다 |
-| 안내·완료 메시지 | `border-l-2 border-brand bg-bg-alt p-4 text-label1-reading`, `role="status"` |
-| 칩(전문 분야, 고민 항목) | `border border-line-strong/60 px-3 py-1.5 text-caption1`(작게) 또는 `px-4 py-2 text-label1`(상세 페이지), `text-ink-muted`, 라운드 없음 |
+| `TextField` | 한 줄 입력(이름, 연락처) |
+| `TextArea` | 여러 줄 입력(문의 내용), 기본 3줄, 크기 조절 없음 |
+| `Select` | 하나 고르기(관심 시술). `placeholder`가 빈 첫 항목이 된다 |
+| `Checkbox` | 동의 항목. 설명 안에 링크를 넣을 수 있다 |
+| `ChoiceChips` | 몇 개 안 되는 선택지 중 하나(상담 방식) |
+
+공통 규칙:
+
+- 상태: 기본 `border-line-strong` · 포커스 `border-brand`와 전역 포커스 링 · 오류 `border-negative`와 `aria-invalid` · 비활성 `bg-bg-alt`, 글자 `ink-subtle`.
+- 입력 높이 `h-12`, 글자 `text-label1`, placeholder `text-ink-subtle`, 라운드 없음.
+- 라벨은 `text-label2 text-ink-muted`. `size="sm"`(하단 상담 바처럼 가로로 좁게 놓을 때)은 `text-caption1`. 선택 항목은 `optionalLabel`로 "(선택)"을 붙인다.
+- `help`와 `error` 문구는 `text-caption1`, `aria-describedby`로 입력과 연결된다. placeholder를 라벨이나 도움말 대신 쓰지 않는다.
+- 비활성 제출 버튼: `ctaClass("primary")`에 `disabled:bg-line-strong disabled:text-ink-muted`. 투명도로 흐리게 하지 않는다.
+- 안내·완료 메시지: `border-l-2 border-brand bg-bg-alt p-4 text-label1-reading`, `role="status"`.
+- 칩(전문 분야, 고민 항목): `border border-line-strong/60 px-3 py-1.5 text-caption1`(작게) 또는 `px-4 py-2 text-label1`(상세 페이지), `text-ink-muted`, 라운드 없음.
 
 ### 카드와 이미지
 
@@ -170,7 +185,7 @@ Contrast anchors: ink on bg 약 17.9:1, ink-muted on bg 약 6.9:1, white on bran
 - 문구: 사전 문구는 아직 새 문구 규칙 전이다. "A가 아니라 B" 대비 문장, 셋씩 나열, 아무 병원에나 붙는 문구, "확정 후 안내" 자리 채움이 남아 있다.
 - 사전 키: 메뉴의 영문 `label`과 대부분의 `kicker` 값은 화면에 쓰이지 않는다. 의료진 목록 메타 제목과 시술 사례 경로 표시는 아직 `kicker`를 읽는다.
 - 하드코딩: `ImageFrame`의 빈 상태 문구 "Image Pending"이 사전에 없다.
-- 입력창: 공통 `ui` 부품이 없다. `InquiryBar`, `QuickInquiry`, `admin/RecordEditor`가 각자 `inputClass`를 정의하고 높이·여백·focus 처리가 조금씩 다르다.
+- 입력창: 관리자 화면(`admin/RecordEditor`, `AdminList`)은 아직 `ui/Form.tsx`가 아니라 자체 `inputClass`를 쓴다.
 - 그림자: 홈 내비게이션 드롭다운은 `shadow-sm`, 헤더 드롭다운은 `shadow-lg`다. 2단계 기준(`shadow-lg`)으로 맞춰야 한다. 의료진 프로필 다이얼로그는 그림자가 없고 뒤 배경이 `bg-ink/50`이라 3단계 기준과 다르다.
 - 임의 px 값: `max-w-[1280px]`, `max-w-[440px]`, `max-w-[1100px]`, `w-[280px]` 등 폭 값이 클래스에 직접 적혀 있다.
 - 아이콘: `react-icons`의 Feather(`fi`), Font Awesome(`fa`), Simple Icons(`si`) 세 세트가 섞여 있다. 하나로 정하지 않았다.

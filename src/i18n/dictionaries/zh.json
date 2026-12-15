@@ -444,6 +444,7 @@
       "closeLabel": "关闭咨询面板",
       "name": "姓名",
       "namePlaceholder": "请输入姓名",
+      "phonePlaceholder": "请只输入数字",
       "phone": "联系电话",
       "category": "感兴趣的项目",
       "categoryEmpty": "尚未决定",

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { openQuickInquiry } from "@/components/QuickInquiry";
 import { ctaClass } from "@/components/ui/Button";
+import { Checkbox, Select, TextField } from "@/components/ui/Form";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { localizeHref, type Locale } from "@/i18n/config";
 
@@ -101,54 +102,25 @@ export function InquiryBar({
 
         <fieldset disabled className="hidden min-w-0 flex-1 flex-col gap-2 lg:flex">
           <div className="grid grid-cols-[1fr_1fr_1.3fr] gap-3">
-            <Field label={quick.name} htmlFor="ib-name">
-              <input
-                id="ib-name"
-                name="name"
-                autoComplete="name"
-                className={inputClass}
-                placeholder={quick.namePlaceholder}
-              />
-            </Field>
-            <Field label={quick.phone} htmlFor="ib-phone">
-              <input
-                id="ib-phone"
-                name="phone"
-                type="tel"
-                autoComplete="tel"
-                inputMode="numeric"
-                className={inputClass}
-                placeholder="010-0000-0000"
-              />
-            </Field>
-            <Field label={quick.category} htmlFor="ib-category">
-              <select id="ib-category" name="category" className={inputClass} defaultValue="">
-                <option value="">{quick.categoryEmpty}</option>
-                {categories.map((category) => (
-                  <option key={category.id} value={category.id}>
-                    {category.name}
-                  </option>
-                ))}
-              </select>
-            </Field>
+            <TextField id="ib-name" name="name" size="sm" label={quick.name} autoComplete="name" placeholder={quick.namePlaceholder} />
+            <TextField id="ib-phone" name="phone" size="sm" label={quick.phone} type="tel" autoComplete="tel" inputMode="numeric" placeholder={quick.phonePlaceholder} />
+            <Select
+              id="ib-category"
+              name="category"
+              size="sm"
+              label={quick.category}
+              defaultValue=""
+              placeholder={quick.categoryEmpty}
+              options={categories.map((category) => ({ value: category.id, label: category.name }))}
+            />
           </div>
 
-          <label className="flex items-start gap-2.5 text-caption1 text-ink-muted">
-            <input
-              type="checkbox"
-              name="consent"
-              className="mt-0.5 size-4 shrink-0 accent-[var(--color-brand)]"
-            />
-            <span>
-              {quick.consent}{" "}
-              <Link
-                href={localizeHref(locale, "/privacy")}
-                className="text-brand underline underline-offset-2"
-              >
-                {quick.details}
-              </Link>
-            </span>
-          </label>
+          <Checkbox name="consent" size="sm">
+            {quick.consent}{" "}
+            <Link href={localizeHref(locale, "/privacy")} className="text-brand underline underline-offset-2">
+              {quick.details}
+            </Link>
+          </Checkbox>
         </fieldset>
 
         {/* lg 이상에서는 라벨 높이(1.5rem)만큼 내려 입력 줄과 나란히 둔다. */}
@@ -171,27 +143,5 @@ export function InquiryBar({
         </button>
       </form>
     </aside>
-  );
-}
-
-const inputClass =
-  "h-12 w-full border border-line bg-bg px-3 text-label1 text-ink placeholder:text-ink-muted/60 disabled:cursor-not-allowed";
-
-function Field({
-  label,
-  htmlFor,
-  children,
-}: {
-  label: string;
-  htmlFor: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="flex min-w-0 flex-col gap-1.5">
-      <label htmlFor={htmlFor} className="truncate text-caption1 text-ink-muted">
-        {label}
-      </label>
-      {children}
-    </div>
   );
 }

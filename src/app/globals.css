@@ -18,6 +18,9 @@
   --color-brand: #1746a2;
   --color-brand-strong: #103478;
   --color-brand-tint: #edf2fa;
+  /* 상태 색. 몽타주 red·green 계열을 작은 글자에서도 4.5:1이 되도록 어둡게 했다. */
+  --color-negative: #d32f2f;
+  --color-positive: #0f7a30;
 
   --font-sans: "Pretendard JP Variable", "Pretendard JP", ui-sans-serif, system-ui, sans-serif;
 

@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { InquiryAlternatives } from "@/components/InquiryAlternatives";
+import { ctaClass } from "@/components/ui/Button";
+import { Checkbox, ChoiceChips, Select, TextArea, TextField } from "@/components/ui/Form";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { localizeHref, type Locale } from "@/i18n/config";
 
@@ -128,128 +130,37 @@ export function QuickInquiry({
           </div>
           <InquiryAlternatives availability={availability} contact={contact} site={site} />
           <fieldset disabled className="flex flex-col gap-5">
-            <Field label={ui.name} htmlFor="qi-name" optionalLabel={ui.optional}>
-              <input
-                id="qi-name"
-                name="name"
-                required
-                autoComplete="name"
-                className={inputClass}
-                placeholder={ui.namePlaceholder}
-              />
-            </Field>
-
-            <Field label={ui.phone} htmlFor="qi-phone" optionalLabel={ui.optional}>
-              <input
-                id="qi-phone"
-                name="phone"
-                type="tel"
-                required
-                autoComplete="tel"
-                inputMode="numeric"
-                className={inputClass}
-                placeholder="010-0000-0000"
-              />
-            </Field>
-
-            <Field label={ui.category} htmlFor="qi-category" optionalLabel={ui.optional}>
-              <select id="qi-category" name="category" className={inputClass} defaultValue="">
-                <option value="">{ui.categoryEmpty}</option>
-                {categories.map((category) => (
-                  <option key={category.id} value={category.id}>
-                    {category.name}
-                  </option>
-                ))}
-              </select>
-            </Field>
-
-            <fieldset className="flex flex-col gap-3">
-              <legend className="mb-1 text-label2 text-ink-muted">
-                {ui.method}
-              </legend>
-              <div className="flex flex-wrap gap-2">
-                {ui.methods.map((method, index) => (
-                  <label
-                    key={method}
-                    className="cursor-pointer border border-line px-4 py-2.5 text-label2 transition-colors has-checked:border-brand has-checked:bg-brand-tint has-checked:text-brand-strong"
-                  >
-                    <input
-                      type="radio"
-                      name="method"
-                      value={method}
-                      defaultChecked={index === 0}
-                      className="sr-only"
-                    />
-                    {method}
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-
-            <Field label={ui.message} htmlFor="qi-message" optional optionalLabel={ui.optional}>
-              <textarea
-                id="qi-message"
-                name="message"
-                rows={3}
-                className={`${inputClass} resize-none`}
-                placeholder={ui.messagePlaceholder}
-              />
-            </Field>
-
-            <label className="mt-1 flex items-start gap-3 text-label2 text-ink-muted">
-              <input
-                type="checkbox"
-                name="consent"
-                required
-                className="mt-0.5 size-4 shrink-0 accent-[var(--color-brand)]"
-              />
-              <span>
-                {ui.consent}{" "}
-                <a href={localizeHref(locale, "/privacy")} className="text-brand underline underline-offset-2">
-                  {ui.details}
-                </a>
-                <br />
-                {ui.consentDetail}
-              </span>
-            </label>
+            <TextField id="qi-name" name="name" required label={ui.name} autoComplete="name" placeholder={ui.namePlaceholder} />
+            <TextField id="qi-phone" name="phone" required label={ui.phone} type="tel" autoComplete="tel" inputMode="numeric" placeholder={ui.phonePlaceholder} />
+            <Select
+              id="qi-category"
+              name="category"
+              label={ui.category}
+              defaultValue=""
+              placeholder={ui.categoryEmpty}
+              options={categories.map((category) => ({ value: category.id, label: category.name }))}
+            />
+            <ChoiceChips legend={ui.method} name="method" options={ui.methods} defaultValue={ui.methods[0]} />
+            <TextArea id="qi-message" name="message" label={ui.message} optionalLabel={ui.optional} placeholder={ui.messagePlaceholder} />
+            <Checkbox name="consent" required className="mt-1">
+              {ui.consent}{" "}
+              <a href={localizeHref(locale, "/privacy")} className="text-brand underline underline-offset-2">
+                {ui.details}
+              </a>
+              <br />
+              {ui.consentDetail}
+            </Checkbox>
 
             <button
               type="submit"
               disabled
-              className="mt-auto bg-brand px-7 py-4 text-label1 text-white transition-colors hover:bg-brand-strong disabled:opacity-60"
+              className={`${ctaClass("primary")} mt-auto disabled:cursor-not-allowed disabled:bg-line-strong disabled:text-ink-muted`}
             >
               {availability.title}
             </button>
           </fieldset>
         </form>
       </div>
-    </div>
-  );
-}
-
-const inputClass =
-  "w-full border border-line bg-bg px-4 py-3 text-label1 text-ink transition-colors placeholder:text-ink-muted/60 focus:border-brand focus:outline-none";
-
-function Field({
-  label,
-  htmlFor,
-  optional = false,
-  optionalLabel,
-  children,
-}: {
-  label: string;
-  htmlFor: string;
-  optional?: boolean;
-  optionalLabel: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="flex flex-col gap-2">
-      <label htmlFor={htmlFor} className="text-label2 text-ink-muted">
-        {label}
-        {optional ? <span className="ml-1.5 text-ink-muted/60">({optionalLabel})</span> : null}
-      </label>
-      {children}
     </div>
   );
 }

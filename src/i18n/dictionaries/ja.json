@@ -468,6 +468,7 @@
       "closeLabel": "相談パネルを閉じる",
       "name": "お名前",
       "namePlaceholder": "お名前を入力してください",
+      "phonePlaceholder": "数字のみ入力してください",
       "phone": "電話番号",
       "category": "ご希望の施術",
       "categoryEmpty": "まだ決めていません",

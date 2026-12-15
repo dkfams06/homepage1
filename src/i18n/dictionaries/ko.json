@@ -476,6 +476,7 @@
       "closeLabel": "상담 패널 닫기",
       "name": "이름",
       "namePlaceholder": "성함을 입력해 주세요",
+      "phonePlaceholder": "숫자만 입력해 주세요",
       "phone": "연락처",
       "category": "관심 시술",
       "categoryEmpty": "아직 정하지 않았어요",

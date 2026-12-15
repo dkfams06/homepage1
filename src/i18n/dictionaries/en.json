@@ -533,6 +533,7 @@
       "closeLabel": "Close consultation panel",
       "name": "Name",
       "namePlaceholder": "Enter your name",
+      "phonePlaceholder": "Numbers only",
       "phone": "Phone",
       "category": "Area of interest",
       "categoryEmpty": "I have not decided yet",
