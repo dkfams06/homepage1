@@ -1,14 +1,11 @@
 import type { ReactNode } from "react";
 
-/** Unconfigured destinations are readable, but never actionable links. */
+/** Renders a link only when its destination is confirmed. Unconfirmed destinations are hidden. */
 export function AvailableLink({ href, children, className }: {
   href?: string;
   children: ReactNode;
   className?: string;
 }) {
-  return href && href !== "#" ? (
-    <a href={href} className={className}>{children}</a>
-  ) : (
-    <span role="link" aria-disabled="true" className={`${className || ""} cursor-not-allowed`}>{children}</span>
-  );
+  if (!href || href === "#") return null;
+  return <a href={href} className={className}>{children}</a>;
 }

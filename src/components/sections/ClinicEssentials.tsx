@@ -13,7 +13,6 @@ export function ClinicEssentials({ content, faqLabel, locale }: {
     <Section id="clinic-information">
       <Container>
         <SectionHeading heading={content.heading} description={content.description} />
-        <p className="mt-6 max-w-[70ch] text-label1 text-ink-muted">{content.notice}</p>
         <div className="mt-10 grid gap-8 lg:grid-cols-3">
           {content.groups.map(group => (
             <div key={group.id} className="border-t border-line-strong pt-6">
@@ -21,7 +20,6 @@ export function ClinicEssentials({ content, faqLabel, locale }: {
               <ul className="mt-5 list-disc space-y-3 pl-5 text-label1 text-ink-muted">
                 {group.items.map(item => <li key={item}>{item}</li>)}
               </ul>
-              <p className="mt-6 text-caption1 text-brand">{group.status}</p>
             </div>
           ))}
         </div>

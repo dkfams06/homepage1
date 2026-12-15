@@ -22,7 +22,7 @@ export function MobileCtaBar({
 
   return (
     <div className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-bg/95 backdrop-blur-sm pb-[env(safe-area-inset-bottom)] md:hidden">
-      <div className="grid grid-cols-3">
+      <div className="flex [&>*]:flex-1">
         <AvailableLink
           href={site.phoneHref}
           className="flex min-h-14 items-center justify-center border-r border-line text-label2"

@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({
     locale,
     path: "/about/doctors",
-    title: `${dictionary.home.team.kicker} | ${dictionary.site.name}`,
+    title: `${dictionary.home.team.heading} | ${dictionary.site.name}`,
     description: dictionary.home.team.description,
     dictionary,
   });
@@ -39,7 +39,7 @@ export default async function DoctorsPage({ params }: Props) {
         homeName: dictionary.site.name,
         crumbs: [
           { name: dictionary.nav[0].subLabel, path: "/about" },
-          { name: dictionary.home.team.kicker, path: "/about/doctors" },
+          { name: dictionary.home.team.heading, path: "/about/doctors" },
         ],
       })} />
       <PageHero

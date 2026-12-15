@@ -50,7 +50,7 @@ export default async function DoctorPage({ params }: Props) {
         homeName: dictionary.site.name,
         crumbs: [
           { name: dictionary.nav[0].subLabel, path: "/about" },
-          { name: dictionary.home.team.kicker, path: "/about/doctors" },
+          { name: dictionary.home.team.heading, path: "/about/doctors" },
           { name: doctor.name, path: `/about/doctors/${doctorId}` },
         ],
       })} />

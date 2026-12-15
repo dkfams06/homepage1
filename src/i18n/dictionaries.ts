@@ -20,7 +20,7 @@ export async function getDictionary(locale: Locale): Promise<Dictionary> {
     site: {
       ...dictionary.site,
       phoneHref: contactDetails.channels.phone,
-      phone: contactDetails.channels.phone ? dictionary.site.phone : dictionary.contact.pending,
+      phone: contactDetails.channels.phone ? dictionary.site.phone : "",
       social: dictionary.site.social.map((item, index) => ({
         ...item,
         href: [contactDetails.channels.instagram, contactDetails.channels.naver, contactDetails.channels.kakao][index] || "",

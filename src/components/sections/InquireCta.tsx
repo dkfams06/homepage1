@@ -47,13 +47,15 @@ export function InquireCta({
 
             <Reveal delay={190}>
               <p className="text-label2 text-ink-muted">
-                {content.phoneLabel}{" "}
-                <AvailableLink href={site.phoneHref} className="text-brand underline underline-offset-4">
-                  {site.phone}
-                </AvailableLink>
-                <br />
-                {content.hoursNotice}
-                <br />
+                {site.phoneHref ? (
+                  <>
+                    {content.phoneLabel}{" "}
+                    <AvailableLink href={site.phoneHref} className="text-brand underline underline-offset-4">
+                      {site.phone}
+                    </AvailableLink>
+                    <br />
+                  </>
+                ) : null}
                 {content.responseNotice}
               </p>
             </Reveal>

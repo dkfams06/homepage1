@@ -16,11 +16,11 @@ export function DoctorDetails({ doctor, content }: {
         </ul>
       )}
       <div className="mt-8 grid gap-x-8 sm:grid-cols-2">
-        {profileFields.map(field => (
+        {profileFields.filter(field => doctor[field].length > 0).map(field => (
           <div key={field} className="border-t border-line py-6">
             <h3 className="text-headline1">{content[field]}</h3>
             <ul className="mt-3 space-y-2 text-label1 text-ink-muted">
-              {(doctor[field].length ? doctor[field] : [content.pending]).map((item, index) => (
+              {doctor[field].map((item, index) => (
                 <li key={index} className="flex gap-3 break-words"><span aria-hidden="true" className="text-ink-subtle">—</span><span className="min-w-0">{item}</span></li>
               ))}
             </ul>

@@ -54,11 +54,7 @@ export default async function InquirePage({ params }: Props) {
               </h1>
               <p className="max-w-[48ch] text-body2-reading text-ink-muted">{content.description}</p>
               <InquiryButton variant="primary" className="self-start">{content.primaryCta.label}</InquiryButton>
-              <p className="text-label1-reading text-ink-muted">
-                {content.hoursNotice}
-                <br />
-                {content.responseNotice}
-              </p>
+              <p className="text-label1-reading text-ink-muted">{content.responseNotice}</p>
               <InquiryAlternatives
                 availability={dictionary.inquiryAvailability}
                 contact={dictionary.contact}

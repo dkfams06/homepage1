@@ -32,7 +32,7 @@ export function Footer({
               {site.tagline}
             </p>
             <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
-              {site.social.map((item) => (
+              {site.social.filter((item) => item.href).map((item) => (
                 <li key={item.label}>
                   <AvailableLink
                     href={item.href}
@@ -80,17 +80,24 @@ export function Footer({
             </FooterColumn>
 
             <FooterColumn title={ui.contact}>
-              <li>
-                <AvailableLink href={site.phoneHref} className="transition-colors hover:text-brand">
-                  {site.phone}
-                </AvailableLink>
-              </li>
-              <li className="">{site.address}</li>
-              {site.hours.map((entry) => (
+              {site.phoneHref ? (
+                <li>
+                  <AvailableLink href={site.phoneHref} className="transition-colors hover:text-brand">
+                    {site.phone}
+                  </AvailableLink>
+                </li>
+              ) : null}
+              {site.address ? <li>{site.address}</li> : null}
+              {site.hours.filter((entry) => entry.time).map((entry) => (
                 <li key={entry.day} className="text-ink-muted/80">
                   {entry.day} {entry.time}
                 </li>
               ))}
+              <li>
+                <Link href={`${localizeHref(locale, "/")}#contact`} className="transition-colors hover:text-brand">
+                  {ui.contactLink}
+                </Link>
+              </li>
             </FooterColumn>
           </div>
         </div>
@@ -98,9 +105,7 @@ export function Footer({
         <div className="mt-14 flex flex-col gap-5 border-t border-line pt-8 md:mt-16">
           <ul className="flex flex-wrap gap-x-4 gap-y-2 text-caption1 text-ink-muted">
             <li>{site.name}</li>
-            <li>{site.business.ceo}</li>
-            <li>{site.business.registration}</li>
-            <li>{site.business.manager}</li>
+            {Object.values(site.business).filter(Boolean).map((line) => <li key={line}>{line}</li>)}
           </ul>
           <div className="flex flex-wrap items-center justify-between gap-4">
             <ul className="flex flex-wrap gap-x-5 gap-y-2 text-caption1">

@@ -4,14 +4,7 @@
     "description": "Manage content and inquiries in one place.",
     "demo": "No-login demo · unrestricted CRUD",
     "notice": "Only sample data for this browser and language is stored. Changes do not affect the public site. Do not enter real personal data. Role permissions are design-only and are not enforced.",
-    "nav": {
-      "dashboard": "Dashboard",
-      "users": "Users",
-      "service": "Services",
-      "blog": "Blog",
-      "inquire": "Inquiries",
-      "roles": "Roles & permissions"
-    },
+    "nav": {"dashboard": "Dashboard", "users": "Users", "service": "Services", "blog": "Blog", "inquire": "Inquiries", "roles": "Roles & permissions"},
     "back": "View website",
     "language": "Admin language",
     "sample": "Demo user",
@@ -19,18 +12,8 @@
     "sampleBlog": "Sample blog content",
     "sampleInquiry": "Sample inquiry",
     "sampleBody": "Sample data for reviewing the admin interface.",
-    "roleNames": {
-      "owner": "Administrator",
-      "editor": "Content manager",
-      "counselor": "Inquiry manager",
-      "viewer": "Viewer"
-    },
-    "actions": {
-      "read": "Read",
-      "create": "Create",
-      "update": "Update",
-      "delete": "Delete"
-    },
+    "roleNames": {"owner": "Administrator", "editor": "Content manager", "counselor": "Inquiry manager", "viewer": "Viewer"},
+    "actions": {"read": "Read", "create": "Create", "update": "Update", "delete": "Delete"},
     "fields": {
       "title": "Name / title",
       "email": "Email",
@@ -108,42 +91,28 @@
     "statusFilter": "Filter by status"
   },
   "clinicEssentials": {
-    "heading": "Before your visit",
-    "description": "Essential information about safety arrangements, follow-up care and clinic spaces.",
-    "notice": "Details will be published after the clinic's records and photographs are verified. The items below do not guarantee available services or facilities.",
+    "heading": "Questions to ask the clinic before visiting",
+    "description": "Questions worth asking during consultation, grouped by topic.",
     "groups": [
       {
         "id": "safety",
         "title": "Safety arrangements",
-        "items": [
-          "Anaesthesia management and staffing",
-          "Assessment, infection control and emergency procedures"
-        ],
-        "status": "Verified operating information pending"
+        "items": ["Who manages anesthesia, and what type is used?", "Which tests are done before surgery, and how are emergencies handled?"]
       },
       {
         "id": "aftercare",
         "title": "Follow-up care",
-        "items": [
-          "Follow-up schedules and care coverage",
-          "Before/after guidance and contact options"
-        ],
-        "status": "Confirmed care arrangements pending"
+        "items": ["When and how often are follow-up checks?", "Who do I contact if a problem comes up after surgery?"]
       },
       {
         "id": "space",
         "title": "Clinic spaces",
-        "items": [
-          "Consultation, waiting and recovery areas",
-          "Actual photographs and accessibility information"
-        ],
-        "status": "Verified facility details and photographs pending"
+        "items": ["Where do consultation and recovery take place?", "Is the clinic accessible by wheelchair or stroller?"]
       }
     ]
   },
   "aboutMedical": {
     "heading": "Meet Our Medical Team",
-    "kicker": "Our Medical Team",
     "description": "Explore profiles and academic activities, from the lead physician to the wider team.",
     "chief": "Lead Physician",
     "team": "Meet the Team",
@@ -154,8 +123,7 @@
     "education": "Education",
     "career": "Professional Experience",
     "publications": "Publications & Academic Activities",
-    "liveSurgery": "Live Surgery",
-    "pending": "Verified information to be added"
+    "liveSurgery": "Live Surgery"
   },
   "legal": {
     "notice": "Official policies are being prepared",
@@ -184,296 +152,411 @@
     "title": "Online inquiries coming soon",
     "body": "This form does not currently submit inquiries. Entry and submission are disabled until the service is ready.",
     "alternativeTitle": "Contact channel availability",
-    "alternativeBody": "Only confirmed channels are linked. Channels marked as pending cannot receive inquiries yet."
+    "alternativeBody": "You can reach us directly by phone or the channels below."
   },
   "homeNavigation": {
-    "label": "Home",
     "subLabel": "Home",
     "toggle": "Homepage sections",
     "sections": [
-      {
-        "id": "philosophy",
-        "label": "Our philosophy"
-      },
-      {
-        "id": "services",
-        "label": "Treatments"
-      },
-      {
-        "id": "team",
-        "label": "Profile concepts"
-      },
-      {
-        "id": "blog",
-        "label": "Journal"
-      },
-      {
-        "id": "contact",
-        "label": "Contact us"
-      }
+      {"id": "philosophy", "label": "Our philosophy"},
+      {"id": "services", "label": "Treatments"},
+      {"id": "team", "label": "Medical team draft"},
+      {"id": "blog", "label": "Journal"},
+      {"id": "contact", "label": "Contact us"}
     ]
   },
   "contact": {
-    "kicker": "Contact Us",
-    "heading": "A closer connection to LIAN.",
-    "description": "Find our location and your preferred way to get in touch.",
+    "heading": "Check contact details and consultation options",
+    "description": "Only confirmed contact details and channels are listed.",
     "representative": "Representative",
     "address": "Address",
     "phone": "Phone",
     "email": "Email",
-    "responseLabel": "Response time",
-    "responseTime": "To be confirmed",
-    "pending": "Coming soon",
     "mapTitle": "Clinic location map",
-    "mapPending": "Location coming soon",
-    "mapNotice": "The map will be available once the clinic address is confirmed.",
     "channelsLabel": "Contact and social channels",
     "floatingLabel": "Quick contact channels",
     "backToTop": "Back to top",
-    "channels": {
-      "whatsapp": "WhatsApp",
-      "kakao": "KakaoTalk",
-      "instagram": "Instagram",
-      "naver": "Naver",
-      "phone": "Call us"
-    }
+    "channels": {"whatsapp": "WhatsApp", "kakao": "KakaoTalk", "instagram": "Instagram", "naver": "Naver", "phone": "Call us"}
   },
   "meta": {
-    "title": "LIAN Plastic Surgery | Natural Beauty, Thoughtfully Designed",
-    "description": "Personalized aesthetic care guided by your natural facial and body proportions, from consultation through treatment and recovery.",
+    "title": "LIAN Plastic Surgery | Eyes, Nose, Contouring, Lifting, Skin and Body",
+    "description": "Treatment areas at LIAN Plastic Surgery and what to check before a consultation. Covers eye, nose, facial contouring, lifting, skin and body procedures.",
     "ogLocale": "en_US"
   },
   "site": {
     "name": "LIAN Plastic Surgery",
     "nameEn": "LIAN Plastic Surgery",
-    "tagline": "Natural beauty, thoughtfully designed",
-    "phone": "To be confirmed",
+    "tagline": "Eyes, nose, contouring, lifting, skin and body",
+    "phone": "",
     "phoneHref": "",
-    "address": "To be confirmed",
-    "addressDetail": "To be confirmed",
-    "parking": "To be confirmed",
-    "transit": ["To be confirmed", "To be confirmed"],
-    "landmark": "To be confirmed",
-    "hours": [
-      { "day": "Weekdays", "time": "To be confirmed" },
-      { "day": "Thursday", "time": "To be confirmed" },
-      { "day": "Saturday", "time": "To be confirmed" },
-      { "day": "Sunday & holidays", "time": "To be confirmed" }
-    ],
-    "business": {
-      "ceo": "Representative: To be confirmed",
-      "registration": "Business registration: To be confirmed",
-      "manager": "Privacy contact: To be confirmed"
-    },
-    "social": [
-      { "label": "Instagram", "href": "#" },
-      { "label": "Naver Blog", "href": "#" },
-      { "label": "KakaoTalk", "href": "#" }
-    ]
+    "address": "",
+    "addressDetail": "",
+    "parking": "",
+    "transit": [],
+    "landmark": "",
+    "hours": [{"day": "Weekdays", "time": ""}, {"day": "Thursday", "time": ""}, {"day": "Saturday", "time": ""}, {"day": "Sunday & holidays", "time": ""}],
+    "business": {"ceo": "", "registration": "", "manager": ""},
+    "social": [{"label": "Instagram", "href": "#"}, {"label": "Naver Blog", "href": "#"}, {"label": "KakaoTalk", "href": "#"}]
   },
   "nav": [
-    { "label": "About Us", "subLabel": "Our clinic", "href": "/about" },
-    { "label": "Service", "subLabel": "Treatments", "href": "/service" },
-    { "label": "Blog", "subLabel": "Insights", "href": "/blog" },
-    { "label": "Inquire", "subLabel": "Contact", "href": "/inquire" }
+    {"subLabel": "Our clinic", "href": "/about"},
+    {"subLabel": "Treatments", "href": "/service"},
+    {"subLabel": "Insights", "href": "/blog"},
+    {"subLabel": "Contact", "href": "/inquire"}
   ],
   "home": {
     "hero": {
-      "video": { "src": "/videos/hero.mp4", "pause": "Pause video", "play": "Play video" },
-      "kicker": "Natural by Design",
-      "headline": ["Natural beauty,", "thoughtfully designed"],
-      "description": "We do not believe in changing who you are. We refine the proportions you already have, with one consistent standard from consultation through recovery.",
-      "primaryCta": { "label": "Request a consultation", "href": "#inquire" },
-      "secondaryCta": { "label": "Our philosophy", "href": "#philosophy" },
-      "trust": ["Specialist-led consultation", "Proportion-based planning", "Care through recovery"],
-      "image": { "src": "/images/hero.png", "alt": "Close portrait of a woman resting among pink peonies in natural light" }
+      "video": {"src": "/videos/hero.mp4", "pause": "Pause video", "play": "Play video"},
+      "headline": ["Before your consultation,", "start with what to check"],
+      "description": "Each treatment area and the consultation steps, gathered in one place. Pick a procedure to see the concerns it addresses first.",
+      "primaryCta": {"label": "Request a consultation", "href": "#inquire"},
+      "secondaryCta": {"label": "See treatment areas", "href": "#services"},
+      "image": {"src": "/images/hero.png", "alt": "Close portrait of a woman resting among pink peonies in natural light"}
     },
     "philosophy": {
-      "kicker": "Our Philosophy",
-      "heading": ["Beyond trends,", "we begin with balance"],
+      "heading": ["Before choosing a procedure,", "we check your proportions"],
       "paragraphs": [
-        "The same procedure does not suit everyone. We begin by reading the proportions of the face and body before discussing a surgical method.",
-        "Our standard is not what looks most fashionable today, but what can remain natural years from now. Consultation, treatment, recovery, and follow-up are one connected process."
+        "The same procedure suits faces differently depending on face shape and skin thickness. In consultation we look at the proportions of your face and body first, then discuss methods.",
+        "We also talk about how you will look years from now. Recovery time and the aftercare schedule are agreed during consultation."
       ],
-      "principles": ["Personalized care that respects natural proportions", "Long-term balance over short-lived trends", "A shared decision between medical judgment and patient goals"],
-      "cta": { "label": "Explore our philosophy", "href": "/about" },
-      "image": { "src": "/images/philosophy.jpg", "alt": "A calm, naturally lit space prepared for a consultation" }
+      "principles": ["We check facial and body proportions first", "Recovery and aftercare are planned during consultation"],
+      "cta": {"label": "About the clinic", "href": "/about"},
+      "image": {"src": "/images/philosophy.jpg", "alt": "A calm, naturally lit space prepared for a consultation"}
     },
     "services": {
-      "kicker": "Core Services",
-      "heading": "What would you like to address?",
-      "description": "Choose an area to review representative treatments and common concerns. Detailed guidance continues on each treatment page."
+      "heading": "Find a procedure for your concern",
+      "description": "Choose an area to see its main procedures and related concerns. Each treatment page has the full details."
     },
-    "marquee": { "kicker": "Explore", "heading": "Explore treatment categories" },
+    "marquee": {"heading": "See all treatment areas"},
     "beforeAfter": {
-      "kicker": "AI Comparison Study",
-      "heading": "Explore an illustrated comparison",
+      "heading": "A comparison view using AI-generated images",
       "description": "Two AI-generated variations of a fictional person. Move the slider to compare them. These are not a real patient or treatment results.",
       "procedure": "Fictional eye comparison",
       "timing": "AI generated · no clinical timeline",
       "condition": "Matching fictional compositions",
       "disclaimer": "AI illustration · not a real treatment result",
-      "cta": {
-        "label": "Explore the illustrated comparison",
-        "href": "/service/cases"
-      },
-      "before": {
-        "src": "/images/ai-comparison-demo.jpg",
-        "alt": "AI comparison image A · not a real patient"
-      },
-      "after": {
-        "src": "/images/ai-comparison-demo.jpg",
-        "alt": "AI comparison image B · not a real patient"
-      },
+      "cta": {"label": "Explore the illustrated comparison", "href": "/service/cases"},
+      "before": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI comparison image A · not a real patient"},
+      "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI comparison image B · not a real patient"},
       "isIllustration": true,
       "notice": "AI illustration · not a real treatment result"
     },
     "body": {
-      "kicker": "Body Contouring",
-      "heading": ["Not simply weight,", "but the flow of your silhouette"],
-      "description": "The same weight can look different depending on where volume sits. We plan what to preserve as carefully as what to reduce.",
+      "heading": ["Body liposculpture:", "what to check for each area"],
+      "description": "At the same weight, where fat sits changes how a figure looks. In consultation we first decide which areas to reduce and which to keep.",
       "lead": "Proportion-led body contouring",
       "areas": ["Abdomen", "Waist", "Thighs", "Upper arms", "Back & bra line"],
-      "primaryCta": { "label": "Request a consultation", "href": "#inquire" },
-      "secondaryCta": { "label": "Explore body treatments", "href": "/service/body" },
-      "image": { "src": "/images/body-feature.jpg", "alt": "A restrained editorial image of a body silhouette in soft natural light" }
+      "primaryCta": {"label": "Request a body consultation", "href": "#inquire"},
+      "secondaryCta": {"label": "See body treatments", "href": "/service/body"},
+      "image": {"src": "/images/body-feature.jpg", "alt": "A restrained editorial image of a body silhouette in soft natural light"}
     },
     "differences": {
-      "kicker": "Why Us",
-      "heading": "Four standards that guide every decision",
+      "heading": "Four things to check when choosing a clinic",
       "items": [
-        { "title": "Planning around your proportions", "description": "We do not fit you to a predetermined shape. Every plan begins with measured facial and body relationships." },
-        { "title": "Direct specialist consultation", "description": "The responsible specialist leads consultation, treatment, and follow-up." },
-        { "title": "A safety-focused clinical system", "description": "Pre-operative checks, anesthesia management, and emergency protocols follow standardized procedures." },
-        { "title": "Care that continues through recovery", "description": "Our care does not end with a procedure. It continues until you return to daily life." }
+        {
+          "title": "Is the plan based on your proportions?",
+          "description": "See whether the clinic suggests a set shape or measures your facial and body proportions before planning."
+        },
+        {
+          "title": "Who consults and who operates?",
+          "description": "Ask whether the consulting doctor is the operating surgeon, and who handles follow-up checks."
+        },
+        {
+          "title": "How are tests and anesthesia handled?",
+          "description": "Check the pre-surgery tests and who manages anesthesia. Ask about emergency procedures as well."
+        },
+        {"title": "Is there a contact during recovery?", "description": "Before surgery, get the follow-up schedule and a contact for any problems."}
       ],
-      "notice": "This section explains our care principles. Results and recovery vary by individual."
+      "notice": "These are general points to check when choosing a clinic. Results and recovery vary by individual."
     },
     "process": {
-      "kicker": "Process",
-      "heading": "How a consultation unfolds",
-      "description": "These are the points to check before arranging care. Actual procedures and staffing will be published after confirmation.",
+      "heading": "What to check at each step, from consultation to aftercare",
+      "description": "For each step, here is what is worth confirming with the clinic.",
       "steps": [
-        { "id": "inquiry", "title": "Getting in touch", "description": "Check available contact channels and booking methods.", "note": "To be confirmed" },
-        { "id": "consultation", "title": "Clinical consultation", "description": "Confirm who provides consultations and which services are available.", "note": "To be confirmed" },
-        { "id": "plan", "title": "Planning and confirmation", "description": "Clarify the proposed procedure, timing, costs and precautions.", "note": "To be confirmed" },
-        { "id": "surgery", "title": "Surgery and treatment", "description": "Confirm assessment, anaesthesia arrangements and the treating physician.", "note": "To be confirmed" },
-        { "id": "aftercare", "title": "Follow-up and aftercare", "description": "Check follow-up scheduling, care coverage and contact options.", "note": "To be confirmed" }
+        {"id": "inquiry", "title": "Getting in touch", "description": "Check available contact channels and booking methods."},
+        {"id": "consultation", "title": "Clinical consultation", "description": "Confirm who provides consultations and which services are available."},
+        {"id": "plan", "title": "Planning and confirmation", "description": "Clarify the proposed procedure, timing, costs and precautions."},
+        {"id": "surgery", "title": "Surgery and treatment", "description": "Confirm assessment, anaesthesia arrangements and the treating physician."},
+        {"id": "aftercare", "title": "Follow-up and aftercare", "description": "Check follow-up scheduling, care coverage and contact options."}
       ],
       "notice": "This outline describes the general flow. The stages and the time each one takes may differ depending on the procedure and your individual condition."
     },
     "team": {
-      "kicker": "AI Profile Study",
-      "heading": "Medical team design preview",
-      "description": "These AI-generated people are fictional, not actual clinicians. They will be replaced when verified team information and photographs are available.",
-      "cta": {
-        "label": "View fictional profiles",
-        "href": "/about/doctors"
-      }
-    },
-    "trust": {
-      "kicker": "Trust",
-      "heading": "Evidence before impressions",
-      "description": "We publish only verifiable qualifications and clearly defined information. Testimonials are shared only with consent.",
-      "notice": "Testimonials are excerpted with the author's consent. Experience, progress, and satisfaction vary by individual."
+      "heading": "Medical team page draft",
+      "description": "The people below are AI-generated and are not real medical staff. They will be replaced once real profiles and photos are provided.",
+      "cta": {"label": "View fictional profiles", "href": "/about/doctors"}
     },
     "inquire": {
-      "kicker": "Inquire",
-      "heading": ["Start with", "a simple question"],
-      "description": "Find consultation options and information to check before visiting. Online submissions are not yet available; fees and contact channels will be published once confirmed.",
-      "primaryCta": { "label": "Quick inquiry", "href": "#inquire" },
-      "secondaryCta": { "label": "Detailed inquiry", "href": "/inquire" },
-      "image": { "src": "/images/inquire.jpg", "alt": "A relaxed conversation in a warmly lit setting" },
+      "heading": ["Before your consultation,", "ask your questions"],
+      "description": "How consultations work and what to check before visiting.",
+      "primaryCta": {"label": "Request a quick consultation", "href": "#inquire"},
+      "secondaryCta": {"label": "Go to the inquiry page", "href": "/inquire"},
+      "image": {"src": "/images/inquire.jpg", "alt": "A relaxed conversation in a warmly lit setting"},
       "phoneLabel": "Call us",
-      "hoursNotice": "Clinic and telephone hours will be published once confirmed.",
-      "responseNotice": "Online submissions are currently unavailable. Contact channels and response standards will be published once confirmed."
+      "responseNotice": "Online consultation requests are not open yet."
     },
-    "blog": { "kicker": "Journal", "heading": "Helpful reading before your visit", "cta": { "label": "View all articles", "href": "/blog" } },
-    "location": { "kicker": "Visit", "heading": "Visit the clinic" }
+    "blog": {"heading": "Read before your consultation", "cta": {"label": "View all articles", "href": "/blog"}}
   },
   "faq": {
-    "kicker": "FAQ",
     "heading": "Frequently asked questions",
-    "description": "Basic questions to check before visiting. Clinic-specific arrangements will be published after verification.",
+    "description": "Common questions before a consultation.",
     "linkLabel": "Read the FAQ",
     "groups": [
       {
         "id": "consultation",
         "label": "Consultation",
         "items": [
-          { "id": "reservation", "question": "Do I need an appointment?", "answer": "Booking methods and walk-in availability are not yet confirmed. Online bookings are currently unavailable." },
-          { "id": "fee", "question": "Is there a fee for a consultation?", "answer": "Consultation and examination fees are not yet confirmed. Free consultations are not guaranteed." },
-          { "id": "prepare", "question": "What should I bring to a consultation?", "answer": "Required documents and preparation information will be published with confirmed booking guidance." }
+          {
+            "id": "prepare",
+            "question": "What should I bring to a consultation?",
+            "answer": "Write down your questions and the look you want. Mention any previous surgery records or medication you take."
+          }
         ]
       },
       {
         "id": "procedure",
         "label": "Surgery and treatment",
         "items": [
-          { "id": "anesthesia", "question": "What kind of anaesthesia is used?", "answer": "Procedure-specific anaesthesia arrangements and staffing will be published after verification." },
-          { "id": "revision", "question": "Can I consult about surgery performed at another clinic?", "answer": "Consultations following surgery elsewhere and any required records need confirmation from the clinic." },
-          { "id": "guardian", "question": "Does someone need to accompany me on the day?", "answer": "Ask the treating team whether an accompanying adult is required for your individual plan." }
+          {
+            "id": "revision",
+            "question": "Can I consult about surgery performed at another clinic?",
+            "answer": "Bring records of the previous surgery. Knowing the method used helps assess whether revision is possible."
+          },
+          {
+            "id": "guardian",
+            "question": "Does someone need to accompany me on the day?",
+            "answer": "After sedation or general anesthesia, driving or going home alone on the same day may be difficult. Ask your doctor whether a companion is needed when planning the procedure."
+          }
         ]
       },
       {
         "id": "recovery",
         "label": "Recovery and care",
         "items": [
-          { "id": "downtime", "question": "How long until I can return to my routine?", "answer": "Return-to-routine timing depends on the procedure and individual circumstances and needs confirmation from the treating team." },
-          { "id": "revisit", "question": "When do I come back after surgery?", "answer": "Follow-up scheduling will be published once actual care arrangements are confirmed." },
-          { "id": "swelling", "question": "How are swelling and bruising managed?", "answer": "Follow individual instructions from your treating team. This page does not provide treatment instructions." }
+          {
+            "id": "downtime",
+            "question": "How long until I can return to my routine?",
+            "answer": "It depends on the procedure and your condition. In consultation, ask separately when you can return to work and when you can exercise."
+          },
+          {
+            "id": "swelling",
+            "question": "How are swelling and bruising managed?",
+            "answer": "Follow individual instructions from your treating team. This page does not provide treatment instructions."
+          }
         ]
       },
       {
         "id": "cost",
         "label": "Cost",
         "items": [
-          { "id": "estimate", "question": "How is the cost determined?", "answer": "Check the cost breakdown and inclusions against your actual care plan and the clinic's confirmed information." },
-          { "id": "quote", "question": "Can I get a price without a consultation?", "answer": "Telephone or messenger estimates are not yet confirmed as an available service." },
-          { "id": "additional", "question": "Are there additional costs after surgery?", "answer": "Whether aftercare or additional examinations are included is not yet confirmed." }
+          {
+            "id": "estimate",
+            "question": "How is the cost determined?",
+            "answer": "Cost depends on the surgical method and type of anesthesia. Ask for an itemized list of what the estimate includes."
+          },
+          {
+            "id": "additional",
+            "question": "Are there additional costs after surgery?",
+            "answer": "Before surgery, check whether revision and additional test costs are included in the estimate."
+          }
         ]
       }
     ],
     "notice": "These answers describe general clinical practice and do not replace a diagnosis or prescription. Outcomes vary from person to person, so please consult a specialist directly."
   },
   "categories": [
-    { "id": "eyes", "name": "Eye Surgery", "nameEn": "Eyes", "lead": "Natural-adhesion eyelid surgery", "description": "We consider eye direction, lid thickness, and the distance between brow and eye before defining a crease.", "concerns": ["Tired-looking eyes", "Asymmetry", "Revision", "Ptosis"], "image": "/images/category-eyes.jpg", "href": "/service/eyes" },
-    { "id": "nose", "name": "Rhinoplasty", "nameEn": "Nose", "lead": "Personalized bridge and tip refinement", "description": "We prioritize proportion over height so the nose feels balanced from both front and profile views.", "concerns": ["Low bridge", "Wide tip", "Deviated nose", "Revision"], "image": "/images/category-nose.jpg", "href": "/service/nose" },
-    { "id": "contour", "name": "Facial Contour", "nameEn": "Contour", "lead": "Cheekbone and jaw contouring", "description": "Planning considers soft tissue and overall facial length in addition to bone structure.", "concerns": ["Wide face", "Angular jaw", "Prominent cheekbones", "Asymmetry"], "image": "/images/category-contour.jpg", "href": "/service/contour" },
-    { "id": "lifting", "name": "Lifting", "nameEn": "Lifting", "lead": "Facelift and thread lifting", "description": "We identify whether laxity comes from skin, volume, or deeper tissue before choosing an approach.", "concerns": ["Smile lines", "Jawline laxity", "Volume loss", "Neck lines"], "image": "/images/category-lifting.jpg", "href": "/service/lifting" },
-    { "id": "skin", "name": "Skin & Injectables", "nameEn": "Skin", "lead": "Laser and injectable treatments", "description": "Downtime and your return to daily life guide the intensity and sequence of care.", "concerns": ["Pigmentation", "Pores", "Fine lines", "Elasticity"], "image": "/images/category-skin.jpg", "href": "/service/skin" },
-    { "id": "body", "name": "Body", "nameEn": "Body", "lead": "Individualized body contouring", "description": "The goal is not weight loss, but a more balanced flow through each contour.", "concerns": ["Abdomen", "Thighs", "Upper arms", "Post-pregnancy shape"], "image": "/images/category-body.jpg", "href": "/service/body" }
+    {
+      "id": "eyes",
+      "name": "Eye Surgery",
+      "nameEn": "Eyes",
+      "lead": "Natural-adhesion eyelid surgery",
+      "description": "We consider eye direction, lid thickness, and the distance between brow and eye before defining a crease.",
+      "concerns": ["Tired-looking eyes", "Asymmetry", "Revision", "Ptosis"],
+      "image": "/images/category-eyes.jpg",
+      "href": "/service/eyes"
+    },
+    {
+      "id": "nose",
+      "name": "Rhinoplasty",
+      "nameEn": "Nose",
+      "lead": "Personalized bridge and tip refinement",
+      "description": "We look at the front and side profile together to set bridge height and tip shape.",
+      "concerns": ["Low bridge", "Wide tip", "Deviated nose", "Revision"],
+      "image": "/images/category-nose.jpg",
+      "href": "/service/nose"
+    },
+    {
+      "id": "contour",
+      "name": "Facial Contour",
+      "nameEn": "Contour",
+      "lead": "Cheekbone and jaw contouring",
+      "description": "We consider bone size, face length and soft tissue together to set the scope of surgery.",
+      "concerns": ["Wide face", "Angular jaw", "Prominent cheekbones", "Asymmetry"],
+      "image": "/images/category-contour.jpg",
+      "href": "/service/contour"
+    },
+    {
+      "id": "lifting",
+      "name": "Lifting",
+      "nameEn": "Lifting",
+      "lead": "Facelift and thread lifting",
+      "description": "We identify whether laxity comes from skin, volume, or deeper tissue before choosing an approach.",
+      "concerns": ["Smile lines", "Jawline laxity", "Volume loss", "Neck lines"],
+      "image": "/images/category-lifting.jpg",
+      "href": "/service/lifting"
+    },
+    {
+      "id": "skin",
+      "name": "Skin & Injectables",
+      "nameEn": "Skin",
+      "lead": "Laser and injectable treatments",
+      "description": "Downtime and your return to daily life guide the intensity and sequence of care.",
+      "concerns": ["Pigmentation", "Pores", "Fine lines", "Elasticity"],
+      "image": "/images/category-skin.jpg",
+      "href": "/service/skin"
+    },
+    {
+      "id": "body",
+      "name": "Body",
+      "nameEn": "Body",
+      "lead": "Individualized body contouring",
+      "description": "We check fat distribution by area and decide where to reduce and where to keep.",
+      "concerns": ["Abdomen", "Thighs", "Upper arms", "Post-pregnancy shape"],
+      "image": "/images/category-body.jpg",
+      "href": "/service/body"
+    }
   ],
   "doctors": [
-    {"id":"doctor-1","name":"Fictional person 1","role":"AI fictional person · not an actual clinician","education":[],"career":[],"publications":[],"liveSurgery":[],"specialties":[],"philosophy":"A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.","image":"/images/ai-doctor-demo-1.jpg","href":"/about/doctors/doctor-1","imageAlt":"AI fictional person · not an actual clinician 1"},
-    {"id":"doctor-2","name":"Fictional person 2","role":"AI fictional person · not an actual clinician","education":[],"career":[],"publications":[],"liveSurgery":[],"specialties":[],"philosophy":"A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.","image":"/images/ai-doctor-demo-2.jpg","href":"/about/doctors/doctor-2","imageAlt":"AI fictional person · not an actual clinician 2"},
-    {"id":"doctor-3","name":"Fictional person 3","role":"AI fictional person · not an actual clinician","education":[],"career":[],"publications":[],"liveSurgery":[],"specialties":[],"philosophy":"A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.","image":"/images/ai-doctor-demo-3.jpg","href":"/about/doctors/doctor-3","imageAlt":"AI fictional person · not an actual clinician 3"}
+    {
+      "id": "doctor-1",
+      "name": "Fictional person 1",
+      "role": "AI fictional person · not an actual clinician",
+      "education": [],
+      "career": [],
+      "publications": [],
+      "liveSurgery": [],
+      "specialties": [],
+      "philosophy": "A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.",
+      "image": "/images/ai-doctor-demo-1.jpg",
+      "href": "/about/doctors/doctor-1",
+      "imageAlt": "AI fictional person · not an actual clinician 1"
+    },
+    {
+      "id": "doctor-2",
+      "name": "Fictional person 2",
+      "role": "AI fictional person · not an actual clinician",
+      "education": [],
+      "career": [],
+      "publications": [],
+      "liveSurgery": [],
+      "specialties": [],
+      "philosophy": "A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.",
+      "image": "/images/ai-doctor-demo-2.jpg",
+      "href": "/about/doctors/doctor-2",
+      "imageAlt": "AI fictional person · not an actual clinician 2"
+    },
+    {
+      "id": "doctor-3",
+      "name": "Fictional person 3",
+      "role": "AI fictional person · not an actual clinician",
+      "education": [],
+      "career": [],
+      "publications": [],
+      "liveSurgery": [],
+      "specialties": [],
+      "philosophy": "A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.",
+      "image": "/images/ai-doctor-demo-3.jpg",
+      "href": "/about/doctors/doctor-3",
+      "imageAlt": "AI fictional person · not an actual clinician 3"
+    }
   ],
   "posts": [
-    { "id": "post-1", "category": "Treatment Guide", "title": "How are eyelid surgery methods selected?", "excerpt": "The choice between incisional and non-incisional methods depends on lid thickness and skin laxity—not trends.", "date": "2026-08-28", "image": "/images/blog-1.jpg", "href": "/blog/post-1", "imageAlt": "Guide to choosing an eyelid surgery method" },
-    { "id": "post-2", "category": "Recovery", "title": "How swelling changes after surgery", "excerpt": "Recovery speed varies, but there are clear checkpoints to observe at each stage.", "date": "2026-08-14", "image": "/images/blog-2.jpg", "href": "/blog/post-2", "imageAlt": "Guide to recovery and swelling after surgery" },
-    { "id": "post-3", "category": "Doctor's Column", "title": "Five questions to ask during a consultation", "excerpt": "The questions you ask shape the quality of your decision. Here is what to prepare before your visit.", "date": "2026-07-30", "image": "/images/blog-3.jpg", "href": "/blog/post-3", "imageAlt": "Questions to prepare for a plastic surgery consultation" }
-  ],
-  "reviews": [
-    { "id": "review-1", "quote": "I wanted to look like myself rather than simply look different, and that became the focus of my consultation.", "author": "0**", "meta": "Eye surgery · 30s" },
-    { "id": "review-2", "quote": "The detailed guidance on what to watch during recovery was just as valuable as the procedure itself.", "author": "0**", "meta": "Facial contour · 20s" },
-    { "id": "review-3", "quote": "Being told I did not need a procedure yet made me trust the recommendation even more.", "author": "0**", "meta": "Lifting · 40s" }
-  ],
-  "trustFacts": [
-    { "label": "Plastic surgeons", "value": "3", "basis": "Based on verified specialist certification" },
-    { "label": "Clinical experience", "value": "00 yrs", "basis": "From the medical director's specialist certification date" },
-    { "label": "Professional membership", "value": "Member", "basis": "Based on verified society registration" },
-    { "label": "Specialist consultations", "value": "100%", "basis": "All consultations led directly by a specialist" }
+    {
+      "id": "post-1",
+      "category": "Treatment Guide",
+      "title": "How are eyelid surgery methods selected?",
+      "excerpt": "Incisional and non-incisional methods are chosen by eyelid thickness and how much the skin has loosened.",
+      "date": "2026-08-28",
+      "image": "/images/blog-1.jpg",
+      "href": "/blog/post-1",
+      "imageAlt": "Guide to choosing an eyelid surgery method"
+    },
+    {
+      "id": "post-2",
+      "category": "Recovery",
+      "title": "How swelling changes after surgery",
+      "excerpt": "When swelling goes down, and what to check at each stage.",
+      "date": "2026-08-14",
+      "image": "/images/blog-2.jpg",
+      "href": "/blog/post-2",
+      "imageAlt": "Guide to recovery and swelling after surgery"
+    },
+    {
+      "id": "post-3",
+      "category": "Doctor's Column",
+      "title": "Five questions to ask during a consultation",
+      "excerpt": "Questions worth preparing before your consultation.",
+      "date": "2026-07-30",
+      "image": "/images/blog-3.jpg",
+      "href": "/blog/post-3",
+      "imageAlt": "Questions to prepare for a plastic surgery consultation"
+    }
   ],
   "ui": {
-    "header": { "skip": "Skip to main content", "mainNav": "Main navigation", "mobileNav": "Mobile navigation", "consult": "Consultation", "phone": "Call", "openMenu": "Open menu", "closeMenu": "Close menu", "language": "Select language", "languages": { "ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語" } },
-    "footer": { "menu": "Menu", "service": "Service", "contact": "Contact", "location": "Directions", "faq": "FAQ", "privacy": "Privacy Policy", "terms": "Terms of Use", "disclaimer": "The medical information on this site is general guidance and does not replace diagnosis or treatment. Results and side effects vary by individual; consult a qualified specialist." },
-    "mobileCta": { "phone": "Call", "directions": "Directions", "consult": "Consultation" },
-    "inquiryBar": { "regionLabel": "Quick consultation bar", "dismissLabel": "Close consultation bar" },
-    "quickInquiry": { "dialogLabel": "Quick consultation request", "kicker": "Quick Inquiry", "title": "Request a consultation", "closeLabel": "Close consultation panel", "name": "Name", "namePlaceholder": "Enter your name", "phone": "Phone", "category": "Area of interest", "categoryEmpty": "I have not decided yet", "method": "Preferred contact", "methods": ["Phone", "KakaoTalk", "In-person visit"], "message": "Message", "optional": "Optional", "messagePlaceholder": "Tell us briefly what you would like to discuss", "consent": "I agree to the collection and use of my personal information for consultation.", "consentDetail": "Collection fields and retention periods will be published in the official policy.", "details": "View details" },
-    "services": { "tabLabel": "Treatment categories", "concerns": "Common concerns", "detailsSuffix": "Learn more", "imageSuffix": "representative image" },
-    "marquee": { "imageSuffix": "category image", "reduced": "Auto-scroll off (reduced motion)", "pause": "Pause auto-scroll", "play": "Resume auto-scroll" },
-    "beforeAfter": {"before":"Concept A","after":"Concept B","sliderLabel":"Adjust the Before and After comparison","valueText":"Before {before} percent, After {after} percent visible","status":"Before {before}% · After {after}% visible","procedure":"Comparison","timing":"Production","condition":"Image basis"},
-    "location": { "address": "Address", "phone": "Phone", "hours": "Clinic hours", "parking": "Parking", "transit": "Public transit", "directions": "Directions", "consult": "Consultation", "mapLabel": "Map location for {name}. {address}", "mapPending": "Map Pending", "mapNotice": "Map integration will be added after the address is finalized" }
+    "header": {
+      "skip": "Skip to main content",
+      "mainNav": "Main navigation",
+      "mobileNav": "Mobile navigation",
+      "consult": "Consultation",
+      "phone": "Call",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "language": "Select language",
+      "languages": {"ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語"}
+    },
+    "footer": {
+      "menu": "Menu",
+      "service": "Treatments",
+      "contact": "Contact",
+      "location": "Directions",
+      "faq": "FAQ",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "disclaimer": "The medical information on this site is general guidance and does not replace diagnosis or treatment. Results and side effects vary by individual; consult a qualified specialist.",
+      "contactLink": "Contact details"
+    },
+    "mobileCta": {"phone": "Call", "directions": "Directions", "consult": "Consultation"},
+    "inquiryBar": {"regionLabel": "Quick consultation bar", "dismissLabel": "Close consultation bar"},
+    "quickInquiry": {
+      "dialogLabel": "Quick consultation request",
+      "title": "Request a consultation",
+      "closeLabel": "Close consultation panel",
+      "name": "Name",
+      "namePlaceholder": "Enter your name",
+      "phone": "Phone",
+      "category": "Area of interest",
+      "categoryEmpty": "I have not decided yet",
+      "method": "Preferred contact",
+      "methods": ["Phone", "KakaoTalk", "In-person visit"],
+      "message": "Message",
+      "optional": "Optional",
+      "messagePlaceholder": "Tell us briefly what you would like to discuss",
+      "consent": "I agree to the collection and use of my personal information for consultation.",
+      "consentDetail": "The items collected and retention period will be listed once the privacy policy is published and requests open.",
+      "details": "View details"
+    },
+    "services": {"tabLabel": "Treatment categories", "concerns": "Common concerns", "detailsSuffix": "Learn more", "imageSuffix": "representative image"},
+    "marquee": {"imageSuffix": "category image", "reduced": "Auto-scroll off (reduced motion)", "pause": "Pause auto-scroll", "play": "Resume auto-scroll"},
+    "beforeAfter": {
+      "before": "Concept A",
+      "after": "Concept B",
+      "sliderLabel": "Adjust the Before and After comparison",
+      "valueText": "Before {before} percent, After {after} percent visible",
+      "status": "Before {before}% · After {after}% visible",
+      "procedure": "Comparison",
+      "timing": "Production",
+      "condition": "Image basis"
+    },
+    "location": {"hours": "Clinic hours", "parking": "Parking", "transit": "Public transit", "consult": "Consultation"}
   }
 }

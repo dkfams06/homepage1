@@ -44,15 +44,7 @@ export function ImageFrame({
           style={{ objectPosition }}
         />
       ) : (
-        <div
-          className="placeholder-weave absolute inset-0 flex flex-col items-center justify-center gap-2 p-6 text-center"
-          role="img"
-          aria-label={alt}
-        >
-          <span className="text-label2 text-ink-subtle">Image Pending</span>
-          <span className="font-mono text-caption2 break-all text-ink/40">{src}</span>
-          <span className="text-caption2 text-ink/35">{ratio}</span>
-        </div>
+        <div className="placeholder-weave absolute inset-0" role="img" aria-label={alt} />
       )}
     </div>
   );

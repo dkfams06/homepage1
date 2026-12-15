@@ -13,7 +13,7 @@ for (const [locale, d] of Object.entries({ ko, en, zh, ja })) {
       if (route === "/about") {
         const section = page.locator("#clinic-information");
         await expect(section.getByRole("heading", { level: 3 })).toHaveCount(3);
-        await expect(section).toContainText(d.clinicEssentials.notice);
+        await expect(section).toContainText(d.clinicEssentials.groups[0].items[0]);
         await section.locator("a").click();
         await expect(page).toHaveURL(new RegExp(`/${locale}/about/faq$`));
       }

@@ -34,7 +34,6 @@ export function Process({ content }: { content: Dictionary["home"]["process"] })
                 <p className="max-w-[52ch] text-label1-reading text-ink-muted">
                   {step.description}
                 </p>
-                <p className="text-label2 text-brand">{step.note}</p>
               </div>
             </Reveal>
           ))}

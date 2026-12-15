@@ -10,7 +10,6 @@ import { BodySection } from "@/components/sections/BodySection";
 import { Differences } from "@/components/sections/Differences";
 import { Process } from "@/components/sections/Process";
 import { Team } from "@/components/sections/Team";
-import { TrustSection } from "@/components/sections/TrustSection";
 import { InquireCta } from "@/components/sections/InquireCta";
 import { BlogPreview } from "@/components/sections/BlogPreview";
 import { ContactUs } from "@/components/sections/ContactUs";
@@ -90,11 +89,6 @@ export default async function Home({ params }: Props) {
       <Differences content={dictionary.home.differences} />
       <Process content={dictionary.home.process} />
       <Team content={dictionary.home.team} doctors={dictionary.doctors} locale={locale} />
-      <TrustSection
-        content={dictionary.home.trust}
-        facts={dictionary.trustFacts}
-        reviews={dictionary.reviews}
-      />
       <InquireCta content={dictionary.home.inquire} site={dictionary.site} locale={locale} />
       <BlogPreview
         content={dictionary.home.blog}

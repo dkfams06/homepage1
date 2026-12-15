@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return pageMetadata({
       locale,
       path,
-      title: `${dictionary.home.beforeAfter.kicker} | ${dictionary.site.name}`,
+      title: `${dictionary.home.beforeAfter.heading} | ${dictionary.site.name}`,
       description: dictionary.home.beforeAfter.description,
       dictionary,
     });
@@ -53,7 +53,7 @@ export default async function CategoryPage({ params }: Props) {
           path,
           name: dictionary.home.beforeAfter.heading,
           homeName: dictionary.site.name,
-          crumbs: [serviceCrumb, { name: dictionary.home.beforeAfter.kicker, path }],
+          crumbs: [serviceCrumb, { name: dictionary.home.beforeAfter.heading, path }],
         })} />
         <section className="bg-bg-alt pt-32 pb-8 md:pt-40 md:pb-12">
           <Container>

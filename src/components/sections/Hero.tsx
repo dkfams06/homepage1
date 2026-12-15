@@ -75,21 +75,6 @@ export function Hero({
         </div>
       </Container>
 
-      {/* 하단 신뢰 요소 — §6.1 구성 */}
-      <div className="relative border-t border-white/15 bg-ink/25 backdrop-blur-[2px]">
-        <Container>
-          <ul className="flex flex-col divide-y divide-white/12 sm:flex-row sm:divide-x sm:divide-y-0">
-            {content.trust.map((item) => (
-              <li
-                key={item}
-                className="flex-1 py-4 text-label2 text-white/85 sm:px-6 sm:py-5 sm:text-center sm:first:pl-0 sm:last:pr-0"
-              >
-                {item}
-              </li>
-            ))}
-          </ul>
-        </Container>
-      </div>
     </section>
   );
 }
