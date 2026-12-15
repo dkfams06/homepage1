@@ -6,8 +6,9 @@ import { Container, Section } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale } from "@/i18n/config";
+import { JsonLd } from "@/components/JsonLd";
+import { doctorIds, pageGraph, pageMetadata } from "@/lib/seo";
 
-const doctorIds = ["doctor-1", "doctor-2", "doctor-3"] as const;
 type Props = { params: Promise<{ locale: string; doctorId: string }> };
 
 export function generateStaticParams() {
@@ -22,7 +23,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const dictionary = await getDictionary(locale);
   const doctor = dictionary.doctors.find((item) => item.id === doctorId);
   if (!doctor) return {};
-  return { title: `${doctor.name} | ${dictionary.site.name}`, description: doctor.philosophy };
+  return pageMetadata({
+    locale,
+    path: `/about/doctors/${doctorId}`,
+    title: `${doctor.name} | ${dictionary.site.name}`,
+    // 세 프로필의 안내 문구가 같아 이름·역할을 앞에 붙여 페이지별로 구분한다.
+    description: `${doctor.name} · ${doctor.role}. ${doctor.philosophy}`,
+    dictionary,
+  });
 }
 
 export default async function DoctorPage({ params }: Props) {
@@ -32,8 +40,20 @@ export default async function DoctorPage({ params }: Props) {
   const doctor = dictionary.doctors.find((item) => item.id === doctorId);
   if (!doctor) notFound();
 
+  // 가상 인물이므로 Physician 구조화 데이터는 넣지 않는다(실제 의료진 확정 후 추가).
   return (
     <Section tone="alt" className="pt-32 md:pt-40">
+      <JsonLd data={pageGraph({
+        locale,
+        path: `/about/doctors/${doctorId}`,
+        name: doctor.name,
+        homeName: dictionary.site.name,
+        crumbs: [
+          { name: dictionary.nav[0].subLabel, path: "/about" },
+          { name: dictionary.home.team.kicker, path: "/about/doctors" },
+          { name: doctor.name, path: `/about/doctors/${doctorId}` },
+        ],
+      })} />
       <Container>
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(320px,0.75fr)_minmax(0,1fr)] lg:gap-24">
           <Reveal>
@@ -42,6 +62,7 @@ export default async function DoctorPage({ params }: Props) {
               alt={doctor.imageAlt}
               ratio="3/4"
               sizes="(min-width: 1024px) 38vw, 100vw"
+              priority
             />
           </Reveal>
           <Reveal delay={100} className="flex flex-col gap-7">

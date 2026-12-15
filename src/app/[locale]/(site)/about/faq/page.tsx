@@ -7,6 +7,8 @@ import { Container, Section } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale } from "@/i18n/config";
+import { JsonLd } from "@/components/JsonLd";
+import { pageGraph, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -14,10 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dictionary = await getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "/about/faq",
     title: `${dictionary.faq.heading} | ${dictionary.site.name}`,
     description: dictionary.faq.description,
-  };
+    dictionary,
+  });
 }
 
 export default async function FaqPage({ params }: Props) {
@@ -27,26 +32,30 @@ export default async function FaqPage({ params }: Props) {
   const content = dictionary.faq;
 
   // §12 SEO — 검색 결과에 질문과 답변을 그대로 노출하기 위한 구조화 데이터
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
+  const jsonLd = pageGraph({
+    locale,
+    path: "/about/faq",
+    type: "FAQPage",
     name: content.heading,
-    inLanguage: locale,
-    mainEntity: content.groups.flatMap((group) =>
-      group.items.map((item) => ({
-        "@type": "Question",
-        name: item.question,
-        acceptedAnswer: { "@type": "Answer", text: item.answer },
-      })),
-    ),
-  };
+    homeName: dictionary.site.name,
+    crumbs: [
+      { name: dictionary.nav[0].subLabel, path: "/about" },
+      { name: content.heading, path: "/about/faq" },
+    ],
+    extra: {
+      mainEntity: content.groups.flatMap((group) =>
+        group.items.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: { "@type": "Answer", text: item.answer },
+        })),
+      ),
+    },
+  });
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={jsonLd} />
       <PageHero heading={content.heading} description={content.description} />
 
       <Section tone="base">

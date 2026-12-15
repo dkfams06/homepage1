@@ -9,6 +9,8 @@ import { Container, Section } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale, localizeHref } from "@/i18n/config";
+import { JsonLd } from "@/components/JsonLd";
+import { pageGraph, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -16,10 +18,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dictionary = await getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "/inquire",
     title: `${dictionary.nav[3].subLabel} | ${dictionary.site.name}`,
     description: dictionary.home.inquire.description,
-  };
+    dictionary,
+  });
 }
 
 export default async function InquirePage({ params }: Props) {
@@ -30,6 +35,14 @@ export default async function InquirePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={pageGraph({
+        locale,
+        path: "/inquire",
+        type: "ContactPage",
+        name: dictionary.nav[3].subLabel,
+        homeName: dictionary.site.name,
+        crumbs: [{ name: dictionary.nav[3].subLabel, path: "/inquire" }],
+      })} />
       <Section tone="alt" className="pt-32 md:pt-40">
         <Container>
           <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(320px,0.8fr)] lg:gap-24">

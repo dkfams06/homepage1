@@ -7,8 +7,9 @@ import { Container, Section } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale } from "@/i18n/config";
+import { JsonLd } from "@/components/JsonLd";
+import { categoryIds, pageGraph, pageMetadata, schemaIds } from "@/lib/seo";
 
-const categoryIds = ["eyes", "nose", "contour", "lifting", "skin", "body", "cases"] as const;
 type Props = { params: Promise<{ locale: string; categoryId: string }> };
 
 export function generateStaticParams() {
@@ -21,15 +22,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, categoryId } = await params;
   if (!isLocale(locale)) return {};
   const dictionary = await getDictionary(locale);
+  const path = `/service/${categoryId}`;
   if (categoryId === "cases") {
-    return {
+    return pageMetadata({
+      locale,
+      path,
       title: `${dictionary.home.beforeAfter.kicker} | ${dictionary.site.name}`,
       description: dictionary.home.beforeAfter.description,
-    };
+      dictionary,
+    });
   }
   const category = dictionary.categories.find((item) => item.id === categoryId);
   if (!category) return {};
-  return { title: `${category.name} | ${dictionary.site.name}`, description: category.description };
+  return pageMetadata({ locale, path, title: `${category.name} | ${dictionary.site.name}`, description: category.description, dictionary });
 }
 
 export default async function CategoryPage({ params }: Props) {
@@ -37,9 +42,19 @@ export default async function CategoryPage({ params }: Props) {
   if (!isLocale(locale)) notFound();
   const dictionary = await getDictionary(locale);
 
+  const path = `/service/${categoryId}`;
+  const serviceCrumb = { name: dictionary.nav[1].subLabel, path: "/service" };
+
   if (categoryId === "cases") {
     return (
       <>
+        <JsonLd data={pageGraph({
+          locale,
+          path,
+          name: dictionary.home.beforeAfter.heading,
+          homeName: dictionary.site.name,
+          crumbs: [serviceCrumb, { name: dictionary.home.beforeAfter.kicker, path }],
+        })} />
         <section className="bg-bg-alt pt-32 pb-8 md:pt-40 md:pb-12">
           <Container>
             <h1 className="mt-5 max-w-3xl text-display3 font-bold text-balance sm:text-display2">
@@ -61,6 +76,16 @@ export default async function CategoryPage({ params }: Props) {
 
   return (
     <Section tone="alt" className="pt-32 md:pt-40">
+      <JsonLd data={pageGraph({
+        locale,
+        path,
+        type: "MedicalWebPage",
+        name: category.name,
+        description: category.description,
+        homeName: dictionary.site.name,
+        crumbs: [serviceCrumb, { name: category.name, path }],
+        extra: { specialty: "https://schema.org/PlasticSurgery", publisher: { "@id": schemaIds.organization } },
+      })} />
       <Container>
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(320px,0.78fr)_minmax(0,1fr)] lg:gap-24">
           <Reveal>
@@ -69,6 +94,7 @@ export default async function CategoryPage({ params }: Props) {
               alt={`${category.name} ${dictionary.ui.services.imageSuffix}`}
               ratio="3/4"
               sizes="(min-width: 1024px) 38vw, 100vw"
+              priority
             />
           </Reveal>
           <Reveal delay={100} className="flex flex-col gap-7">

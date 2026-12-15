@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import "../fonts";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale, locales } from "@/i18n/config";
+import { siteUrl } from "@/lib/seo";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -21,6 +22,7 @@ export async function generateMetadata({
   const dictionary = await getDictionary(locale);
 
   return {
+    metadataBase: new URL(siteUrl),
     title: dictionary.meta.title,
     description: dictionary.meta.description,
     openGraph: {

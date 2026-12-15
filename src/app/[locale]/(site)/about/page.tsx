@@ -9,6 +9,8 @@ import { Container, Section, SectionHeading } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { chiefDoctorId } from "@/content/medical-team";
 import { getDictionary } from "@/i18n/dictionaries";
+import { JsonLd } from "@/components/JsonLd";
+import { pageGraph, pageMetadata } from "@/lib/seo";
 import { isLocale } from "@/i18n/config";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -17,10 +19,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dictionary = await getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "/about",
     title: `${dictionary.aboutMedical.heading} | ${dictionary.site.name}`,
     description: dictionary.aboutMedical.description,
-  };
+    dictionary,
+  });
 }
 
 export default async function AboutPage({ params }: Props) {
@@ -34,6 +39,7 @@ export default async function AboutPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={pageGraph({ locale, path: "/about", name: content.heading, homeName: dictionary.site.name, crumbs: [{ name: dictionary.nav[0].subLabel, path: "/about" }] })} />
       <Section id="chief-doctor" className="pt-32 md:pt-40 lg:pt-44">
         <Container>
           <Reveal className="mb-12 md:mb-16">

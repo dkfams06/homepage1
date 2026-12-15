@@ -7,6 +7,8 @@ import { Container, Section } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale, localizeHref } from "@/i18n/config";
+import { JsonLd } from "@/components/JsonLd";
+import { pageGraph, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -14,10 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dictionary = await getDictionary(locale);
-  return {
+  return pageMetadata({
+    locale,
+    path: "/about/doctors",
     title: `${dictionary.home.team.kicker} | ${dictionary.site.name}`,
     description: dictionary.home.team.description,
-  };
+    dictionary,
+  });
 }
 
 export default async function DoctorsPage({ params }: Props) {
@@ -27,6 +32,16 @@ export default async function DoctorsPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={pageGraph({
+        locale,
+        path: "/about/doctors",
+        name: dictionary.home.team.heading,
+        homeName: dictionary.site.name,
+        crumbs: [
+          { name: dictionary.nav[0].subLabel, path: "/about" },
+          { name: dictionary.home.team.kicker, path: "/about/doctors" },
+        ],
+      })} />
       <PageHero
         heading={dictionary.home.team.heading}
         description={dictionary.home.team.description}
