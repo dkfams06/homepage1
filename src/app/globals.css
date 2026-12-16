@@ -2,32 +2,34 @@
 
 /* ---------------------------------------------------------------
    디자인 토큰 — AGENTS.md Design rules
-   색: 크림·모래 바탕, 네이비 강조 섹션, 브랜드 블루 #1746A2
+   색: 흰·연회색 바탕, 짙은 회색 강조 섹션, 브랜드 블루 #1746A2
+   글꼴: Pretendard(본문·제목), Oswald(영문 이름표)
    글자: 몽타주 타이포 체계 (packages/theme/src/theme/typography)
    값을 바꿀 때는 references/design-system.md 표도 함께 고친다.
    --------------------------------------------------------------- */
 @theme {
-  --color-bg: #f6f1e9;
-  --color-bg-alt: #ece4d6;
-  --color-surface: #fbf8f3;
-  --color-ink: #26221e;
-  --color-ink-muted: #5c554c;
-  --color-ink-subtle: #6a6257;
-  --color-line: #ddd3c3;
-  --color-line-strong: #c5b9a6;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-ink: #1b1c1e;
+  --color-ink-muted: #55585e;
+  --color-ink-subtle: #696c73;
+  --color-line: #e3e5e8;
+  --color-line-strong: #c4c7cc;
   --color-brand: #1746a2;
   --color-brand-strong: #103478;
-  --color-brand-tint: #e3e9f3;
-  /* 강조 섹션(페이지당 하나)과 그 위의 글자색 */
-  --color-deep: #14284f;
-  --color-on-deep: #f6f1e9;
-  --color-on-deep-muted: #c3cbda;
-  /* 상태 색. 크림·모래 바탕 모두에서 4.5:1 이상 */
-  --color-negative: #b3261e;
+  --color-brand-tint: #edf2fa;
+  /* 짙은 강조 섹션과 그 위의 글자색. 두 섹션 연속으로 쓰지 않는다. */
+  --color-deep: #25272b;
+  --color-on-deep: #ffffff;
+  --color-on-deep-muted: #b9bcc2;
+  /* 상태 색. 흰·연회색 바탕 모두에서 4.5:1 이상 */
+  --color-negative: #c62828;
   --color-positive: #0b6b2b;
 
   --font-sans: "Pretendard JP Variable", "Pretendard JP", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Noto Serif KR", "Hiragino Mincho ProN", "Yu Mincho", "Songti SC", "SimSun", ui-serif, serif;
+  /* 섹션 제목 위 영문 이름표 전용 */
+  --font-label: "Oswald", var(--font-sans);
 
   /* Tailwind 기본 글자 크기를 지우고 몽타주 토큰만 남긴다. */
   --text-*: initial;
@@ -120,17 +122,9 @@
     text-rendering: optimizeLegibility;
   }
 
-  /* 페이지·섹션 제목만 세리프. 일본어·중국어는 시스템 명조·송체를 먼저 쓴다. */
   h1,
   h2 {
-    font-family: var(--font-serif);
-    font-weight: 500;
-  }
-  html[lang="ja"] :is(h1, h2) {
-    font-family: "Hiragino Mincho ProN", "Yu Mincho", var(--font-serif);
-  }
-  html[lang="zh"] :is(h1, h2) {
-    font-family: "Songti SC", "SimSun", var(--font-serif);
+    font-weight: 700;
   }
   h3,
   h4 {
@@ -148,7 +142,7 @@
     outline-offset: 3px;
     border-radius: 2px;
   }
-  /* 네이비 섹션에서는 포커스 링을 밝은 색으로 바꾼다. */
+  /* 짙은(deep) 섹션에서는 포커스 링을 밝은 색으로 바꾼다. */
   [data-tone="deep"] :focus-visible {
     outline-color: var(--color-on-deep);
   }

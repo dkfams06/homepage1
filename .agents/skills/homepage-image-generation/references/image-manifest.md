@@ -2,7 +2,7 @@
 
 ## Style anchor
 
-The site uses warm cream surfaces, serif headings, one navy emphasis section per page and one brand blue (#1746A2). `public/images/hero.png` (pink peony editorial) belongs to the previous brand and is scheduled for replacement; do not use it as a style reference.
+The site uses white and light-gray surfaces, Pretendard headings with Oswald uppercase section labels, a dark-gray emphasis section and one brand blue (#1746A2). `public/images/hero.png` (pink peony editorial) belongs to the previous brand and is scheduled for replacement; do not use it as a style reference.
 
 Match this direction for every new image: people-free details (space, materials, hands, tools, light) in clean daylight on white and light gray, optional small brand-blue accent. No AI-generated faces of any kind, and no image presented as LIAN's actual building or rooms. Every current image that shows a person is scheduled for replacement or removal.
 

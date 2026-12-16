@@ -21,16 +21,19 @@ export function Container({
  * §12 SEO — 섹션 제목은 H2, 하위 항목은 H3로 계층화한다.
  */
 export function SectionHeading({
+  label,
   heading,
   description,
   align = "left",
   onDeep = false,
   className = "",
 }: {
+  /** 제목 위 영문 이름표(Oswald 대문자). 섹션 내용을 그대로 가리키는 2~3단어. */
+  label?: string;
   heading: ReactNode;
   description?: string;
   align?: "left" | "center";
-  /** 네이비(deep) 섹션 안에서 쓸 때 설명 글자색을 바꾼다. */
+  /** 짙은(deep) 섹션 안에서 쓸 때 이름표·설명 글자색을 바꾼다. */
   onDeep?: boolean;
   className?: string;
 }) {
@@ -38,6 +41,11 @@ export function SectionHeading({
 
   return (
     <Reveal className={`flex flex-col gap-5 ${alignment} ${className}`}>
+      {label ? (
+        <p lang="en" className={`font-label text-label1 font-medium uppercase ${onDeep ? "text-on-deep-muted" : "text-brand"}`}>
+          {label}
+        </p>
+      ) : null}
       <h2 className="text-title2 text-balance sm:text-display3 md:text-display2">
         {heading}
       </h2>
@@ -70,7 +78,7 @@ export function Section({
     base: "bg-bg",
     alt: "bg-bg-alt",
     surface: "bg-surface",
-    // 페이지에서 가장 중요한 메시지 하나에만 쓴다.
+    // 두 섹션 연속으로 쓰지 않는다.
     deep: "bg-deep text-on-deep",
   } as const;
 

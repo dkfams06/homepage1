@@ -6,7 +6,7 @@ import { localizeHref, type Locale } from "@/i18n/config";
  * CTA 강도 — MAIN_PAGE_PLAN.md §13
  * 모든 CTA를 동일한 강도로 강조하지 않는다.
  */
-/** inverse는 네이비(deep) 섹션 안의 조용한 링크. */
+/** inverse는 짙은(deep) 섹션 안의 조용한 링크. */
 export type CtaVariant = "primary" | "secondary" | "quiet" | "inverse";
 
 const base =

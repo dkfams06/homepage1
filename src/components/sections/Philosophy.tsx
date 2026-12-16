@@ -5,7 +5,7 @@ import { CtaLink } from "@/components/ui/Button";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 
-/** 진료 원칙 — 홈의 유일한 네이비(deep) 섹션. */
+/** 진료 원칙 — 홈의 짙은(deep) 섹션. */
 export function Philosophy({
   content,
   locale,

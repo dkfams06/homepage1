@@ -4,15 +4,15 @@
 
 ## Design idea
 
-국내 성형외과 홈페이지의 정보형 레이아웃을 따른다. 흰·연회색 바탕, Oswald 영문 섹션 라벨, 오른쪽 상담 아이콘 줄과 하단 빠른상담 바, 의료진 → 특징 → 안전 → 영상 → 오시는길 순서. 화면을 확인 가능한 사실로 채워 사람이 운영하는 병원으로 보이게 한다. 원칙은 `AGENTS.md`의 Design rules가 정한다.
+국내 병원 홈페이지에서 흔히 쓰는 정보형 레이아웃을 따른다. 흰·연회색 바탕, 섹션 제목 위 Oswald 영문 이름표, 오른쪽 상담 아이콘 줄과 하단 빠른상담 바. 홈은 메인 비주얼 → 진료 바로가기 → 의료진 → 병원 특징 → 안전 시스템 → 오시는길·진료시간 순서이고, 사실이 없는 칸은 숨긴다. 화면을 `docs/intake.txt`의 사실로 채워 사람이 운영하는 병원으로 보이게 한다. 원칙은 `AGENTS.md`의 Design rules가 정한다.
 
-> 전환 중: 아래 색·글꼴 표와 부품 설명은 아직 이전 방향(크림 바탕, 세리프 H1·H2, 네이비 섹션)의 구현 값이다. 코드를 새 방향으로 바꾸는 변경에서 이 문서도 함께 고친다.
+부품 견본: `/ko/design-system`(검색 제외). 새 부품을 만들거나 토큰을 바꾸면 이 페이지에서 먼저 확인한다.
 
 참고한 외부 자료:
 
 - 원티드 몽타주(montage-web, MIT): 타이포 크기 체계, 폼 부품 패턴. 패키지는 설치하지 않고 값만 옮겼다.
 - 당근 SEED(seed-design, Apache-2.0): 모바일 상호작용 패턴과 headless 동작 참고용.
-- 국내 눈 성형 전문 클리닉 사이트: 상황별로 먼저 나누는 메뉴, 사용자 말투의 고민 선택 카드, 밝은 섹션과 어두운 섹션의 교차. 구조만 참고하고 로고·문구·사진·색은 가져오지 않는다.
+- 국내 성형외과 사이트 4곳(에이징엘, 온리아이, 포도, 러블리안): 정보 배치, 고정 상담 장치, 영문 이름표. 배치만 참고하고 로고·문구·사진·색은 가져오지 않는다.
 
 ## Color tokens
 
@@ -20,30 +20,31 @@
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `--color-bg` | `#F6F1E9` | 기본 바탕(크림) |
-| `--color-bg-alt` | `#ECE4D6` | 교차 섹션 바탕(모래색) |
-| `--color-surface` | `#FBF8F3` | 카드, 입력창, 패널 |
-| `--color-ink` | `#26221E` | 본문, 제목 |
-| `--color-ink-muted` | `#5C554C` | 보조 문장 |
-| `--color-ink-subtle` | `#6A6257` | 캡션, 메타 정보, placeholder |
-| `--color-line` | `#DDD3C3` | 기본 테두리, 구분선 |
-| `--color-line-strong` | `#C5B9A6` | 강조 구분선, 입력창 테두리 |
-| `--color-brand` | `#1746A2` | 주요 버튼, 링크, 포커스 |
+| `--color-bg` | `#FFFFFF` | 기본 바탕 |
+| `--color-bg-alt` | `#F4F5F7` | 교차 섹션 바탕(연회색) |
+| `--color-surface` | `#FFFFFF` | 카드, 입력창, 패널. `bg-alt` 섹션 안에서 카드를 띄운다 |
+| `--color-ink` | `#1B1C1E` | 본문, 제목 |
+| `--color-ink-muted` | `#55585E` | 보조 문장 |
+| `--color-ink-subtle` | `#696C73` | 캡션, 메타 정보, placeholder |
+| `--color-line` | `#E3E5E8` | 기본 테두리, 구분선 |
+| `--color-line-strong` | `#C4C7CC` | 강조 구분선, 입력창 테두리 |
+| `--color-brand` | `#1746A2` | 주요 버튼, 링크, 포커스, 영문 이름표 |
 | `--color-brand-strong` | `#103478` | 주요 버튼 hover |
-| `--color-brand-tint` | `#E3E9F3` | 선택 상태, 조용한 배지 |
-| `--color-deep` | `#14284F` | 강조 섹션 바탕(네이비), 페이지당 하나 |
-| `--color-on-deep` | `#F6F1E9` | 네이비 위 제목·본문 |
-| `--color-on-deep-muted` | `#C3CBDA` | 네이비 위 보조 문장 |
-| `--color-negative` | `#B3261E` | 입력 오류 테두리와 오류 문구 |
+| `--color-brand-tint` | `#EDF2FA` | 선택 상태, 아이콘 줄 hover |
+| `--color-deep` | `#25272B` | 짙은 강조 섹션(짙은 회색). 두 섹션 연속 금지 |
+| `--color-on-deep` | `#FFFFFF` | 짙은 섹션 위 제목·본문 |
+| `--color-on-deep-muted` | `#B9BCC2` | 짙은 섹션 위 보조 문장, 이름표 |
+| `--color-negative` | `#C62828` | 입력 오류 테두리와 오류 문구 |
 | `--color-positive` | `#0B6B2B` | 완료·성공 문구 |
 
-Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.3:1(bg-alt 위 4.8:1), brand 7.7:1, negative 5.8:1, positive 5.9:1. 흰 글자 on brand 8.6:1, on-deep on deep 12.9:1, on-deep-muted on deep 8.9:1. 모래색 `bg-alt` 위에서도 모든 글자색이 4.5:1을 넘는다.
+Contrast anchors(흰 `bg` / 연회색 `bg-alt`): ink 17.1 / 15.6, ink-muted 7.1 / 6.5, ink-subtle 5.3 / 4.8, brand 8.6 / 7.9, negative 5.6 / 5.2, positive 6.7 / 6.1. 흰 글자 on brand 8.6, on-deep on deep 15.0, on-deep-muted on deep 7.9. 모든 글자색이 두 바탕에서 4.5:1을 넘는다.
 
 ## Typography
 
 - 본문 글꼴: Pretendard JP(한국어·영어·일본어). 중국어는 `PingFang SC`, `Microsoft YaHei` 등 시스템 글꼴로 대체한다.
-- 제목 글꼴: H1·H2만 `font-serif`(Noto Serif KR, `@fontsource/noto-serif-kr` 500·600). 일본어는 `Hiragino Mincho ProN`·`Yu Mincho`, 중국어는 `Songti SC`·`SimSun` 시스템 글꼴로 대체한다. 전역 스타일에서 h1·h2에 적용되어 있으므로 컴포넌트에서 따로 지정하지 않는다.
-- Weights: 400, 500, 600, 700. 세리프 제목은 500(큰 제목) 또는 600(작은 제목). 산세리프 H3은 600.
+- 제목도 Pretendard다. 전역 스타일에서 H1·H2는 700, H3·H4는 600이다. 명조·세리프는 쓰지 않는다.
+- 영문 이름표: `font-label`(Oswald 500, `@fontsource/oswald/latin-500.css`), `text-label1`, 대문자, `lang="en"`. `SectionHeading`의 `label`로만 넣는다. 라틴 글자만 불러오므로 한글·한자를 이 글꼴로 쓰지 않는다. 번호(01·02)도 같은 글꼴을 쓴다.
+- Weights: 400, 500, 600, 700.
 - 아래 토큰 외의 글자 크기(`text-sm`, `text-[14px]` 등)는 쓰지 않는다. Tailwind 기본 크기는 `@theme`에서 제거했다.
 - 줄높이와 자간은 토큰에 포함되어 있다. `leading-*`, `tracking-*`를 덧붙이지 않는다.
 
@@ -74,11 +75,11 @@ Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.
 ## Layout
 
 - 최대 콘텐츠 폭 1280px, 좌우 여백은 반응형으로 넉넉하게.
-- `bg`(크림)와 `bg-alt`(모래)를 번갈아 섹션 리듬을 만든다. 페이지에서 가장 중요한 메시지 하나만 `deep`(네이비) 섹션으로 둔다. 장식용 배경 이미지, 그라데이션, 물결 구분선은 쓰지 않는다.
-- 한 화면에 메시지 하나. 홈은 히어로 → 고민 선택 → 진료 원칙(네이비) → 병원 고를 때 확인할 것 → 상담 순서로 짧게 둔다.
-- 사진은 크게 자른 클로즈업 한 장을 섹션의 주인공으로 쓴다. 작은 사진 여러 장을 격자로 늘어놓지 않는다.
-- 섹션 제목 위에 영문 키커를 두지 않는다. 섹션은 H2 제목과 짧은 설명으로 시작한다.
-- 목록에 장식용 번호(01, 02)를 붙이지 않는다. 순서가 의미 있는 절차(Process)에만 숫자를 쓴다.
+- `bg`(흰색)와 `bg-alt`(연회색)를 번갈아 섹션 리듬을 만든다. `deep`(짙은 회색) 섹션은 두 번 연속 두지 않는다. 장식용 배경 이미지, 그라데이션, 물결 구분선은 쓰지 않는다.
+- 정보는 빽빽하게 둔다. 섹션마다 의료진 이름, 시간, 주소, 제도처럼 확인할 수 있는 사실이 하나 이상 보여야 한다.
+- 섹션은 영문 이름표 → H2 → (설명) → 내용 순서다. 이름표는 섹션 내용을 그대로 가리키는 2~3단어다(예: `Medical Team`, `Safety System`, `Location & Hours`).
+- 번호(01·02)는 경과 진료 일정, 상담 절차처럼 순서가 의미 있는 목록에만 붙인다(`FeatureList ordered`).
+- 고정 장치: 오른쪽 `IconRail`(데스크톱 lg 이상, 실제 채널만), 하단 빠른상담 바. 다른 요소를 화면 오른쪽 가운데·하단에 고정하지 않는다.
 
 ## Components
 
@@ -89,10 +90,26 @@ Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.
 | 부품 | 파일 | 조합 |
 | --- | --- | --- |
 | `Container` | `ui/Section.tsx` | 최대 폭 1280, 좌우 `px-6` → `md:px-10` |
-| `Section` | `ui/Section.tsx` | `tone`: `base`(`bg-bg`) · `alt`(`bg-bg-alt`) · `surface`(`bg-surface`) · `deep`(`bg-deep text-on-deep`, 페이지당 하나), 상하 `py-20` → `md:py-28` → `lg:py-32` |
-| `SectionHeading` | `ui/Section.tsx` | H2 세리프 500, `text-title2` → `sm:text-display3` → `md:text-display2`. 설명 `text-body2-reading text-ink-muted`(네이비 위에서는 `text-on-deep-muted`), 최대 46자 폭. `onDeep`으로 네이비 섹션용 색을 쓴다 |
-| `ConcernCards` | `sections/ConcernCards.tsx` | 사용자 말투의 고민 문장(세리프 아님, `text-heading1`)과 태그 칩, 진료 페이지로 가는 `quiet` 링크. 카드는 `bg-surface border-line` |
+| `Section` | `ui/Section.tsx` | `tone`: `base`(`bg-bg`) · `alt`(`bg-bg-alt`) · `surface`(`bg-surface`) · `deep`(`bg-deep text-on-deep`, 두 섹션 연속 금지), 상하 `py-20` → `md:py-28` → `lg:py-32` |
+| `SectionHeading` | `ui/Section.tsx` | `label`(Oswald 이름표, `text-brand`) → H2 700, `text-title2` → `sm:text-display3` → `md:text-display2`. 설명 `text-body2-reading text-ink-muted`, 최대 46자 폭. `onDeep`이면 이름표·설명이 `text-on-deep-muted` |
 | `PageHero` | `ui/PageHero.tsx` | 배경 `bg-bg-alt`. H1 `text-display3` → `sm:text-display2` → `lg:text-display1`, 700. 설명 `text-body2-reading` → `md:text-body1-reading`, `text-ink-muted` |
+
+### 정보 부품
+
+| 부품 | 파일 | 조합 |
+| --- | --- | --- |
+| `DoctorCard` | `ui/DoctorCard.tsx` | `border-line bg-surface`. 분야(`text-brand`) → 직책 → 이름 `text-title3` 700 → 자격 → 경력 목록. 실제 촬영본이 있을 때만 `image`를 넘긴다. 없으면 위쪽 `border-t-4 border-brand` 글 카드 |
+| `FeatureList` | `ui/FeatureList.tsx` | 항목마다 `border-t` 위 H3 `text-headline1`과 설명. 3열(`columns`로 2열). `ordered`는 순서가 있는 목록에만. `onDeep`으로 짙은 섹션 색 |
+| `InfoTable` | `ui/InfoTable.tsx` | 진료시간·주소처럼 항목과 값이 짝인 정보. 위 `border-ink` 굵은 선, 행마다 `border-line`. 값이 빈 행은 숨긴다 |
+| `Slider` | `ui/Slider.tsx` | 메인 비주얼. 4:5 → 16:9 → 21:9. 이전·정지/재생·다음 버튼이 왼쪽 아래(오른쪽은 아이콘 줄 자리). 모션 감소 설정이면 멈춘 채 시작 |
+
+### 고정 상담 장치
+
+| 부품 | 파일 | 조합 |
+| --- | --- | --- |
+| `IconRail` | `ui/IconRail.tsx` | 오른쪽 가운데 세로 줄, `lg` 이상에서만. 칸마다 아이콘 `iconSize.md` + `text-caption1` 글자, hover `bg-brand-tint text-brand`. 주소가 없거나 `#`인 항목은 빼고, 남은 게 없으면 그리지 않는다 |
+| 하단 빠른상담 바 | `sections/InquiryBar.tsx`, `MobileCtaBar.tsx` | 화면 하단. 데스크톱은 입력 바, 모바일은 전화·길찾기·상담 3칸 |
+| `NoticePopup` | `ui/NoticePopup.tsx` | 날짜가 있는 공지(휴진, 진료시간 변경)가 있을 때만 하나. 왼쪽 아래, 닫기와 "오늘 하루 보지 않기". 이벤트·할인에 쓰지 않는다 |
 
 ### 버튼
 
@@ -150,6 +167,7 @@ Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.
 | --- | --- | --- |
 | 0 평면 | 섹션, 카드, 이미지, 칩 | 그림자 없음. `border-line`으로 구분 |
 | 1 고정 바 | 하단 상담 바(`InquiryBar`, `MobileCtaBar`) | 그림자 없음. `border-t border-line bg-bg/95 backdrop-blur-sm`, `z-20`·`z-30` |
+| 2 고정 장치 | `IconRail`, `NoticePopup` | `border border-line`, `shadow-lg`(아이콘 줄)·`shadow-xl`(공지), `z-30`·`z-40` |
 | 2 펼침 메뉴 | 헤더 드롭다운 | `border border-line bg-surface shadow-lg` |
 | 3 패널·다이얼로그 | 빠른 상담 패널, 의료진 프로필, 관리자 다이얼로그 | `shadow-xl` 이상, 뒤 배경 `bg-ink/40`, `z-50` |
 
@@ -170,10 +188,11 @@ Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.
 
 ## Images
 
-- 자연광, 중립적이고 깨끗한 색감, 실제 피부 질감. 핑크·크림 위주의 몽환적 색감과 꽃 장식은 쓰지 않는다.
+- 사람이 나오지 않는 사진만 쓴다: 공간 세부, 재질, 손, 도구, 빛. 흰·연회색 바탕과 맑은 자연광.
+- AI로 만든 사람 얼굴은 어디에도 쓰지 않는다. 의료진·환자·모델 모두 해당한다.
+- AI 이미지를 실제 병원 건물·상담실·수술실인 것처럼 쓰지 않는다.
+- 의료진·외관·상담실 자리는 실제 촬영본이 없으면 사진 없이 그린다(`DoctorCard`) 또는 섹션째 숨긴다.
 - 이미지 안에 문구나 버튼을 넣지 않는다.
-- 생성 인물을 실제 의료진, 환자, 후기 작성자, 직원으로 보이게 쓰지 않는다.
-- 의료진, 시설, 자격, 후기, 전후 사진은 실제 동의받은 자료만 쓴다.
 
 ## Localization guardrails
 
@@ -188,8 +207,8 @@ Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.
 에이전트가 화면을 고칠 때 따르는 순서다.
 
 1. `src/components/ui`와 위 Components 표에서 쓸 부품을 먼저 찾는다. 없으면 `ui`에 토큰만 써서 만들고 표에 추가한다.
-2. 섹션을 추가할 때는 배경 단계(`base`, `alt`, `surface`)부터 정한다. 바로 앞 섹션과 같은 톤을 이어 붙이지 않는다.
-3. 그다음 `SectionHeading`(제목과 설명), 내용, 동작 순서로 채운다. primary 버튼은 그 섹션에 하나만 둔다.
+2. 섹션을 추가할 때는 배경 단계(`base`, `alt`, `deep`)부터 정한다. 바로 앞 섹션과 같은 톤을 이어 붙이지 않는다.
+3. 그다음 `SectionHeading`(이름표, 제목, 설명), 내용, 동작 순서로 채운다. primary 버튼은 그 섹션에 하나만 둔다.
 4. 한 번에 부품 하나씩 고친다. 여러 부품을 한꺼번에 바꾸면 무엇이 화면을 깨뜨렸는지 찾기 어렵다.
 5. 토큰 값을 바꾸면 `src/app/globals.css`와 이 문서의 표를 같은 변경에서 함께 고친다.
 6. 화면은 데스크톱(1280 이상)과 모바일(375), `ko`와 가장 긴 언어(`en`), 중국어 글꼴(`zh`)에서 확인한다.
@@ -199,19 +218,24 @@ Contrast anchors(크림 `bg` 기준): ink 14.0:1, ink-muted 6.5:1, ink-subtle 5.
 
 아직 이 문서 기준에 맞지 않는 부분이다. 코드에 있다고 해서 따라 하지 않는다.
 
-- 이미지: `hero.png`와 일부 시술 이미지가 옛 브랜드(핑크 색감, 꽃 장식)다. 교체 전이다.
-- 문구: 사전 문구는 아직 새 문구 규칙 전이다. "A가 아니라 B" 대비 문장, 셋씩 나열, 아무 병원에나 붙는 문구, "확정 후 안내" 자리 채움이 남아 있다.
-- 사전 키: 메뉴의 영문 `label`과 대부분의 `kicker` 값은 화면에 쓰이지 않는다. 의료진 목록 메타 제목과 시술 사례 경로 표시는 아직 `kicker`를 읽는다.
+- 홈과 하위 페이지: 아직 이전 구성(히어로 이미지 한 장, `ConcernCards`, 짙은 `Philosophy`, `Differences`)이다. 새 부품으로 템플릿 순서에 맞춰 다시 짜야 한다. `SectionHeading`에 `label`도 아직 넣지 않았다.
+- 이미지: `hero.png`, `philosophy.jpg`, `inquire.jpg`, 시술 카테고리 이미지, `ai-doctor-demo-*.jpg`, `ai-comparison-demo.jpg`에 AI 인물이 있다. 모두 빼거나 사람 없는 이미지로 바꾼다. 견본 페이지 슬라이드의 `blog-2.jpg`·`blog-3.jpg`도 크림·작약 색감이라 임시다.
+- 의료진: 사전의 `doctors`는 아직 "가상 인물" 자리 채움이다. `clinic.doctors`(질문지 가상 정보)로 바꾼다.
+- 아이콘 줄: 확정된 채널(전화·카카오톡 등)이 없어 상담 신청·진료시간·오시는길 내부 링크만 있다.
+- 문구: 사전 문구는 아직 새 문구 규칙 전이다. "A가 아니라 B" 대비 문장, 셋씩 나열, 아무 병원에나 붙는 문구가 남아 있다.
+- 사전 키: 메뉴의 영문 `label`과 대부분의 `kicker` 값은 화면에 쓰이지 않는다.
 - 하드코딩: `ImageFrame`의 빈 상태 문구 "Image Pending"이 사전에 없다.
 - 입력창: 관리자 화면(`admin/RecordEditor`, `AdminList`)은 아직 `ui/Form.tsx`가 아니라 자체 `inputClass`를 쓴다.
-- 그림자: 홈 내비게이션 드롭다운은 `shadow-sm`, 헤더 드롭다운은 `shadow-lg`다. 2단계 기준(`shadow-lg`)으로 맞춰야 한다. 의료진 프로필 다이얼로그는 그림자가 없고 뒤 배경이 `bg-ink/50`이라 3단계 기준과 다르다.
-- 임의 px 값: `max-w-[1280px]`, `max-w-[440px]`, `max-w-[1100px]`, `w-[280px]` 등 폭 값이 클래스에 직접 적혀 있다.
+- 그림자: 홈 내비게이션 드롭다운은 `shadow-sm`이다. 2단계 기준(`shadow-lg`)으로 맞춰야 한다.
+- 임의 px 값: `max-w-[1280px]`, `max-w-[440px]`, `max-w-[1100px]`, `w-[280px]`, `w-[min(22rem,…)]` 등 폭 값이 클래스에 직접 적혀 있다.
 
 ## Review checklist
 
 - 토큰 밖의 색·글자 크기·px 값이 없는가?
 - 브랜드 색 채움 버튼이 섹션마다 하나 이하인가?
-- 영문 키커, 장식 번호, 그라데이션, 장식 그림자, 세리프·기울임체가 없는가?
+- 영문 이름표가 Oswald 대문자 2~3단어이고 섹션 내용을 그대로 가리키는가?
+- 장식 번호, 그라데이션, 장식 그림자, 명조·기울임체가 없는가?
+- AI 인물 사진이 없고, 사실이 없는 섹션은 숨겼는가?
 - 모든 문구가 현지화되었고 내부 링크가 언어 경로를 유지하는가?
 - 제목 계층이 의미에 맞는가(페이지당 H1 하나)?
 - 키보드와 터치로 모든 상호작용이 가능한가?

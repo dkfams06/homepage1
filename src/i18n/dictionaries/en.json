@@ -552,5 +552,182 @@
       "condition": "Image basis"
     },
     "location": {"hours": "Clinic hours", "parking": "Parking", "transit": "Public transit", "consult": "Consultation"}
+  },
+  "clinic": {
+    "doctors": [
+      {
+        "role": "Medical Director",
+        "name": "Seojun Lee",
+        "credential": "Board-certified plastic surgeon · MD, PhD",
+        "specialty": "Eyelid surgery · Revision eyelid surgery",
+        "career": [
+          "2016 Completed plastic surgery residency, Virtual University Hospital",
+          "2016–2021 Clinical fellow, Virtual University Hospital",
+          "2021– Medical Director, LIAN Plastic Surgery"
+        ]
+      },
+      {
+        "role": "Surgeon",
+        "name": "Jian Park",
+        "credential": "Board-certified plastic surgeon",
+        "specialty": "Rhinoplasty · Facial contouring",
+        "career": [
+          "2018 Completed plastic surgery residency, Virtual University Hospital",
+          "2018–2022 Director, Virtual Plastic Surgery",
+          "2022– Surgeon, LIAN Plastic Surgery"
+        ]
+      },
+      {
+        "role": "Anesthesiologist",
+        "name": "Minho Jung",
+        "credential": "Board-certified anesthesiologist",
+        "specialty": "Anesthesia · Pain management",
+        "career": [
+          "2017 Completed anesthesiology residency, Virtual University Hospital",
+          "2023– Dedicated anesthesiologist, LIAN Plastic Surgery"
+        ]
+      }
+    ],
+    "hoursTitle": "Clinic hours",
+    "hours": [
+      {
+        "term": "Mon, Tue, Thu, Fri",
+        "detail": "10:00 – 19:00"
+      },
+      {
+        "term": "Wed",
+        "detail": "10:00 – 21:00 (evening hours)"
+      },
+      {
+        "term": "Sat",
+        "detail": "10:00 – 16:00"
+      },
+      {
+        "term": "Lunch break",
+        "detail": "13:00 – 14:00"
+      },
+      {
+        "term": "Closed",
+        "detail": "Sundays and public holidays"
+      }
+    ],
+    "location": [
+      {
+        "term": "Address",
+        "detail": "7F LIAN Medical Building, 120 Lian-daero, Gangnam-gu, Seoul (fictional address)"
+      },
+      {
+        "term": "Subway",
+        "detail": "4-minute walk from Exit 3 of the fictional Lian Station"
+      },
+      {
+        "term": "Parking",
+        "detail": "2 hours free in the basement garage"
+      },
+      {
+        "term": "Phone",
+        "detail": "02-000-0000 (fictional number)"
+      }
+    ],
+    "features": [
+      {
+        "title": "The surgeon who consults you performs your surgery",
+        "body": "Consultations are never handled by a coordinator alone. The same surgeon sees you from consultation through surgery and follow-up."
+      },
+      {
+        "title": "Revision patients get a written surgical plan",
+        "body": "We review your previous surgical records and write down incision sites and the expected recovery schedule."
+      },
+      {
+        "title": "No follow-up fees for one year after surgery",
+        "body": "Applies to surgery performed at LIAN. Skin and injectable treatments are excluded."
+      }
+    ],
+    "safety": [
+      {
+        "title": "An anesthesiologist manages anesthesia during surgery"
+      },
+      {
+        "title": "Oxygen saturation, ECG and blood pressure are monitored throughout"
+      },
+      {
+        "title": "A defibrillator, emergency drugs and backup power are kept in the operating room"
+      },
+      {
+        "title": "Surgical instruments are sterilized and packed separately for each patient"
+      },
+      {
+        "title": "Pre-operative blood tests and ECG confirm you are fit for surgery"
+      }
+    ],
+    "followUp": [
+      {
+        "title": "Day after surgery",
+        "body": "We check swelling and bleeding."
+      },
+      {
+        "title": "1 week",
+        "body": "Stitches come out and we review your recovery."
+      },
+      {
+        "title": "1 month",
+        "body": "We check the lines and scars."
+      },
+      {
+        "title": "3 months",
+        "body": "Your surgeon reviews the settled result in person."
+      }
+    ]
+  },
+  "designSystem": {
+    "title": "Design system parts",
+    "description": "Colors, type and parts used on the LIAN demo site, on one page.",
+    "colors": "Color tokens",
+    "type": "Type tokens",
+    "buttons": "Buttons",
+    "parts": "Parts",
+    "sampleNotice": {
+      "title": "Closed on December 25",
+      "date": "Posted 2026.12.18",
+      "body": "We are closed on Friday, December 25. On Saturday, December 26 we are open as usual, 10:00–16:00."
+    },
+    "slides": [
+      {
+        "alt": "Cream armchair by a window with a vase of peonies",
+        "caption": "Placeholder image · to be replaced"
+      },
+      {
+        "alt": "Open notebook with a pen, a glass of water and a peony",
+        "caption": "Placeholder image · to be replaced"
+      }
+    ]
+  },
+  "uiParts": {
+    "rail": {
+      "label": "Contact channels",
+      "phone": "Call",
+      "inquiry": "Inquire",
+      "map": "Directions",
+      "hours": "Hours"
+    },
+    "slider": {
+      "region": "Main visual",
+      "pause": "Pause auto-advance",
+      "play": "Resume auto-advance",
+      "previous": "Previous slide",
+      "next": "Next slide",
+      "slide": "Slide"
+    },
+    "notice": {
+      "close": "Close notice",
+      "hideToday": "Don't show again today"
+    },
+    "labels": {
+      "doctors": "Medical Team",
+      "features": "Why LIAN",
+      "safety": "Safety System",
+      "location": "Location & Hours",
+      "process": "Follow-up"
+    }
   }
 }
