@@ -74,6 +74,8 @@ export function Header({
           solid ? "border-b border-line bg-bg/95 backdrop-blur-sm" : "border-b border-transparent"
         }`}
       >
+        {/* 시연용 표시 — 가상 병원 정보를 쓰는 동안 모든 페이지에 유지한다(AGENTS.md 1장). */}
+        <p className="bg-ink px-6 py-1.5 text-center text-caption1 text-bg">{ui.demoNotice}</p>
         <div className="mx-auto flex h-18 w-full max-w-[1280px] items-center justify-between px-6 md:h-20 md:px-10">
           <Link
             href={`/${locale}`}
@@ -188,7 +190,7 @@ export function Header({
       <div
         id="mobile-menu"
         hidden={!menuOpen}
-        className="fixed inset-0 z-30 flex flex-col overflow-y-auto bg-bg pt-22 pb-16 lg:hidden"
+        className="fixed inset-0 z-30 flex flex-col overflow-y-auto bg-bg pt-30 pb-16 lg:hidden"
       >
         <nav aria-label={ui.mobileNav} className="flex flex-1 flex-col gap-2 px-8 pb-6">
           <HomeNavigation locale={locale} content={homeNavigation} mobile onNavigate={() => setMenuOpen(false)} />

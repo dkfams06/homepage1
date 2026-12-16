@@ -1,6 +1,6 @@
 ---
 name: homepage-design-system
-description: Apply the LIAN plastic-surgery website's design system. Use for any UI, UX, page, component, responsive layout, interaction, content presentation, accessibility, or visual review task in this repository. Warm cream surfaces with one navy emphasis section per page, serif H1/H2 (Noto Serif KR) over Pretendard body text with the Montage type scale, one brand blue (#1746A2), token-only values, and locale-aware implementation for every user-facing feature.
+description: Apply the LIAN plastic-surgery website's design system. Use for any UI, UX, page, component, responsive layout, interaction, content presentation, accessibility, or visual review task in this repository. Korean clinic information layout on white and light gray, Pretendard with Oswald English section labels and the Montage type scale, one brand blue (#1746A2) as the accent, fixed consultation rail and bar, every section backed by a verifiable fact, token-only values, and locale-aware implementation.
 ---
 
 # Homepage Design System
@@ -23,8 +23,10 @@ Keep every page on the same tokens and patterns. The Design rules in `AGENTS.md`
 - Use only theme tokens for color, type size, spacing, and radius. No hex, rgb, or arbitrary px classes in components.
 - One brand color, `--color-brand` (#1746A2). One brand-filled button per section.
 - Use only the Montage type tokens (`text-display1` … `text-caption2`). Do not add `leading-*` or `tracking-*` on top of them.
-- Serif only on H1 and H2. No English letter-spaced kickers above headings, italic emphasis, tilted cards, gradients, wave dividers, decorative shadows, decorative 01/02/03 numbering, intro screens, scroll-jacking, or blanket reveal animations.
-- Take structure and patterns from reference sites, never their logo, copy, photos, or color combination.
+- Every section carries at least one verifiable fact (named doctor, address, dated notice, price list, real video). No fact, no section. Never invent numbers, durations or guarantees.
+- No AI-generated people anywhere. Until real photos exist, use people-free imagery and hide photo-dependent sections.
+- Pretendard plus Oswald uppercase section labels only. No serif, script or decorative fonts, italic emphasis, tilted cards, gradients, wave dividers, decorative shadows, intro screens, scroll-jacking, or blanket reveal animations. Numbers (01/02) only for real sequences.
+- Take layout patterns from reference sites, never their logo, copy, photos, block wording, superlatives, discount pricing or stacked popups.
 - Keep one H1 per page and preserve semantic heading order.
 - Keep visible copy outside components in localized content dictionaries.
 - Preserve `prefers-reduced-motion` behavior and keyboard access for interactive UI.

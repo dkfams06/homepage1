@@ -497,7 +497,7 @@
     }
   ],
   "ui": {
-    "header": {
+    "header": {"demoNotice": "Demo site. LIAN Plastic Surgery, its doctors, address and contact details are fictional.", 
       "skip": "Skip to main content",
       "mainNav": "Main navigation",
       "mobileNav": "Mobile navigation",

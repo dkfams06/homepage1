@@ -96,7 +96,7 @@
   html {
     scroll-behavior: smooth;
     /* 고정 헤더 높이만큼 앵커 오프셋 */
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 7rem;
     /* 하단 고정 상담 바가 포커스된 요소를 가리지 않게 한다 */
     scroll-padding-bottom: var(--inquiry-bar-h, 0px);
   }

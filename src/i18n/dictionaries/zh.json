@@ -408,7 +408,7 @@
     }
   ],
   "ui": {
-    "header": {
+    "header": {"demoNotice": "本网站为演示用途。LIAN整形外科及其医生、地址、联系方式均为虚构信息。", 
       "skip": "跳至主要内容",
       "mainNav": "主导航",
       "mobileNav": "移动端导航",
