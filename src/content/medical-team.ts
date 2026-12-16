@@ -1,3 +1,3 @@
-/** Only add hospital-verified credentials. Empty lists intentionally show a pending notice. */
+/** 질문지(docs/intake.txt)에 있는 이력만 넣는다. 빈 목록은 화면에서 숨긴다. */
 export const chiefDoctorId = "doctor-1";
-export const profileFields = ["education", "career", "publications", "liveSurgery"] as const;
+export const profileFields = ["education", "career", "publications"] as const;

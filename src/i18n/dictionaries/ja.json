@@ -4,7 +4,14 @@
     "description": "コンテンツとお問い合わせをまとめて管理します。",
     "demo": "ログインなしのデモ · CRUD 操作は制限なし",
     "notice": "このブラウザ・現在の言語のサンプルデータのみ保存します。公開サイトには反映されません。実際の個人情報は入力しないでください。権限設定は設計用で、アクセス制限は適用されません。",
-    "nav": {"dashboard": "ダッシュボード", "users": "ユーザー管理", "service": "施術管理", "blog": "ブログ管理", "inquire": "お問い合わせ", "roles": "ロール・権限"},
+    "nav": {
+      "dashboard": "ダッシュボード",
+      "users": "ユーザー管理",
+      "service": "施術管理",
+      "blog": "ブログ管理",
+      "inquire": "お問い合わせ",
+      "roles": "ロール・権限"
+    },
     "back": "サイトを見る",
     "language": "管理画面の言語",
     "sample": "デモユーザー",
@@ -12,8 +19,18 @@
     "sampleBlog": "ブログのサンプル",
     "sampleInquiry": "お問い合わせのサンプル",
     "sampleBody": "管理画面確認用のサンプルデータです。",
-    "roleNames": {"owner": "管理者", "editor": "コンテンツ管理者", "counselor": "相談管理者", "viewer": "閲覧担当"},
-    "actions": {"read": "閲覧", "create": "作成", "update": "更新", "delete": "削除"},
+    "roleNames": {
+      "owner": "管理者",
+      "editor": "コンテンツ管理者",
+      "counselor": "相談管理者",
+      "viewer": "閲覧担当"
+    },
+    "actions": {
+      "read": "閲覧",
+      "create": "作成",
+      "update": "更新",
+      "delete": "削除"
+    },
     "fields": {
       "title": "名前 / タイトル",
       "email": "メール",
@@ -91,27 +108,43 @@
     "statusFilter": "状態フィルター"
   },
   "clinicEssentials": {
-    "heading": "来院前にクリニックに聞きたいこと",
-    "description": "カウンセリングで一緒に確認したい質問を分野ごとにまとめました。",
+    "heading": "ご来院前によく聞かれるクリニック情報",
+    "description": "麻酔、経過診療、回復スペースについてよくある質問にお答えしました。",
     "groups": [
-      {"id": "safety", "title": "安全管理", "items": ["麻酔は誰が担当し、どの方法で行いますか？", "手術前にどんな検査をし、緊急時はどう対応しますか？"]},
-      {"id": "aftercare", "title": "アフターケア", "items": ["経過確認はいつ、何回ありますか？", "手術後に問題が起きたら、どこに連絡すればよいですか？"]},
-      {"id": "space", "title": "院内スペース", "items": ["カウンセリングと回復はどのような空間で行いますか？", "車いすやベビーカーで入れますか？"]}
+      {
+        "id": "safety",
+        "title": "麻酔と検査",
+        "items": [
+          "麻酔は麻酔科専門医のチョン・ミンホ院長が担当します。",
+          "術前の血液・心電図検査で手術が可能かどうかを先に確認します。"
+        ]
+      },
+      {
+        "id": "aftercare",
+        "title": "経過診療",
+        "items": [
+          "手術の翌日、1週間、1か月、3か月に院長が直接経過を診ます。",
+          "手術後1年間は経過診療費をいただきません。肌・プチ整形の施術は除きます。"
+        ]
+      },
+      {
+        "id": "space",
+        "title": "回復スペース",
+        "items": [
+          "回復室は個室が4つで、入院設備はありません。",
+          "ビル地下駐車場を2時間無料でご利用いただけます。"
+        ]
+      }
     ]
   },
   "aboutMedical": {
-    "heading": "医療チーム紹介",
-    "description": "代表院長から所属医師まで、プロフィールや学術活動をご紹介します。",
-    "chief": "代表院長紹介",
-    "team": "所属医師の紹介",
-    "teamDescription": "プロフィールを選択すると、詳しい経歴や学術活動をご覧いただけます。",
-    "notice": "デザイン確認用のプレビューです。以下の写真は AI で生成した架空の人物で、実際の代表院長や所属医師ではありません。確認済みの医師情報に差し替える予定です。",
-    "details": "詳しいプロフィールを見る",
-    "close": "プロフィールを閉じる",
+    "heading": "医師紹介",
+    "description": "形成外科専門医2名と麻酔科専門医1名が診療します。学歴、経歴、学会発表をご確認ください。",
+    "chief": "代表院長",
+    "team": "ともに診療する院長",
     "education": "学歴",
     "career": "経歴",
-    "publications": "論文・学術活動",
-    "liveSurgery": "ライブサージェリー"
+    "publications": "論文・学術活動"
   },
   "legal": {
     "notice": "正式な方針・規約を準備中",
@@ -122,7 +155,11 @@
       "body": "現在、オンライン相談の受付は行っておらず、フォームへの入力と送信は無効になっています。このページは準備状況の案内であり、正式なプライバシーポリシーではありません。",
       "review": "運営主体と連絡先、収集項目・目的・保管期間、削除手順、委託・第三者提供の有無、利用者の権利と請求方法を実際の運用に合わせて確認した後に公開します。"
     },
-    "terms": {"title": "利用規約", "body": "このページは準備状況の案内であり、正式な利用規約ではありません。現在、サイトの相談機能で予約や受付は完了しません。", "review": "運営主体と連絡先、サービス範囲、利用手続き、双方の責任、変更や紛争への対応方針を確認した後に公開します。"}
+    "terms": {
+      "title": "利用規約",
+      "body": "このページは準備状況の案内であり、正式な利用規約ではありません。現在、サイトの相談機能で予約や受付は完了しません。",
+      "review": "運営主体と連絡先、サービス範囲、利用手続き、双方の責任、変更や紛争への対応方針を確認した後に公開します。"
+    }
   },
   "feedback": {
     "home": "ホームに戻る",
@@ -142,10 +179,26 @@
     "subLabel": "ホーム",
     "toggle": "ホームのセクション",
     "sections": [
-      {"id": "services", "label": "お悩み別の診療"},
-      {"id": "philosophy", "label": "診療の考え方"},
-      {"id": "differences", "label": "クリニック選びの確認事項"},
-      {"id": "contact", "label": "連絡先"}
+      {
+        "id": "services",
+        "label": "診療メニュー"
+      },
+      {
+        "id": "doctors",
+        "label": "医師紹介"
+      },
+      {
+        "id": "features",
+        "label": "診療の進め方"
+      },
+      {
+        "id": "safety",
+        "label": "安全体制"
+      },
+      {
+        "id": "location",
+        "label": "診療時間 · アクセス"
+      }
     ]
   },
   "contact": {
@@ -159,129 +212,234 @@
     "channelsLabel": "相談・ソーシャル窓口",
     "floatingLabel": "クイック連絡窓口",
     "backToTop": "ページの先頭へ",
-    "channels": {"whatsapp": "WhatsApp", "kakao": "カカオトーク", "instagram": "Instagram", "naver": "Naver", "phone": "電話する"}
+    "channels": {
+      "whatsapp": "WhatsApp",
+      "kakao": "カカオトーク",
+      "instagram": "Instagram",
+      "naver": "Naver",
+      "phone": "電話する"
+    }
   },
-  "meta": {"title": "LIAN形成外科 | 目元・鼻・輪郭・リフトアップ・肌・ボディ", "description": "LIAN形成外科の診療分野と、カウンセリング前に確認したい内容をご案内します。目元、鼻、輪郭、リフトアップ、肌、ボディの診療を扱います。", "ogLocale": "ja_JP"},
+  "meta": {
+    "title": "LIAN形成外科 | 目元・鼻・輪郭・リフトアップ・肌・ボディ",
+    "description": "LIAN形成外科（デモ用の架空クリニック）の医師、診療分野、診療時間とアクセスのご案内です。目元の再手術、中年の目元の整形、鼻の再手術を主に診ています。",
+    "ogLocale": "ja_JP"
+  },
   "site": {
     "name": "LIAN美容外科",
     "nameEn": "LIAN Plastic Surgery",
     "tagline": "目元・鼻・輪郭・リフトアップ・肌・ボディの診療案内",
-    "phone": "",
+    "phone": "02-000-0000（架空の番号）",
     "phoneHref": "",
-    "address": "",
-    "addressDetail": "",
-    "parking": "",
-    "transit": [],
+    "address": "ソウル特別市江南区リアン大路120",
+    "addressDetail": "リアンメディカルビル7階（架空の住所）",
+    "parking": "ビル地下駐車場 2時間無料",
+    "transit": [
+      "架空のリアン駅3番出口から徒歩4分"
+    ],
     "landmark": "",
-    "hours": [{"day": "平日", "time": ""}, {"day": "木曜日", "time": ""}, {"day": "土曜日", "time": ""}, {"day": "日曜・祝日", "time": ""}],
-    "business": {"ceo": "", "registration": "", "manager": ""},
-    "social": [{"label": "Instagram", "href": "#"}, {"label": "Naverブログ", "href": "#"}, {"label": "KakaoTalk相談", "href": "#"}]
+    "hours": [
+      {
+        "day": "月・火・木・金",
+        "time": "10:00〜19:00"
+      },
+      {
+        "day": "水",
+        "time": "10:00〜21:00（夜間診療）"
+      },
+      {
+        "day": "土",
+        "time": "10:00〜16:00"
+      },
+      {
+        "day": "日曜・祝日",
+        "time": "休診"
+      }
+    ],
+    "business": {
+      "ceo": "イ・ソジュン",
+      "registration": "000-00-00000（架空）",
+      "manager": ""
+    },
+    "social": [
+      {
+        "label": "Instagram",
+        "href": ""
+      },
+      {
+        "label": "Naverブログ",
+        "href": ""
+      },
+      {
+        "label": "KakaoTalk相談",
+        "href": ""
+      }
+    ]
   },
   "nav": [
-    {"subLabel": "当院について", "href": "/about"},
-    {"subLabel": "診療案内", "href": "/service"},
-    {"subLabel": "コラム", "href": "/blog"},
-    {"subLabel": "お問い合わせ", "href": "/inquire"}
+    {
+      "subLabel": "当院について",
+      "href": "/about"
+    },
+    {
+      "subLabel": "診療案内",
+      "href": "/service"
+    },
+    {
+      "subLabel": "コラム",
+      "href": "/blog"
+    },
+    {
+      "subLabel": "お問い合わせ",
+      "href": "/inquire"
+    }
   ],
   "home": {
-    "hero": {
-      "headline": ["カウンセリングの前に", "確認することから整理しました"],
-      "description": "診療分野ごとの説明とカウンセリングの流れをまとめました。気になる施術を選ぶと、関連するお悩みから確認できます。",
-      "primaryCta": {"label": "カウンセリングを申し込む", "href": "#inquire"},
-      "secondaryCta": {"label": "診療分野を見る", "href": "#services"},
-      "image": {"src": "/images/hero.png", "alt": "自然光の中、ピンクの芍薬に寄り添う女性の顔のクローズアップ"}
-    },
-    "philosophy": {
-      "heading": ["施術を決める前に、", "顔のバランスを確認します"],
-      "paragraphs": ["同じ施術でも、顔の形や皮膚の厚さによって似合い方が変わります。カウンセリングでは顔と体のバランスを先に確認し、そのあとで方法をご説明します。", "数年後の姿についても一緒にお話しします。回復期間とアフターケアの日程もカウンセリングの段階で決めます。"],
-      "principles": ["顔と体のバランスを先に確認します", "回復とアフターケアの日程をカウンセリングで一緒に決めます"],
-      "cta": {"label": "クリニック紹介を見る", "href": "/about"},
-      "image": {"src": "/images/philosophy.jpg", "alt": "自然光が差し込む落ち着いた空間で、カウンセリングの準備が整えられた様子"}
-    },
-    "services": {"heading": "いまのお悩みに近い言葉を選んでください", "description": "選んだ分野の診療案内につながります。どこから見ればよいか迷うときは、いちばん気になる部分から選んでください。"},
-    "beforeAfter": {
-      "heading": "AI仮想画像で見る比較画面",
-      "description": "AIで生成した架空の人物の2つの表現です。スライダーを動かして比較できますが、実際の患者や施術結果を示すものではありません。",
-      "procedure": "架空の目元比較",
-      "timing": "AI生成・臨床撮影時期なし",
-      "condition": "同じ構図の仮想画像",
-      "disclaimer": "AI仮想比較・実際の施術結果ではありません",
-      "cta": {"label": "仮想比較を詳しく見る", "href": "/service/cases"},
-      "before": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI仮想比較画像A・実際の患者ではありません"},
-      "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI仮想比較画像B・実際の患者ではありません"},
-      "isIllustration": true,
-      "notice": "AI仮想比較・実際の施術結果ではありません"
-    },
-    "differences": {
-      "heading": "クリニック選びで確認したい4つのこと",
-      "items": [
-        {"title": "自分のバランスに合わせた計画か", "description": "決まった形をすすめるのか、顔と体のバランスを確認してから計画を立てるのかを見てください。"},
-        {"title": "誰がカウンセリングし、誰が執刀するか", "description": "カウンセリングした医師と実際の執刀医が同じか、経過確認は誰が担当するかを聞いてください。"},
-        {"title": "検査と麻酔はどう行うか", "description": "術前検査の項目と麻酔の担当者を確認してください。緊急時の対応手順もあわせて聞いてください。"},
-        {"title": "回復期間の連絡先があるか", "description": "経過確認の日程と、問題が起きたときの連絡先を手術前に受け取っておいてください。"}
+    "visual": {
+      "label": "Eye & Nose Revision",
+      "headline": [
+        "カウンセリングした院長が",
+        "手術と経過診療まで担当します"
       ],
-      "notice": "クリニック選びの参考になる一般的な確認項目です。結果と回復の経過には個人差があります。"
-    },
-    "process": {
-      "heading": "カウンセリングからアフターケアまで、段階ごとに確認すること",
-      "description": "各段階でクリニックに確認しておきたい内容をまとめました。",
-      "steps": [
-        {"id": "inquiry", "title": "お問い合わせ", "description": "利用できる連絡先と予約方法を確認します。"},
-        {"id": "consultation", "title": "診療相談", "description": "相談の担当者と対応する診療内容を確認します。"},
-        {"id": "plan", "title": "設計と計画の確定", "description": "施術方法、予定、費用、注意事項を確認します。"},
-        {"id": "surgery", "title": "手術・施術", "description": "検査・麻酔管理の方法と実際の担当医を確認します。"},
-        {"id": "aftercare", "title": "経過観察とアフターケア", "description": "経過確認の日程、ケアの範囲、連絡先を確認します。"}
+      "description": "目元の再手術、中年の目元の整形、鼻の再手術を主に診ています。手術後1年間は経過診療費をいただきません。",
+      "primaryCta": "カウンセリングを申し込む",
+      "secondaryCta": "診療時間を見る",
+      "slides": [
+        {
+          "alt": "カウンセリングデスクで医師がペンで書類を指しながら説明し、向かいの相談者が手を重ねて聞いている様子"
+        }
       ],
-      "notice": "上記は一般的な進行の目安であり、施術の種類や個人の状態によって段階や所要時間は異なる場合があります。"
+      "facts": [
+        "カウンセリングした院長が執刀",
+        "術後1年間の経過診療は無料",
+        "水曜は21時まで夜間診療"
+      ],
+      "skip": "イントロをスキップ"
+    },
+    "quick": {
+      "heading": "どの部位の診療をお探しですか？",
+      "description": "部位を選ぶと、その診療案内に移動します。",
+      "notes": {
+        "eyes": "目元の再手術 · 中年の目元",
+        "nose": "鼻の再手術",
+        "contour": "",
+        "lifting": "",
+        "skin": "",
+        "body": ""
+      }
+    },
+    "doctors": {
+      "heading": "手術を担当する院長を先にご確認ください",
+      "description": "形成外科専門医2名がカウンセリングと手術を、麻酔科専門医1名が麻酔を担当します。",
+      "more": "医師紹介を見る"
+    },
+    "features": {
+      "heading": "カウンセリングから手術後1年まで同じ院長が診ます",
+      "followUpHeading": "手術後の経過診療の予定"
+    },
+    "safety": {
+      "heading": "手術室で確認していること",
+      "description": "手術のある日（月〜土）はチョン・ミンホ院長が麻酔を担当します。回復室は個室が4つで、入院設備はありません。"
+    },
+    "location": {
+      "heading": "診療時間とアクセス",
+      "description": "水曜日は21:00まで夜間診療を行います。",
+      "addressTitle": "アクセス",
+      "consult": "カウンセリングを申し込む"
     },
     "team": {
-      "heading": "医師紹介ページの試案",
-      "description": "以下の人物はAIで作成した架空の人物で、実際の医師ではありません。実際の医師の情報と写真が届きしだい差し替えます。",
-      "cta": {"label": "架空のプロフィールを見る", "href": "/about/doctors"}
+      "heading": "医師",
+      "description": "手術を担当する院長の専門分野と経歴をご確認ください。",
+      "cta": {
+        "label": "医師紹介を見る",
+        "href": "/about/doctors"
+      }
     },
     "inquire": {
-      "heading": ["カウンセリングの前に、", "気になることを聞いてください"],
+      "heading": [
+        "カウンセリングの前に、",
+        "気になることを聞いてください"
+      ],
       "description": "カウンセリングの方法と、来院前に確認したい内容をご案内します。",
-      "primaryCta": {"label": "かんたんカウンセリングを申し込む", "href": "#inquire"},
-      "secondaryCta": {"label": "お問い合わせページを見る", "href": "/inquire"},
-      "image": {"src": "/images/inquire.jpg", "alt": "温かな照明の空間で、落ち着いて会話する様子"},
+      "primaryCta": {
+        "label": "かんたんカウンセリングを申し込む",
+        "href": "#inquire"
+      },
+      "secondaryCta": {
+        "label": "お問い合わせページを見る",
+        "href": "/inquire"
+      },
+      "image": {
+        "src": "",
+        "alt": "温かな照明の空間で、落ち着いて会話する様子"
+      },
       "phoneLabel": "電話相談",
       "responseNotice": "オンラインでのカウンセリング受付はまだ開始していません。"
     },
-    "blog": {"heading": "カウンセリング前に読みたい記事", "cta": {"label": "すべての記事を見る", "href": "/blog"}}
+    "blog": {
+      "heading": "カウンセリング前に読みたい記事",
+      "cta": {
+        "label": "すべての記事を見る",
+        "href": "/blog"
+      }
+    }
   },
   "faq": {
     "heading": "よくある質問",
-    "description": "カウンセリング前によくある質問です。",
+    "description": "カウンセリングで院長がよく受ける質問です。",
     "linkLabel": "よくある質問を見る",
     "groups": [
       {
         "id": "consultation",
         "label": "カウンセリング",
-        "items": [{"id": "prepare", "question": "カウンセリングには何を準備すればよいですか。", "answer": "聞きたいことと希望するイメージをメモしておいてください。過去の手術記録や服用中の薬があれば、あわせてお伝えください。"}]
+        "items": [
+          {
+            "id": "revision",
+            "question": "他院で受けた手術も相談できますか？",
+            "answer": "はい。以前の手術記録をお持ちいただければ、それをもとに切開位置と回復までの予定を書いた手術計画書を紙でお渡しします。"
+          },
+          {
+            "id": "price",
+            "question": "費用はどうすれば分かりますか？",
+            "answer": "自費診療の価格はホームページに載せていません。診察で手術方法が決まったら、カウンセリングでご案内します。"
+          }
+        ]
       },
       {
         "id": "procedure",
-        "label": "手術・施術",
+        "label": "手術と麻酔",
         "items": [
-          {"id": "revision", "question": "他院で受けた手術についても相談できますか。", "answer": "過去の手術記録があれば、カウンセリングにお持ちください。どの方法で手術したかがわかると、再手術ができるかの判断に役立ちます。"},
-          {"id": "guardian", "question": "手術当日は付き添いが必要ですか。", "answer": "静脈麻酔や全身麻酔のあとは、当日の運転やひとりでの帰宅が難しい場合があります。付き添いが必要かは、施術計画を決めるときに担当医に確認してください。"}
+          {
+            "id": "scar",
+            "question": "傷跡は残りますか？",
+            "answer": "切開する手術では傷跡ができます。位置と、時間とともに薄くなる程度をカウンセリングでご説明します。"
+          },
+          {
+            "id": "anesthesia",
+            "question": "麻酔はどうしますか？",
+            "answer": "手術の範囲に応じて局所麻酔・静脈麻酔・全身麻酔から選び、術前の血液・心電図検査で可能かどうかを確認します。"
+          },
+          {
+            "id": "result",
+            "question": "結果に満足できない場合は？",
+            "answer": "まず回復の経過を見守ります。再手術が必要かどうかは、十分に回復してから診察して判断します。"
+          }
         ]
       },
       {
         "id": "recovery",
-        "label": "回復とケア",
+        "label": "回復",
         "items": [
-          {"id": "downtime", "question": "日常生活に戻るまでどのくらいかかりますか。", "answer": "施術の種類と体の状態によって異なります。カウンセリングで、仕事に戻れる時期と運動できる時期を分けて聞いてください。"},
-          {"id": "swelling", "question": "腫れや内出血はどのようにケアしますか。", "answer": "具体的なケアは担当医療チームの個別指示に従ってください。このページは治療指示を提供しません。"}
-        ]
-      },
-      {
-        "id": "cost",
-        "label": "費用",
-        "items": [
-          {"id": "estimate", "question": "費用はどのように決まりますか。", "answer": "手術方法と麻酔の方法によって変わります。見積もりを受け取るときは、含まれる項目を一覧でもらっておいてください。"},
-          {"id": "additional", "question": "手術後に追加の費用はかかりますか。", "answer": "再手術の費用と追加検査の費用が見積もりに含まれているか、手術前に確認してください。"}
+          {
+            "id": "swelling",
+            "question": "腫れはいつ引きますか？",
+            "answer": "手術や個人差が大きいです。目元の手術では通常1〜2週間で大きな腫れが引き、自然になるまで数か月かかります。"
+          },
+          {
+            "id": "work",
+            "question": "いつから仕事に行けますか？",
+            "answer": "手術の種類とお仕事によって異なります。カウンセリングで手術方法が決まったら、それに合わせてご案内します。"
+          }
         ]
       }
     ],
@@ -292,111 +450,143 @@
       "id": "eyes",
       "name": "目元整形",
       "nameEn": "Eyes",
-      "lead": "自然癒着二重術",
-      "quote": "目が小さく、重たく見えます",
-      "description": "目の方向やまぶたの厚さ、眉と目の距離まで確認し、自然なラインを設計します。",
-      "concerns": ["眠そうな目元", "左右差", "修正手術", "眼瞼矯正"],
-      "image": "/images/category-eyes.jpg",
+      "lead": "イ・ソジュン代表院長が診療します",
+      "description": "目元の再手術と、上まぶたの切開・眉下リフトなど中年の目元の整形を主に診ています。再手術のカウンセリングでは以前の手術記録をもとに手術計画書を紙でお渡しします。",
+      "concerns": [
+        "目元の再手術",
+        "上まぶたの切開",
+        "眉下リフト"
+      ],
+      "image": "",
       "href": "/service/eyes"
     },
     {
       "id": "nose",
       "name": "鼻整形",
       "nameEn": "Nose",
-      "lead": "鼻筋・鼻先のオーダーメイド整形",
-      "quote": "横顔で鼻が低く見えます",
-      "description": "正面と横顔の印象をあわせて見て、鼻筋の高さと鼻先の形を決めます。",
-      "concerns": ["低い鼻筋", "丸い鼻先", "曲がった鼻", "鼻の修正手術"],
-      "image": "/images/category-nose.jpg",
+      "lead": "パク・ジアン院長が診療します",
+      "description": "鼻の再手術を主に診ています。カウンセリングした院長が手術と経過診療まで担当します。",
+      "concerns": [
+        "鼻の再手術"
+      ],
+      "image": "",
       "href": "/service/nose"
     },
     {
       "id": "contour",
       "name": "輪郭形成",
       "nameEn": "Contour",
-      "lead": "頬骨・エラの輪郭手術",
-      "quote": "顔が大きく、角ばって見えます",
-      "description": "骨の大きさ、顔の長さ、軟部組織をあわせて見て、手術の範囲を決めます。",
-      "concerns": ["顔幅", "角張った顎", "頬骨の張り", "左右差"],
-      "image": "/images/category-contour.jpg",
+      "lead": "パク・ジアン院長が診療します",
+      "description": "カウンセリングした院長が手術と経過診療まで担当します。麻酔は麻酔科専門医が別に管理します。",
+      "concerns": [],
+      "image": "",
       "href": "/service/contour"
     },
     {
       "id": "lifting",
       "name": "リフトアップ",
       "nameEn": "Lifting",
-      "lead": "フェイスリフト・糸リフト",
-      "quote": "フェイスラインがたるみ、疲れて見えます",
-      "description": "たるみの原因が皮膚、脂肪、深部組織のどこにあるかを見極めて方法を選びます。",
-      "concerns": ["ほうれい線", "フェイスラインのたるみ", "頬のボリューム減少", "首のしわ"],
-      "image": "/images/category-lifting.jpg",
+      "lead": "",
+      "description": "カウンセリングで院長が診察してから方法を決めます。",
+      "concerns": [],
+      "image": "",
       "href": "/service/lifting"
     },
     {
       "id": "skin",
       "name": "肌・プチ整形",
       "nameEn": "Skin",
-      "lead": "レーザー・注入治療",
-      "quote": "肌のトーンときめが整いません",
-      "description": "ダウンタイムと日常生活へ戻る時期を確認し、施術の強度を調整します。",
-      "concerns": ["色素", "毛穴", "小じわ", "肌の弾力"],
-      "image": "/images/category-skin.jpg",
+      "lead": "",
+      "description": "肌・プチ整形の施術は、手術後1年間の経過診療費無料の対象外です。",
+      "concerns": [],
+      "image": "",
       "href": "/service/skin"
     },
     {
       "id": "body",
       "name": "ボディ",
       "nameEn": "Body",
-      "lead": "体型別ボディデザイン",
-      "quote": "運動しても一部だけ細くなりません",
-      "description": "部位ごとの脂肪のつき方を確認し、減らす所と残す所を決めます。",
-      "concerns": ["腹部", "太もも", "二の腕", "産後の体型"],
-      "image": "/images/category-body.jpg",
+      "lead": "",
+      "description": "カウンセリングで院長が診察してから方法を決めます。",
+      "concerns": [],
+      "image": "",
       "href": "/service/body"
     }
   ],
   "doctors": [
     {
       "id": "doctor-1",
-      "name": "架空の人物 1",
-      "role": "AIの架空人物・実際の医療スタッフではありません",
-      "education": [],
-      "career": [],
-      "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "プロフィールのデザインを示す架空の人物です。実在する学歴、経歴、専門医資格を示すものではありません。",
-      "image": "/images/ai-doctor-demo-1.jpg",
+      "name": "イ・ソジュン",
+      "role": "代表院長 · 形成外科専門医 · 医学博士",
+      "education": [
+        "2011 仮想医科大学 卒業",
+        "2016 仮想大学病院 形成外科専攻医 修了"
+      ],
+      "career": [
+        "2016〜2021 仮想大学病院 形成外科 臨床講師",
+        "2021〜 LIAN形成外科 代表院長",
+        "大韓形成外科学会 正会員（架空）"
+      ],
+      "publications": [
+        "2019 学会発表「上まぶたの皮膚のたるみに応じた切開範囲の決定」（架空）",
+        "2020 論文「二重の再手術における癒着剥離の範囲とラインの安定性」（架空）"
+      ],
+      "specialties": [
+        "目元の整形",
+        "目元の再手術",
+        "中年の目元の整形"
+      ],
+      "philosophy": "「お持ちの写真の目と今の目は構造が違うので、同じにはなりません。そのかわり、ここまではできます。」",
+      "image": "",
       "href": "/about/doctors/doctor-1",
-      "imageAlt": "AIの架空人物・実際の医療スタッフではありません 1"
+      "imageAlt": ""
     },
     {
       "id": "doctor-2",
-      "name": "架空の人物 2",
-      "role": "AIの架空人物・実際の医療スタッフではありません",
-      "education": [],
-      "career": [],
-      "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "プロフィールのデザインを示す架空の人物です。実在する学歴、経歴、専門医資格を示すものではありません。",
-      "image": "/images/ai-doctor-demo-2.jpg",
+      "name": "パク・ジアン",
+      "role": "院長 · 形成外科専門医",
+      "education": [
+        "2013 仮想医科大学 卒業",
+        "2018 仮想大学病院 形成外科専攻医 修了"
+      ],
+      "career": [
+        "2018〜2022 仮想形成外科 院長",
+        "2022〜 LIAN形成外科 院長",
+        "大韓形成外科学会 正会員（架空）"
+      ],
+      "publications": [
+        "2021 学会発表「自家肋軟骨を用いた鼻先の支持構造の再建」（架空）"
+      ],
+      "specialties": [
+        "鼻の整形",
+        "鼻の再手術",
+        "輪郭形成"
+      ],
+      "philosophy": "「再手術は最初の手術より条件が難しくなります。以前の手術記録があればお持ちください。」",
+      "image": "",
       "href": "/about/doctors/doctor-2",
-      "imageAlt": "AIの架空人物・実際の医療スタッフではありません 2"
+      "imageAlt": ""
     },
     {
       "id": "doctor-3",
-      "name": "架空の人物 3",
-      "role": "AIの架空人物・実際の医療スタッフではありません",
-      "education": [],
-      "career": [],
+      "name": "チョン・ミンホ",
+      "role": "院長 · 麻酔科専門医",
+      "education": [
+        "2012 仮想医科大学 卒業",
+        "2017 仮想大学病院 麻酔科専攻医 修了"
+      ],
+      "career": [
+        "2023〜 LIAN形成外科 麻酔専任"
+      ],
       "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "プロフィールのデザインを示す架空の人物です。実在する学歴、経歴、専門医資格を示すものではありません。",
-      "image": "/images/ai-doctor-demo-3.jpg",
+      "specialties": [
+        "麻酔",
+        "痛みの管理"
+      ],
+      "philosophy": "手術のある日（月〜土）は手術室に常駐し、麻酔を担当します。",
+      "image": "",
       "href": "/about/doctors/doctor-3",
-      "imageAlt": "AIの架空人物・実際の医療スタッフではありません 3"
+      "imageAlt": ""
     }
   ],
   "posts": [
@@ -406,7 +596,7 @@
       "title": "二重手術の方法はどう分かれ、何を基準に選ぶのか",
       "excerpt": "切開法と埋没法は、まぶたの厚さと皮膚のたるみ具合を見て選びます。",
       "date": "2026-08-28",
-      "image": "/images/blog-1.jpg",
+      "image": "",
       "href": "/blog/post-1",
       "imageAlt": "二重手術の方法を解説する記事のメイン画像"
     },
@@ -432,7 +622,8 @@
     }
   ],
   "ui": {
-    "header": {"demoNotice": "デモ用サイトです。LIAN形成外科と医師、住所、連絡先は架空の情報です。", 
+    "header": {
+      "demoNotice": "デモ用サイトです。LIAN形成外科と医師、住所、連絡先は架空の情報です。",
       "skip": "本文へ移動",
       "mainNav": "メインナビゲーション",
       "mobileNav": "モバイルナビゲーション",
@@ -441,7 +632,12 @@
       "openMenu": "メニューを開く",
       "closeMenu": "メニューを閉じる",
       "language": "言語を選択",
-      "languages": {"ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語"}
+      "languages": {
+        "ko": "한국어",
+        "en": "English",
+        "zh": "简体中文",
+        "ja": "日本語"
+      }
     },
     "footer": {
       "menu": "メニュー",
@@ -454,8 +650,15 @@
       "disclaimer": "本サイトの医療情報は一般的なご案内であり、診断や治療に代わるものではありません。施術結果や副作用には個人差があるため、必ず資格を持つ専門医にご相談ください。",
       "contactLink": "連絡先を見る"
     },
-    "mobileCta": {"phone": "電話相談", "directions": "アクセス", "consult": "相談予約"},
-    "inquiryBar": {"regionLabel": "簡単カウンセリングバー", "dismissLabel": "相談バーを閉じる"},
+    "mobileCta": {
+      "phone": "電話相談",
+      "directions": "アクセス",
+      "consult": "相談予約"
+    },
+    "inquiryBar": {
+      "regionLabel": "簡単カウンセリングバー",
+      "dismissLabel": "相談バーを閉じる"
+    },
     "quickInquiry": {
       "dialogLabel": "簡単カウンセリング予約",
       "title": "簡単カウンセリング予約",
@@ -467,7 +670,11 @@
       "category": "ご希望の施術",
       "categoryEmpty": "まだ決めていません",
       "method": "ご希望の連絡方法",
-      "methods": ["電話", "KakaoTalk", "来院相談"],
+      "methods": [
+        "電話",
+        "KakaoTalk",
+        "来院相談"
+      ],
       "message": "ご相談内容",
       "optional": "任意",
       "messagePlaceholder": "気になる点を簡単にご記入ください",
@@ -475,18 +682,18 @@
       "consentDetail": "収集項目と保存期間は、プライバシーポリシーを公開し受付を始める際にご案内します。",
       "details": "詳しく見る"
     },
-    "services": {"tabLabel": "施術カテゴリー", "concerns": "よくあるお悩み", "detailsSuffix": "詳しく見る", "imageSuffix": "イメージ"},
-    "beforeAfter": {
-      "before": "仮想A",
-      "after": "仮想B",
-      "sliderLabel": "術前と術後の比較位置を調整",
-      "valueText": "術前{before}パーセント、術後{after}パーセントを表示",
-      "status": "術前{before}%・術後{after}%を表示中",
-      "procedure": "比較項目",
-      "timing": "制作方法",
-      "condition": "画像基準"
+    "services": {
+      "tabLabel": "施術カテゴリー",
+      "concerns": "よくあるお悩み",
+      "detailsSuffix": "詳しく見る",
+      "imageSuffix": "イメージ"
     },
-    "location": {"hours": "診療時間", "parking": "駐車場", "transit": "公共交通機関", "consult": "カウンセリング予約"}
+    "location": {
+      "hours": "診療時間",
+      "parking": "駐車場",
+      "transit": "公共交通機関",
+      "consult": "カウンセリング予約"
+    }
   },
   "clinic": {
     "doctors": [
@@ -662,7 +869,8 @@
       "features": "Why LIAN",
       "safety": "Safety System",
       "location": "Location & Hours",
-      "process": "Follow-up"
+      "process": "Follow-up",
+      "services": "Treatments"
     }
   }
 }

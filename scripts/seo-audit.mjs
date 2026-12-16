@@ -28,7 +28,7 @@ const isPrivatePath = (path) => /^\/(ko|en|zh|ja)\/(admin(\/|$)|privacy$|terms$)
 const EXPECTED_PATHS = [
   "", "/about", "/about/doctors", "/about/doctors/doctor-1", "/about/doctors/doctor-2", "/about/doctors/doctor-3",
   "/about/faq", "/service", "/service/eyes", "/service/nose", "/service/contour", "/service/lifting", "/service/skin",
-  "/service/body", "/service/cases", "/blog", "/blog/post-1", "/blog/post-2", "/blog/post-3", "/inquire",
+  "/service/body", "/blog", "/blog/post-1", "/blog/post-2", "/blog/post-3", "/inquire",
 ];
 /** URLs that must return 404 (hard, not soft). */
 const MUST_404 = ["/ko/this-page-does-not-exist", "/ko/blog/post-999", "/ko/about/doctors/doctor-999", "/ko/service/unknown", "/xx/about"];

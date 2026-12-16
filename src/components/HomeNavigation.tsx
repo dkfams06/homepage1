@@ -25,10 +25,10 @@ export function HomeNavigation({ locale, content, solid = true, mobile = false, 
   return (
     <div ref={root} className={`relative ${mobile ? "border-b border-line" : ""}`} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
       <div className={`flex items-center ${mobile ? "justify-between py-3" : ""}`}>
-        <Link href={`/${locale}`} onClick={navigate} className={mobile ? "flex items-baseline text-title3" : `flex min-h-11 items-center text-label1 font-medium ${solid ? "text-ink" : "text-white"}`}>
+        <Link href={`/${locale}`} onClick={navigate} className={mobile ? "flex items-baseline text-title3" : `flex min-h-11 items-center text-label1 font-medium ${solid ? "text-ink" : "text-on-deep"}`}>
           {content.subLabel}
         </Link>
-        <button ref={toggle} type="button" aria-label={content.toggle} aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className={`flex min-h-11 min-w-8 items-center justify-center ${solid ? "text-ink" : "text-white"}`}>
+        <button ref={toggle} type="button" aria-label={content.toggle} aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)} className={`flex min-h-11 min-w-8 items-center justify-center ${solid ? "text-ink" : "text-on-deep"}`}>
           <FiChevronDown size={iconSize.sm} aria-hidden="true" className={`transition-transform ${open ? "rotate-180" : ""}`} />
         </button>
       </div>

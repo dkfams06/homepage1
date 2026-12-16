@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/i18n/dictionaries";
-import { isLocale } from "@/i18n/config";
+import { isLocale, localizeHref } from "@/i18n/config";
+import { IconRail } from "@/components/ui/IconRail";
+import { FiClock, FiMapPin, FiMessageSquare } from "@/components/ui/icons";
 import { QuickInquiry } from "@/components/QuickInquiry";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
@@ -29,6 +31,14 @@ export default async function PublicLayout({ children, params }: { children: Rea
           categories={dictionary.categories}
           quick={dictionary.ui.quickInquiry}
           ui={dictionary.ui.inquiryBar}
+        />
+        <IconRail
+          label={dictionary.uiParts.rail.label}
+          items={[
+            { key: "inquiry", label: dictionary.uiParts.rail.inquiry, href: localizeHref(locale, "/inquire"), icon: FiMessageSquare },
+            { key: "hours", label: dictionary.uiParts.rail.hours, href: `${localizeHref(locale, "/")}#location`, icon: FiClock },
+            { key: "map", label: dictionary.uiParts.rail.map, href: `${localizeHref(locale, "/")}#location`, icon: FiMapPin },
+          ]}
         />
         <FloatingContact content={dictionary.contact} />
         <QuickInquiry

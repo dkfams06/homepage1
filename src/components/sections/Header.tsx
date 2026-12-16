@@ -76,24 +76,24 @@ export function Header({
       >
         {/* 시연용 표시 — 가상 병원 정보를 쓰는 동안 모든 페이지에 유지한다(AGENTS.md 1장). */}
         <p className="bg-ink px-6 py-1.5 text-center text-caption1 text-bg">{ui.demoNotice}</p>
-        <div className="mx-auto flex h-18 w-full max-w-[1280px] items-center justify-between px-6 md:h-20 md:px-10">
+        <div data-header-row className="mx-auto flex h-18 w-full max-w-[1280px] items-center justify-between px-6 md:h-20 md:px-10">
           <Link
             href={`/${locale}`}
-            className={`text-heading2 transition-colors ${
-              "text-ink"
+            className={`font-label text-heading2 tracking-widest transition-colors ${
+              solid ? "text-ink" : "text-on-deep"
             }`}
           >
             {site.nameEn.split(" ")[0]}
           </Link>
 
           <nav aria-label={ui.mainNav} className="hidden items-center gap-5 xl:gap-9 lg:flex">
-            <HomeNavigation locale={locale} content={homeNavigation} />
+            <HomeNavigation locale={locale} content={homeNavigation} solid={solid} />
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={localizeHref(locale, item.href)}
                 className={`flex min-h-11 items-center text-label1 font-medium transition-colors ${
-                  "text-ink hover:text-brand"
+                  solid ? "text-ink hover:text-brand" : "text-on-deep hover:text-on-deep-muted"
                 }`}
               >
                 {item.subLabel}
@@ -110,7 +110,7 @@ export function Header({
                 aria-haspopup="menu"
                 aria-label={ui.language}
                 className={`flex min-h-11 items-center gap-1.5 px-2 text-caption2 transition-colors ${
-                  "text-ink-muted hover:text-ink"
+                  solid ? "text-ink-muted hover:text-ink" : "text-on-deep-muted hover:text-on-deep"
                 }`}
               >
                 {locale.toUpperCase()}
@@ -149,7 +149,7 @@ export function Header({
             <AvailableLink
               href={site.phoneHref}
               className={`hidden text-label2 transition-colors md:block ${
-                "text-ink-muted hover:text-ink"
+                solid ? "text-ink-muted hover:text-ink" : "text-on-deep-muted hover:text-on-deep"
               }`}
             >
               {site.phone}
@@ -168,7 +168,7 @@ export function Header({
               aria-controls="mobile-menu"
               aria-label={menuOpen ? ui.closeMenu : ui.openMenu}
               className={`-mr-2 flex size-11 flex-col items-center justify-center gap-1.5 lg:hidden ${
-                "text-ink"
+                solid ? "text-ink" : "text-on-deep"
               }`}
             >
               <span

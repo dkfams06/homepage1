@@ -92,7 +92,7 @@ export function breadcrumbList(locale: Locale, path: string, items: { name: stri
 /** Route parameters shared by generateStaticParams and the sitemap. */
 export const doctorIds = ["doctor-1", "doctor-2", "doctor-3"] as const;
 export const postIds = ["post-1", "post-2", "post-3"] as const;
-export const categoryIds = ["eyes", "nose", "contour", "lifting", "skin", "body", "cases"] as const;
+export const categoryIds = ["eyes", "nose", "contour", "lifting", "skin", "body"] as const;
 
 /**
  * WebPage (or a subtype such as MedicalWebPage / FAQPage) plus its BreadcrumbList.

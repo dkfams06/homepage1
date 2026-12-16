@@ -2,37 +2,41 @@
 
 /* ---------------------------------------------------------------
    디자인 토큰 — AGENTS.md Design rules
-   색: 흰·연회색 바탕, 짙은 회색 강조 섹션, 브랜드 블루 #1746A2
-   글꼴: Pretendard(본문·제목), Oswald(영문 이름표)
+   색: 크림 바탕, 짙은 갈색 강조 섹션, 브랜드 갈색 #5A4636
+   글꼴: 나눔바른고딕(본문·제목), Oswald(영문 이름표)
    글자: 몽타주 타이포 체계 (packages/theme/src/theme/typography)
    값을 바꿀 때는 references/design-system.md 표도 함께 고친다.
    --------------------------------------------------------------- */
 @theme {
-  --color-bg: #ffffff;
-  --color-bg-alt: #f4f5f7;
+  --color-bg: #fbf8f3;
+  --color-bg-alt: #f3ece1;
   --color-surface: #ffffff;
-  --color-ink: #1b1c1e;
-  --color-ink-muted: #55585e;
-  --color-ink-subtle: #696c73;
-  --color-line: #e3e5e8;
-  --color-line-strong: #c4c7cc;
-  --color-brand: #1746a2;
-  --color-brand-strong: #103478;
-  --color-brand-tint: #edf2fa;
+  --color-ink: #1f1a16;
+  --color-ink-muted: #5a5048;
+  --color-ink-subtle: #6b6158;
+  --color-line: #e6dccd;
+  --color-line-strong: #c9bba7;
+  --color-brand: #5a4636;
+  --color-brand-strong: #43342a;
+  --color-brand-tint: #efe6d9;
   /* 짙은 강조 섹션과 그 위의 글자색. 두 섹션 연속으로 쓰지 않는다. */
-  --color-deep: #25272b;
-  --color-on-deep: #ffffff;
-  --color-on-deep-muted: #b9bcc2;
-  /* 상태 색. 흰·연회색 바탕 모두에서 4.5:1 이상 */
-  --color-negative: #c62828;
+  --color-deep: #3b3029;
+  --color-on-deep: #fbf8f3;
+  --color-on-deep-muted: #cfc3b4;
+  /* 상태 색. 크림 바탕 모두에서 4.5:1 이상 */
+  --color-negative: #b3261e;
   --color-positive: #0b6b2b;
 
-  --font-sans: "Pretendard JP Variable", "Pretendard JP", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "나눔바른고딕", "NanumBarunGothic", "Apple SD Gothic Neo", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
   /* 섹션 제목 위 영문 이름표 전용 */
   --font-label: "Oswald", var(--font-sans);
 
   /* Tailwind 기본 글자 크기를 지우고 몽타주 토큰만 남긴다. */
   --text-*: initial;
+  /* 2.5D 무대 뒤층의 큰 영문 글자 전용. 화면 폭에 맞춰 커진다. */
+  --text-giant: clamp(6rem, 24vw, 24rem);
+  --text-giant--line-height: 0.85;
+  --text-giant--letter-spacing: 0.02em;
   --text-display1: 3.5rem;
   --text-display1--line-height: 4.5rem;
   --text-display1--letter-spacing: -0.0319em;
@@ -110,6 +114,11 @@
   }
 
   /* 중국어는 한자 자형이 맞도록 시스템 간체 글꼴을 먼저 쓴다. */
+
+  html[lang="ja"] body {
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", var(--font-sans);
+  }
+
   html[lang="zh"] body {
     font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", var(--font-sans);
   }
@@ -220,5 +229,43 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------------------------------------------------------------
+   움직임 — AGENTS.md 5장. IntroCurtain의 스크립트가 html에 상태를 붙인다.
+   --------------------------------------------------------------- */
+@layer base {
+  /* 인트로는 첫 방문에만 보인다. 상태가 없으면(스크립트 미실행) 숨긴다. */
+  html:not([data-intro="playing"]) [data-hero-intro] {
+    display: none;
+  }
+  /* 인트로 동안 헤더 메뉴 줄만 숨긴다. 시연용 표시는 계속 보인다. */
+  html[data-intro="playing"] [data-header-row] {
+    visibility: hidden;
+  }
+  /* 등장 전 상태. 스크립트가 늦거나 실패해도 4초 뒤에는 보이게 한다. */
+  /* 글자는 위치까지 제자리로 돌린다. 층(data-layer)은 스크롤 효과가 transform을 쓰므로 투명도만 돌린다. */
+  .motion-ok :is([data-rise], [data-fade]) {
+    opacity: 0;
+    animation: motion-fallback-place 0s 4s forwards;
+  }
+  .motion-ok [data-layer] {
+    opacity: 0;
+    animation: motion-fallback 0s 4s forwards;
+  }
+}
+
+@keyframes motion-fallback {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes motion-fallback-place {
+  to {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
   }
 }

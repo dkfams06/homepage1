@@ -9,10 +9,8 @@ import { TextField } from "@/components/ui/Form";
 import { DoctorCard } from "@/components/ui/DoctorCard";
 import { FeatureList } from "@/components/ui/FeatureList";
 import { InfoTable } from "@/components/ui/InfoTable";
-import { IconRail } from "@/components/ui/IconRail";
 import { Slider } from "@/components/ui/Slider";
 import { NoticePopup } from "@/components/ui/NoticePopup";
-import { FiClock, FiMapPin, FiMessageSquare } from "@/components/ui/icons";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -142,14 +140,6 @@ export default async function Page({ params }: Props) {
         </Container>
       </Section>
 
-      <IconRail
-        label={parts.rail.label}
-        items={[
-          { key: "inquiry", label: parts.rail.inquiry, href: localizeHref(locale, "/inquire"), icon: FiMessageSquare },
-          { key: "hours", label: parts.rail.hours, href: "#location", icon: FiClock },
-          { key: "map", label: parts.rail.map, href: "#location", icon: FiMapPin },
-        ]}
-      />
       <NoticePopup id="ds-sample-notice" {...ds.sampleNotice} labels={parts.notice} />
     </>
   );

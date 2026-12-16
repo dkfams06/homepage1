@@ -4,7 +4,14 @@
     "description": "集中管理内容与咨询数据。",
     "demo": "免登录演示 · 可进行全部 CRUD 操作",
     "notice": "仅保存本浏览器和当前语言的示例数据，不影响公开网站。请勿输入真实个人信息。角色权限仅供设计演示，不限制操作。",
-    "nav": {"dashboard": "仪表盘", "users": "用户管理", "service": "项目管理", "blog": "博客管理", "inquire": "咨询管理", "roles": "角色与权限"},
+    "nav": {
+      "dashboard": "仪表盘",
+      "users": "用户管理",
+      "service": "项目管理",
+      "blog": "博客管理",
+      "inquire": "咨询管理",
+      "roles": "角色与权限"
+    },
     "back": "查看网站",
     "language": "管理语言",
     "sample": "演示用户",
@@ -12,8 +19,18 @@
     "sampleBlog": "博客内容示例",
     "sampleInquiry": "咨询示例",
     "sampleBody": "用于检查管理界面的示例数据。",
-    "roleNames": {"owner": "管理员", "editor": "内容管理员", "counselor": "咨询管理员", "viewer": "查看人员"},
-    "actions": {"read": "查看", "create": "创建", "update": "修改", "delete": "删除"},
+    "roleNames": {
+      "owner": "管理员",
+      "editor": "内容管理员",
+      "counselor": "咨询管理员",
+      "viewer": "查看人员"
+    },
+    "actions": {
+      "read": "查看",
+      "create": "创建",
+      "update": "修改",
+      "delete": "删除"
+    },
     "fields": {
       "title": "姓名 / 标题",
       "email": "邮箱",
@@ -91,45 +108,97 @@
     "statusFilter": "状态筛选"
   },
   "clinicEssentials": {
-    "heading": "来院前要问医院的问题",
-    "description": "按主题整理了咨询时值得一起确认的问题。",
+    "heading": "来院前常被问到的医院信息",
+    "description": "回答了关于麻醉、术后复诊和恢复空间的常见问题。",
     "groups": [
-      {"id": "safety", "title": "安全管理", "items": ["由谁负责麻醉，采用什么方式？", "术前做哪些检查，紧急情况如何应对？"]},
-      {"id": "aftercare", "title": "术后随访", "items": ["复诊在什么时候，共几次？", "术后出现问题时应联系哪里？"]},
-      {"id": "space", "title": "医院空间", "items": ["咨询和恢复在什么空间进行？", "轮椅或婴儿车可以进入吗？"]}
+      {
+        "id": "safety",
+        "title": "麻醉与检查",
+        "items": [
+          "麻醉由麻醉疼痛医学科专科医生郑敏浩院长负责。",
+          "术前先通过血液和心电图检查确认能否手术。"
+        ]
+      },
+      {
+        "id": "aftercare",
+        "title": "术后复诊",
+        "items": [
+          "术后第二天、1周、1个月、3个月由院长亲自查看恢复情况。",
+          "术后一年内复诊免费，皮肤及微整形项目除外。"
+        ]
+      },
+      {
+        "id": "space",
+        "title": "恢复空间",
+        "items": [
+          "设有4间单人恢复室，没有住院病房。",
+          "大楼地下停车场可免费停车2小时。"
+        ]
+      }
     ]
   },
   "aboutMedical": {
     "heading": "医疗团队介绍",
-    "description": "从院长到医疗团队，了解个人简介与学术活动。",
-    "chief": "院长介绍",
-    "team": "医疗团队",
-    "teamDescription": "选择个人简介，查看详细履历与学术活动。",
-    "notice": "仅供设计预览。以下照片为 AI 生成的虚构人物，并非实际院长或本院医生。核实真实医疗团队资料后将予以替换。",
-    "details": "查看完整简介",
-    "close": "关闭简介",
+    "description": "由两位整形外科专科医生和一位麻醉疼痛医学科专科医生诊疗。请查看学历、经历和学会发表。",
+    "chief": "代表院长",
+    "team": "共同诊疗的院长",
     "education": "教育背景",
     "career": "从业经历",
-    "publications": "论文与学术活动",
-    "liveSurgery": "手术现场演示"
+    "publications": "论文与学术活动"
   },
   "legal": {
     "notice": "正式政策准备中",
     "reviewTitle": "正式发布前需确认的内容",
     "home": "返回首页",
-    "privacy": {"title": "隐私政策", "body": "目前尚未开放在线咨询，表单填写和提交已停用。本页面仅为准备公告，并非正式隐私政策。", "review": "将根据实际运营情况确认运营主体和联系方式、收集项目与目的、保存期限与删除流程、委托处理与信息提供情况，以及用户权利和申请方式后发布。"},
-    "terms": {"title": "使用条款", "body": "本页面仅为准备公告，并非正式使用条款。目前网站的咨询功能无法完成预约或提交咨询。", "review": "将在确认运营主体和联系方式、服务范围、使用流程、双方责任、变更及争议处理规则后发布。"}
+    "privacy": {
+      "title": "隐私政策",
+      "body": "目前尚未开放在线咨询，表单填写和提交已停用。本页面仅为准备公告，并非正式隐私政策。",
+      "review": "将根据实际运营情况确认运营主体和联系方式、收集项目与目的、保存期限与删除流程、委托处理与信息提供情况，以及用户权利和申请方式后发布。"
+    },
+    "terms": {
+      "title": "使用条款",
+      "body": "本页面仅为准备公告，并非正式使用条款。目前网站的咨询功能无法完成预约或提交咨询。",
+      "review": "将在确认运营主体和联系方式、服务范围、使用流程、双方责任、变更及争议处理规则后发布。"
+    }
   },
-  "feedback": {"home": "返回首页", "notFoundTitle": "找不到页面", "notFoundBody": "该地址可能已更改或不存在，请返回首页重新查找。", "errorTitle": "页面加载失败", "errorBody": "请稍后重试或返回首页。", "retry": "重试"},
-  "inquiryAvailability": {"title": "在线咨询准备中", "body": "目前此表单无法提交咨询，填写和提交均已停用。服务准备完成后将另行通知。", "alternativeTitle": "咨询渠道状态", "alternativeBody": "可以通过下方电话或渠道直接咨询。"},
+  "feedback": {
+    "home": "返回首页",
+    "notFoundTitle": "找不到页面",
+    "notFoundBody": "该地址可能已更改或不存在，请返回首页重新查找。",
+    "errorTitle": "页面加载失败",
+    "errorBody": "请稍后重试或返回首页。",
+    "retry": "重试"
+  },
+  "inquiryAvailability": {
+    "title": "在线咨询准备中",
+    "body": "目前此表单无法提交咨询，填写和提交均已停用。服务准备完成后将另行通知。",
+    "alternativeTitle": "咨询渠道状态",
+    "alternativeBody": "可以通过下方电话或渠道直接咨询。"
+  },
   "homeNavigation": {
     "subLabel": "首页",
     "toggle": "首页版块",
     "sections": [
-      {"id": "services", "label": "按困扰查看诊疗"},
-      {"id": "philosophy", "label": "诊疗原则"},
-      {"id": "differences", "label": "选择医院时确认"},
-      {"id": "contact", "label": "联系方式"}
+      {
+        "id": "services",
+        "label": "诊疗导航"
+      },
+      {
+        "id": "doctors",
+        "label": "医疗团队"
+      },
+      {
+        "id": "features",
+        "label": "诊疗方式"
+      },
+      {
+        "id": "safety",
+        "label": "安全体系"
+      },
+      {
+        "id": "location",
+        "label": "门诊时间 · 交通"
+      }
     ]
   },
   "contact": {
@@ -143,121 +212,234 @@
     "channelsLabel": "咨询与社交渠道",
     "floatingLabel": "快捷联系渠道",
     "backToTop": "返回顶部",
-    "channels": {"whatsapp": "WhatsApp", "kakao": "KakaoTalk", "instagram": "Instagram", "naver": "Naver", "phone": "拨打电话"}
+    "channels": {
+      "whatsapp": "WhatsApp",
+      "kakao": "KakaoTalk",
+      "instagram": "Instagram",
+      "naver": "Naver",
+      "phone": "拨打电话"
+    }
   },
-  "meta": {"title": "LIAN整形外科 | 眼部·鼻部·轮廓·提升·皮肤·身体", "description": "介绍LIAN整形外科的诊疗领域，以及咨询前需要确认的内容。涵盖眼部、鼻部、面部轮廓、提升、皮肤和身体项目。", "ogLocale": "zh_CN"},
+  "meta": {
+    "title": "LIAN整形外科 | 眼部·鼻部·轮廓·提升·皮肤·身体",
+    "description": "介绍LIAN整形外科（演示用虚构医院）的医疗团队、诊疗领域、门诊时间和交通。主要诊疗眼部修复、中年眼部整形和鼻部修复。",
+    "ogLocale": "zh_CN"
+  },
   "site": {
     "name": "LIAN丽安整形外科",
     "nameEn": "LIAN Plastic Surgery",
     "tagline": "眼部·鼻部·轮廓·提升·皮肤·身体诊疗",
-    "phone": "",
+    "phone": "02-000-0000（虚构号码）",
     "phoneHref": "",
-    "address": "",
-    "addressDetail": "",
-    "parking": "",
-    "transit": [],
+    "address": "首尔特别市江南区里安大路120号",
+    "addressDetail": "里安医疗大厦7层（虚构地址）",
+    "parking": "大楼地下停车场免费2小时",
+    "transit": [
+      "虚构的里安站3号出口步行4分钟"
+    ],
     "landmark": "",
-    "hours": [{"day": "工作日", "time": ""}, {"day": "星期四", "time": ""}, {"day": "星期六", "time": ""}, {"day": "星期日及法定节假日", "time": ""}],
-    "business": {"ceo": "", "registration": "", "manager": ""},
-    "social": [{"label": "Instagram", "href": "#"}, {"label": "Naver博客", "href": "#"}, {"label": "KakaoTalk咨询", "href": "#"}]
+    "hours": [
+      {
+        "day": "周一、二、四、五",
+        "time": "10:00 – 19:00"
+      },
+      {
+        "day": "周三",
+        "time": "10:00 – 21:00（夜间门诊）"
+      },
+      {
+        "day": "周六",
+        "time": "10:00 – 16:00"
+      },
+      {
+        "day": "周日 · 法定节假日",
+        "time": "休诊"
+      }
+    ],
+    "business": {
+      "ceo": "李瑞俊",
+      "registration": "000-00-00000（虚构）",
+      "manager": ""
+    },
+    "social": [
+      {
+        "label": "Instagram",
+        "href": ""
+      },
+      {
+        "label": "Naver博客",
+        "href": ""
+      },
+      {
+        "label": "KakaoTalk咨询",
+        "href": ""
+      }
+    ]
   },
   "nav": [
-    {"subLabel": "医院介绍", "href": "/about"},
-    {"subLabel": "诊疗项目", "href": "/service"},
-    {"subLabel": "专业内容", "href": "/blog"},
-    {"subLabel": "咨询预约", "href": "/inquire"}
+    {
+      "subLabel": "医院介绍",
+      "href": "/about"
+    },
+    {
+      "subLabel": "诊疗项目",
+      "href": "/service"
+    },
+    {
+      "subLabel": "专业内容",
+      "href": "/blog"
+    },
+    {
+      "subLabel": "咨询预约",
+      "href": "/inquire"
+    }
   ],
   "home": {
-    "hero": {
-      "headline": ["整形咨询之前，", "先整理需要确认的事项"],
-      "description": "按诊疗领域整理了说明和咨询流程。选择感兴趣的项目，可以先查看相关困扰。",
-      "primaryCta": {"label": "申请咨询", "href": "#inquire"},
-      "secondaryCta": {"label": "查看诊疗领域", "href": "#services"},
-      "image": {"src": "/images/hero.png", "alt": "自然光下，一位女性倚靠粉色芍药的面部特写"}
-    },
-    "philosophy": {
-      "heading": ["决定项目之前，", "先确认面部比例"],
-      "paragraphs": ["同样的项目，适合程度会因脸型和皮肤厚度而不同。咨询时我们先确认面部和身体的比例，再讨论方法。", "我们也会谈到几年后的样子。恢复期和术后管理日程在咨询阶段一起确定。"],
-      "principles": ["先确认面部和身体的比例", "在咨询中一起确定恢复和术后管理日程"],
-      "cta": {"label": "查看医院介绍", "href": "/about"},
-      "image": {"src": "/images/philosophy.jpg", "alt": "自然光照入的安静空间，已做好咨询准备"}
-    },
-    "services": {"heading": "选择最接近您困扰的一句话", "description": "选择后将进入该领域的诊疗说明。如果不知道从哪里开始，请先选择最在意的部分。"},
-    "beforeAfter": {
-      "heading": "用AI虚拟图像查看对比画面",
-      "description": "同一虚拟人物的两种AI生成图像。可拖动滑块进行比较；图像不代表真实患者或治疗效果。",
-      "procedure": "虚拟眼部对比",
-      "timing": "AI生成 · 无临床拍摄时间",
-      "condition": "相同构图的虚拟图像",
-      "disclaimer": "AI虚拟对比 · 非真实治疗效果",
-      "cta": {"label": "查看虚拟对比", "href": "/service/cases"},
-      "before": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI虚拟对比图A · 非真实患者"},
-      "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI虚拟对比图B · 非真实患者"},
-      "isIllustration": true,
-      "notice": "AI虚拟对比 · 非真实治疗效果"
-    },
-    "differences": {
-      "heading": "选择医院时要确认的四件事",
-      "items": [
-        {"title": "方案是否根据我的比例制定", "description": "看看医院是推荐固定的形状，还是先确认面部和身体比例再制定方案。"},
-        {"title": "谁咨询，谁手术", "description": "询问咨询医生和实际主刀医生是否为同一人，以及由谁负责复诊。"},
-        {"title": "检查和麻醉如何进行", "description": "确认术前检查项目和麻醉负责人员，也请一并询问紧急情况的应对流程。"},
-        {"title": "恢复期间是否有联系人", "description": "手术前请先拿到复诊日程，以及出现问题时的联系方式。"}
+    "visual": {
+      "label": "Eye & Nose Revision",
+      "headline": [
+        "面诊的院长",
+        "亲自负责手术和术后复诊"
       ],
-      "notice": "以上是选择医院时可参考的一般确认事项。效果和恢复过程因人而异。"
-    },
-    "process": {
-      "heading": "从咨询到术后管理，每一步需要确认的事项",
-      "description": "整理了每个阶段值得向医院确认的内容。",
-      "steps": [
-        {"id": "inquiry", "title": "咨询受理", "description": "确认可用的联系渠道及预约方式。"},
-        {"id": "consultation", "title": "诊疗咨询", "description": "确认咨询人员与可提供的诊疗项目。"},
-        {"id": "plan", "title": "方案设计与确认", "description": "确认诊疗方案、时间安排、费用及注意事项。"},
-        {"id": "surgery", "title": "手术与治疗", "description": "确认检查、麻醉管理方式及实际主治医生。"},
-        {"id": "aftercare", "title": "术后观察与管理", "description": "确认复诊安排、护理范围及联系渠道。"}
+      "description": "主要诊疗眼部修复、中年眼部整形和鼻部修复。术后一年内复诊免费。",
+      "primaryCta": "申请咨询",
+      "secondaryCta": "查看门诊时间",
+      "slides": [
+        {
+          "alt": "在面诊桌前，医生用笔指着资料讲解，对面的咨询者双手交叠倾听"
+        }
       ],
-      "notice": "以上为一般流程说明,阶段与所需时间可能因术式与个人状况而有所不同。"
+      "facts": [
+        "面诊医生亲自手术",
+        "术后一年内复诊免费",
+        "周三夜间门诊至21点"
+      ],
+      "skip": "跳过开场"
     },
-    "team": {"heading": "医疗团队介绍页面草案", "description": "以下人物为AI生成的虚拟人物，并非真实医疗人员。收到真实医疗团队资料和照片后将替换。", "cta": {"label": "查看虚拟人物介绍", "href": "/about/doctors"}},
+    "quick": {
+      "heading": "您想了解哪个部位？",
+      "description": "选择部位即可进入相应的诊疗说明。",
+      "notes": {
+        "eyes": "眼部修复 · 中年眼部整形",
+        "nose": "鼻部修复",
+        "contour": "",
+        "lifting": "",
+        "skin": "",
+        "body": ""
+      }
+    },
+    "doctors": {
+      "heading": "先确认为您手术的院长",
+      "description": "两位整形外科专科医生负责面诊和手术，一位麻醉疼痛医学科专科医生负责麻醉。",
+      "more": "查看医疗团队"
+    },
+    "features": {
+      "heading": "从面诊到术后一年，由同一位院长负责",
+      "followUpHeading": "术后复诊日程"
+    },
+    "safety": {
+      "heading": "手术室里确认的事项",
+      "description": "有手术的日子（周一至周六）由郑敏浩院长负责麻醉。设有4间单人恢复室，没有住院病房。"
+    },
+    "location": {
+      "heading": "门诊时间与交通",
+      "description": "周三夜间门诊至21:00。",
+      "addressTitle": "交通指南",
+      "consult": "申请咨询"
+    },
+    "team": {
+      "heading": "医疗团队",
+      "description": "请确认为您手术的院长的专业领域和经历。",
+      "cta": {
+        "label": "查看医疗团队",
+        "href": "/about/doctors"
+      }
+    },
     "inquire": {
-      "heading": ["咨询之前，", "先把问题问清楚"],
+      "heading": [
+        "咨询之前，",
+        "先把问题问清楚"
+      ],
       "description": "介绍咨询方式以及来院前需要确认的内容。",
-      "primaryCta": {"label": "快速申请咨询", "href": "#inquire"},
-      "secondaryCta": {"label": "前往咨询页面", "href": "/inquire"},
-      "image": {"src": "/images/inquire.jpg", "alt": "在温暖灯光下轻松交谈的画面"},
+      "primaryCta": {
+        "label": "快速申请咨询",
+        "href": "#inquire"
+      },
+      "secondaryCta": {
+        "label": "前往咨询页面",
+        "href": "/inquire"
+      },
+      "image": {
+        "src": "",
+        "alt": "在温暖灯光下轻松交谈的画面"
+      },
       "phoneLabel": "电话咨询",
       "responseNotice": "线上咨询申请尚未开放。"
     },
-    "blog": {"heading": "咨询前值得一读的文章", "cta": {"label": "查看全部文章", "href": "/blog"}}
+    "blog": {
+      "heading": "咨询前值得一读的文章",
+      "cta": {
+        "label": "查看全部文章",
+        "href": "/blog"
+      }
+    }
   },
   "faq": {
     "heading": "常见问题",
-    "description": "咨询前的常见问题。",
+    "description": "院长在面诊时最常被问到的问题。",
     "linkLabel": "查看常见问题",
     "groups": [
-      {"id": "consultation", "label": "咨询", "items": [{"id": "prepare", "question": "咨询时需要准备什么?", "answer": "请提前写下想问的问题和希望的样子。如有以前的手术记录或正在服用的药物，请一并告知。"}]},
+      {
+        "id": "consultation",
+        "label": "面诊",
+        "items": [
+          {
+            "id": "revision",
+            "question": "在其他医院做的手术也可以咨询吗？",
+            "answer": "可以。带来以往的手术记录，我们会据此提供写明切口位置和预计恢复日程的书面手术计划书。"
+          },
+          {
+            "id": "price",
+            "question": "怎样了解费用？",
+            "answer": "非医保项目的价格不在网站上公布。检查后确定手术方法，会在面诊时说明。"
+          }
+        ]
+      },
       {
         "id": "procedure",
-        "label": "手术与治疗",
+        "label": "手术与麻醉",
         "items": [
-          {"id": "revision", "question": "在其他医院做过的手术可以咨询吗?", "answer": "如有以前的手术记录，请在咨询时带来。了解当时的手术方式，有助于判断能否进行修复手术。"},
-          {"id": "guardian", "question": "手术当天需要家属陪同吗?", "answer": "进行镇静麻醉或全身麻醉后，当天可能无法开车或独自回家。是否需要陪同者，请在确定方案时向主治医生确认。"}
+          {
+            "id": "scar",
+            "question": "会留疤吗？",
+            "answer": "需要切开的手术会留下疤痕。疤痕的位置以及随时间变淡的程度会在面诊时说明。"
+          },
+          {
+            "id": "anesthesia",
+            "question": "麻醉怎么做？",
+            "answer": "根据手术范围在局部麻醉、睡眠麻醉和全身麻醉中选择，并通过术前血液和心电图检查确认能否进行。"
+          },
+          {
+            "id": "result",
+            "question": "对结果不满意怎么办？",
+            "answer": "先观察恢复情况。是否需要修复手术，要在充分恢复后检查再判断。"
+          }
         ]
       },
       {
         "id": "recovery",
-        "label": "恢复与管理",
+        "label": "恢复",
         "items": [
-          {"id": "downtime", "question": "多久可以回归日常生活?", "answer": "因项目和个人状况而异。咨询时请分别询问可以上班和可以运动的时间。"},
-          {"id": "swelling", "question": "肿胀或淤青如何护理?", "answer": "具体护理方法须遵循诊疗团队的个别指导。本页不提供治疗指引。"}
-        ]
-      },
-      {
-        "id": "cost",
-        "label": "费用",
-        "items": [
-          {"id": "estimate", "question": "费用如何确定?", "answer": "费用因手术方式和麻醉方式而不同。拿报价时，请索取包含项目的清单。"},
-          {"id": "additional", "question": "术后还会产生额外费用吗?", "answer": "手术前请确认修复手术费用和追加检查费用是否包含在报价中。"}
+          {
+            "id": "swelling",
+            "question": "肿胀什么时候消退？",
+            "answer": "因手术和个人差异很大。眼部手术通常1～2周大的肿胀会消退，变得自然需要几个月。"
+          },
+          {
+            "id": "work",
+            "question": "什么时候可以上班？",
+            "answer": "取决于手术种类和您的工作。面诊确定手术方法后会据此说明。"
+          }
         ]
       }
     ],
@@ -268,111 +450,143 @@
       "id": "eyes",
       "name": "眼部整形",
       "nameEn": "Eyes",
-      "lead": "自然粘连双眼皮",
-      "quote": "眼睛显得小又不够有神",
-      "description": "综合考虑眼裂方向、眼睑厚度以及眉眼间距后设计自然线条。",
-      "concerns": ["眼神显疲惫", "双眼不对称", "修复手术", "眼睑矫正"],
-      "image": "/images/category-eyes.jpg",
+      "lead": "由代表院长李瑞俊诊疗",
+      "description": "主要诊疗眼部修复，以及上睑整形、眉下提升等中年眼部整形。修复手术会参考以往手术记录，提供书面手术计划书。",
+      "concerns": [
+        "眼部修复",
+        "上睑整形",
+        "眉下提升"
+      ],
+      "image": "",
       "href": "/service/eyes"
     },
     {
       "id": "nose",
       "name": "鼻部整形",
       "nameEn": "Nose",
-      "lead": "定制鼻梁与鼻尖塑形",
-      "quote": "侧面看鼻子显得低",
-      "description": "同时查看正面和侧面印象，确定鼻梁高度和鼻尖形状。",
-      "concerns": ["鼻梁偏低", "鼻头宽大", "鼻部歪斜", "鼻修复"],
-      "image": "/images/category-nose.jpg",
+      "lead": "由朴智安院长诊疗",
+      "description": "主要诊疗鼻部修复。面诊的院长亲自负责手术和术后复诊。",
+      "concerns": [
+        "鼻部修复"
+      ],
+      "image": "",
       "href": "/service/nose"
     },
     {
       "id": "contour",
       "name": "面部轮廓",
       "nameEn": "Contour",
-      "lead": "颧骨与下颌角轮廓手术",
-      "quote": "脸显得宽而有棱角",
-      "description": "综合考虑骨骼大小、面部长度和软组织，确定手术范围。",
-      "concerns": ["面部偏宽", "下颌角明显", "颧骨突出", "面部不对称"],
-      "image": "/images/category-contour.jpg",
+      "lead": "由朴智安院长诊疗",
+      "description": "面诊的院长亲自负责手术和术后复诊。麻醉由麻醉疼痛医学科专科医生另行管理。",
+      "concerns": [],
+      "image": "",
       "href": "/service/contour"
     },
     {
       "id": "lifting",
       "name": "面部提升",
       "nameEn": "Lifting",
-      "lead": "面部拉皮与线雕提升",
-      "quote": "下颌线下垂，看起来疲惫",
-      "description": "先判断松弛源自皮肤、脂肪还是深层组织，再选择合适方法。",
-      "concerns": ["法令纹", "下颌线松弛", "面部凹陷", "颈纹"],
-      "image": "/images/category-lifting.jpg",
+      "lead": "",
+      "description": "面诊时由院长检查后再决定方法。",
+      "concerns": [],
+      "image": "",
       "href": "/service/lifting"
     },
     {
       "id": "skin",
       "name": "皮肤与微整形",
       "nameEn": "Skin",
-      "lead": "激光与注射治疗",
-      "quote": "肤色和肤质不均匀",
-      "description": "根据恢复期与回归日常生活的时间安排，调整治疗强度。",
-      "concerns": ["色素问题", "毛孔", "细纹", "皮肤弹性"],
-      "image": "/images/category-skin.jpg",
+      "lead": "",
+      "description": "皮肤及微整形项目不在术后一年免费复诊范围内。",
+      "concerns": [],
+      "image": "",
       "href": "/service/skin"
     },
     {
       "id": "body",
       "name": "身体塑形",
       "nameEn": "Body",
-      "lead": "个性化身体轮廓塑形",
-      "quote": "运动后某个部位还是瘦不下来",
-      "description": "确认各部位的脂肪分布，决定要减少和保留的位置。",
-      "concerns": ["腹部", "大腿", "上臂", "产后体型"],
-      "image": "/images/category-body.jpg",
+      "lead": "",
+      "description": "面诊时由院长检查后再决定方法。",
+      "concerns": [],
+      "image": "",
       "href": "/service/body"
     }
   ],
   "doctors": [
     {
       "id": "doctor-1",
-      "name": "虚拟人物 1",
-      "role": "AI虚拟人物 · 非实际医务人员",
-      "education": [],
-      "career": [],
-      "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "仅用于展示人物介绍页面设计，不代表真实学历、经历或专科资格。",
-      "image": "/images/ai-doctor-demo-1.jpg",
+      "name": "李瑞俊",
+      "role": "代表院长 · 整形外科专科医生 · 医学博士",
+      "education": [
+        "2011 虚拟大学医学院毕业",
+        "2016 虚拟大学医院整形外科住院医师培训结业"
+      ],
+      "career": [
+        "2016–2021 虚拟大学医院整形外科临床讲师",
+        "2021– LIAN整形外科代表院长",
+        "大韩整形外科学会正式会员（虚构）"
+      ],
+      "publications": [
+        "2019 学会发表《根据上睑皮肤松弛程度决定切口范围》（虚构）",
+        "2020 论文《修复双眼皮手术中粘连松解范围与线条稳定性》（虚构）"
+      ],
+      "specialties": [
+        "眼部整形",
+        "眼部修复",
+        "中年眼部整形"
+      ],
+      "philosophy": "“您给我看的照片里的眼睛和您现在的眼睛结构不同，做不出一模一样的效果。不过可以做到这个程度。”",
+      "image": "",
       "href": "/about/doctors/doctor-1",
-      "imageAlt": "AI虚拟人物 · 非实际医务人员 1"
+      "imageAlt": ""
     },
     {
       "id": "doctor-2",
-      "name": "虚拟人物 2",
-      "role": "AI虚拟人物 · 非实际医务人员",
-      "education": [],
-      "career": [],
-      "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "仅用于展示人物介绍页面设计，不代表真实学历、经历或专科资格。",
-      "image": "/images/ai-doctor-demo-2.jpg",
+      "name": "朴智安",
+      "role": "院长 · 整形外科专科医生",
+      "education": [
+        "2013 虚拟大学医学院毕业",
+        "2018 虚拟大学医院整形外科住院医师培训结业"
+      ],
+      "career": [
+        "2018–2022 虚拟整形外科院长",
+        "2022– LIAN整形外科院长",
+        "大韩整形外科学会正式会员（虚构）"
+      ],
+      "publications": [
+        "2021 学会发表《利用自体肋软骨重建鼻尖支撑结构》（虚构）"
+      ],
+      "specialties": [
+        "鼻部整形",
+        "鼻部修复",
+        "面部轮廓"
+      ],
+      "philosophy": "“修复手术的条件比第一次手术更复杂。如果有以往的手术记录，请带过来。”",
+      "image": "",
       "href": "/about/doctors/doctor-2",
-      "imageAlt": "AI虚拟人物 · 非实际医务人员 2"
+      "imageAlt": ""
     },
     {
       "id": "doctor-3",
-      "name": "虚拟人物 3",
-      "role": "AI虚拟人物 · 非实际医务人员",
-      "education": [],
-      "career": [],
+      "name": "郑敏浩",
+      "role": "院长 · 麻醉疼痛医学科专科医生",
+      "education": [
+        "2012 虚拟大学医学院毕业",
+        "2017 虚拟大学医院麻醉疼痛医学科住院医师培训结业"
+      ],
+      "career": [
+        "2023– LIAN整形外科专职麻醉"
+      ],
       "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "仅用于展示人物介绍页面设计，不代表真实学历、经历或专科资格。",
-      "image": "/images/ai-doctor-demo-3.jpg",
+      "specialties": [
+        "麻醉",
+        "疼痛管理"
+      ],
+      "philosophy": "有手术的日子（周一至周六）常驻手术室负责麻醉。",
+      "image": "",
       "href": "/about/doctors/doctor-3",
-      "imageAlt": "AI虚拟人物 · 非实际医务人员 3"
+      "imageAlt": ""
     }
   ],
   "posts": [
@@ -382,7 +596,7 @@
       "title": "双眼皮手术方法如何分类，又该依据什么选择？",
       "excerpt": "切开和非切开的选择，取决于眼皮厚度和皮肤松弛程度。",
       "date": "2026-08-28",
-      "image": "/images/blog-1.jpg",
+      "image": "",
       "href": "/blog/post-1",
       "imageAlt": "双眼皮手术方法选择指南配图"
     },
@@ -408,7 +622,8 @@
     }
   ],
   "ui": {
-    "header": {"demoNotice": "本网站为演示用途。LIAN整形外科及其医生、地址、联系方式均为虚构信息。", 
+    "header": {
+      "demoNotice": "本网站为演示用途。LIAN整形外科及其医生、地址、联系方式均为虚构信息。",
       "skip": "跳至主要内容",
       "mainNav": "主导航",
       "mobileNav": "移动端导航",
@@ -417,7 +632,12 @@
       "openMenu": "打开菜单",
       "closeMenu": "关闭菜单",
       "language": "选择语言",
-      "languages": {"ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語"}
+      "languages": {
+        "ko": "한국어",
+        "en": "English",
+        "zh": "简体中文",
+        "ja": "日本語"
+      }
     },
     "footer": {
       "menu": "菜单",
@@ -430,8 +650,15 @@
       "disclaimer": "本网站的医疗信息仅供一般参考，不能替代诊断或治疗。治疗效果及副作用因个人情况而异，请务必咨询具备资质的专科医生。",
       "contactLink": "查看联系方式"
     },
-    "mobileCta": {"phone": "电话咨询", "directions": "路线导航", "consult": "申请咨询"},
-    "inquiryBar": {"regionLabel": "底部快速咨询栏", "dismissLabel": "关闭咨询栏"},
+    "mobileCta": {
+      "phone": "电话咨询",
+      "directions": "路线导航",
+      "consult": "申请咨询"
+    },
+    "inquiryBar": {
+      "regionLabel": "底部快速咨询栏",
+      "dismissLabel": "关闭咨询栏"
+    },
     "quickInquiry": {
       "dialogLabel": "快速咨询申请",
       "title": "申请快速咨询",
@@ -443,7 +670,11 @@
       "category": "感兴趣的项目",
       "categoryEmpty": "尚未决定",
       "method": "希望的咨询方式",
-      "methods": ["电话咨询", "KakaoTalk咨询", "到院咨询"],
+      "methods": [
+        "电话咨询",
+        "KakaoTalk咨询",
+        "到院咨询"
+      ],
       "message": "咨询内容",
       "optional": "选填",
       "messagePlaceholder": "请简单描述您希望咨询的问题",
@@ -451,18 +682,18 @@
       "consentDetail": "收集项目和保存期限将在隐私政策发布、开始受理时告知。",
       "details": "查看详情"
     },
-    "services": {"tabLabel": "诊疗项目分类", "concerns": "常见困扰", "detailsSuffix": "了解详情", "imageSuffix": "代表图片"},
-    "beforeAfter": {
-      "before": "虚拟A",
-      "after": "虚拟B",
-      "sliderLabel": "调整术前与术后图片的比较位置",
-      "valueText": "术前显示{before}%，术后显示{after}%",
-      "status": "当前显示：术前{before}% · 术后{after}%",
-      "procedure": "对比项目",
-      "timing": "制作方式",
-      "condition": "图像标准"
+    "services": {
+      "tabLabel": "诊疗项目分类",
+      "concerns": "常见困扰",
+      "detailsSuffix": "了解详情",
+      "imageSuffix": "代表图片"
     },
-    "location": {"hours": "门诊时间", "parking": "停车信息", "transit": "公共交通", "consult": "申请咨询"}
+    "location": {
+      "hours": "门诊时间",
+      "parking": "停车信息",
+      "transit": "公共交通",
+      "consult": "申请咨询"
+    }
   },
   "clinic": {
     "doctors": [
@@ -638,7 +869,8 @@
       "features": "Why LIAN",
       "safety": "Safety System",
       "location": "Location & Hours",
-      "process": "Follow-up"
+      "process": "Follow-up",
+      "services": "Treatments"
     }
   }
 }

@@ -1,4 +1,4 @@
 interface:
   display_name: "Homepage Design System"
   short_description: "Apply the cream, serif-heading, token-based clinic design system"
-  default_prompt: "Use $homepage-design-system to design or review this project with its cream and navy tokens, serif H1/H2 over Pretendard, Montage type scale, and Design rules from AGENTS.md."
+  default_prompt: "Use $homepage-design-system to design or review this project with its cream and dark-brown tokens, Nanum Barun Gothic with Oswald section labels, Montage type scale, and Design rules from AGENTS.md."

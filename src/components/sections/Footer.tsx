@@ -94,7 +94,7 @@ export function Footer({
                 </li>
               ))}
               <li>
-                <Link href={`${localizeHref(locale, "/")}#contact`} className="transition-colors hover:text-brand">
+                <Link href={`${localizeHref(locale, "/")}#location`} className="transition-colors hover:text-brand">
                   {ui.contactLink}
                 </Link>
               </li>

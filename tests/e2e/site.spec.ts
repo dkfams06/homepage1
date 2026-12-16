@@ -22,8 +22,8 @@ for (const locale of ["ko", "en", "zh", "ja"] as const) {
 
   test(`${locale}: inquiry is unavailable, traps focus, restores it, and links privacy`, async ({ page }) => {
     await page.goto(`/${locale}`);
-    // Use the hero CTA, present on desktop and mobile.
-    const trigger = page.locator('#hero').getByRole('button', { name: d.home.hero.primaryCta.label, exact: true });
+    // Use the main visual CTA, present on desktop and mobile.
+    const trigger = page.locator('section[aria-labelledby="home-title"]').getByRole('button', { name: d.home.visual.primaryCta, exact: true });
     await trigger.click();
     const dialog = page.getByRole("dialog", { name: d.ui.quickInquiry.dialogLabel });
     await expect(dialog).toBeVisible();
@@ -145,32 +145,12 @@ test("faq is reachable from the footer, expands, and exposes structured data", a
   await expect(page.locator('main a[href="/en/about/faq"]')).toHaveCount(1);
 });
 
-test("comparison supports keyboard and pointer dragging", async ({ page }) => {
-  await page.goto("/en/service/eyes");
-  const slider = page.locator('#comparison input[type="range"]');
-  await slider.scrollIntoViewIfNeeded();
-  await slider.focus();
-  await slider.press("ArrowRight");
-  await expect(slider).toHaveValue("51");
-  await slider.press("Home");
-  await expect(slider).toHaveValue("0");
-  await slider.press("End");
-  await expect(slider).toHaveValue("100");
-  const box = (await slider.boundingBox())!;
-  await page.mouse.move(box.x + box.width * 0.5, box.y + box.height * 0.5);
-  await page.mouse.down();
-  await page.mouse.move(box.x + box.width * 0.25, box.y + box.height * 0.5, { steps: 5 });
-  await page.mouse.up();
-  expect(Number(await slider.inputValue())).toBeGreaterThanOrEqual(20);
-  expect(Number(await slider.inputValue())).toBeLessThanOrEqual(30);
-});
-
-test("concern cards link every category with the locale kept", async ({ page }) => {
+test("treatment shortcuts link every category with the locale kept", async ({ page }) => {
   await page.goto("/en");
-  const cards = page.locator("#services > div > ul > li");
+  const cards = page.locator("#services ul > li");
   await expect(cards).toHaveCount(en.categories.length);
   for (const [index, category] of en.categories.entries()) {
-    await expect(cards.nth(index)).toContainText(category.quote);
+    await expect(cards.nth(index)).toContainText(category.name);
     await expect(cards.nth(index).locator("a")).toHaveAttribute("href", `/en${category.href}`);
   }
 });

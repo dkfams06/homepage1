@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { AssetImage } from "@/components/ui/AssetImage";
+import { DoctorDetails } from "@/components/DoctorDetails";
 import { InquiryButton } from "@/components/ui/InquiryButton";
 import { Container, Section } from "@/components/ui/Section";
-import { Reveal } from "@/components/ui/Reveal";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale } from "@/i18n/config";
 import { JsonLd } from "@/components/JsonLd";
@@ -54,37 +53,11 @@ export default async function DoctorPage({ params }: Props) {
           { name: doctor.name, path: `/about/doctors/${doctorId}` },
         ],
       })} />
-      <Container>
-        <div className="grid items-center gap-12 lg:grid-cols-[minmax(320px,0.75fr)_minmax(0,1fr)] lg:gap-24">
-          <Reveal>
-            <AssetImage
-              src={doctor.image}
-              alt={doctor.imageAlt}
-              ratio="3/4"
-              sizes="(min-width: 1024px) 38vw, 100vw"
-              priority
-            />
-          </Reveal>
-          <Reveal delay={100} className="flex flex-col gap-7">
-            <div className="flex flex-col gap-2">
-              <h1 className="text-display3 sm:text-display2">{doctor.name}</h1>
-              <p className="text-label1 text-ink-muted">{doctor.role}</p>
-            </div>
-            <ul className="flex flex-wrap gap-2">
-              {doctor.specialties.map((specialty) => (
-                <li key={specialty} className="border border-line-strong/60 bg-bg px-4 py-2 text-label1 text-ink-muted">
-                  {specialty}
-                </li>
-              ))}
-            </ul>
-            <blockquote className="max-w-[42ch] border-l-2 border-line-strong pl-6 text-heading2">
-              {doctor.philosophy}
-            </blockquote>
-            <InquiryButton variant="primary" className="self-start">
-              {dictionary.home.inquire.primaryCta.label}
-            </InquiryButton>
-          </Reveal>
-        </div>
+      <Container className="flex flex-col gap-10">
+        <DoctorDetails doctor={doctor} content={dictionary.aboutMedical} headingLevel={1} />
+        <InquiryButton variant="primary" className="self-start">
+          {dictionary.home.inquire.primaryCta.label}
+        </InquiryButton>
       </Container>
     </Section>
   );

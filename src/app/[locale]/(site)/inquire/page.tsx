@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ContactUs } from "@/components/sections/ContactUs";
+import { LocationHours } from "@/components/sections/LocationHours";
 import { InquiryAlternatives } from "@/components/InquiryAlternatives";
 import { AssetImage } from "@/components/ui/AssetImage";
 import { InquiryButton } from "@/components/ui/InquiryButton";
@@ -73,7 +73,7 @@ export default async function InquirePage({ params }: Props) {
           </div>
         </Container>
       </Section>
-      <ContactUs content={dictionary.contact} site={dictionary.site} ui={dictionary.ui.location} />
+      <LocationHours content={dictionary.home.location} clinic={dictionary.clinic} label={dictionary.uiParts.labels.location} />
     </>
   );
 }

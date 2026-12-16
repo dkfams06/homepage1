@@ -4,7 +4,14 @@
     "description": "Manage content and inquiries in one place.",
     "demo": "No-login demo · unrestricted CRUD",
     "notice": "Only sample data for this browser and language is stored. Changes do not affect the public site. Do not enter real personal data. Role permissions are design-only and are not enforced.",
-    "nav": {"dashboard": "Dashboard", "users": "Users", "service": "Services", "blog": "Blog", "inquire": "Inquiries", "roles": "Roles & permissions"},
+    "nav": {
+      "dashboard": "Dashboard",
+      "users": "Users",
+      "service": "Services",
+      "blog": "Blog",
+      "inquire": "Inquiries",
+      "roles": "Roles & permissions"
+    },
     "back": "View website",
     "language": "Admin language",
     "sample": "Demo user",
@@ -12,8 +19,18 @@
     "sampleBlog": "Sample blog content",
     "sampleInquiry": "Sample inquiry",
     "sampleBody": "Sample data for reviewing the admin interface.",
-    "roleNames": {"owner": "Administrator", "editor": "Content manager", "counselor": "Inquiry manager", "viewer": "Viewer"},
-    "actions": {"read": "Read", "create": "Create", "update": "Update", "delete": "Delete"},
+    "roleNames": {
+      "owner": "Administrator",
+      "editor": "Content manager",
+      "counselor": "Inquiry manager",
+      "viewer": "Viewer"
+    },
+    "actions": {
+      "read": "Read",
+      "create": "Create",
+      "update": "Update",
+      "delete": "Delete"
+    },
     "fields": {
       "title": "Name / title",
       "email": "Email",
@@ -91,39 +108,43 @@
     "statusFilter": "Filter by status"
   },
   "clinicEssentials": {
-    "heading": "Questions to ask the clinic before visiting",
-    "description": "Questions worth asking during consultation, grouped by topic.",
+    "heading": "What people ask before visiting",
+    "description": "Answers to common questions about anesthesia, follow-up and recovery rooms.",
     "groups": [
       {
         "id": "safety",
-        "title": "Safety arrangements",
-        "items": ["Who manages anesthesia, and what type is used?", "Which tests are done before surgery, and how are emergencies handled?"]
+        "title": "Anesthesia and tests",
+        "items": [
+          "Anesthesia is handled by Dr. Minho Jung, a board-certified anesthesiologist.",
+          "Pre-operative blood tests and an ECG confirm you are fit for surgery first."
+        ]
       },
       {
         "id": "aftercare",
-        "title": "Follow-up care",
-        "items": ["When and how often are follow-up checks?", "Who do I contact if a problem comes up after surgery?"]
+        "title": "Follow-up",
+        "items": [
+          "Your surgeon checks you the day after surgery and at 1 week, 1 month and 3 months.",
+          "Follow-up visits are free for one year after surgery, except for skin and injectable treatments."
+        ]
       },
       {
         "id": "space",
-        "title": "Clinic spaces",
-        "items": ["Where do consultation and recovery take place?", "Is the clinic accessible by wheelchair or stroller?"]
+        "title": "Recovery space",
+        "items": [
+          "There are four private recovery rooms and no inpatient ward.",
+          "The basement garage is free for 2 hours."
+        ]
       }
     ]
   },
   "aboutMedical": {
-    "heading": "Meet Our Medical Team",
-    "description": "Explore profiles and academic activities, from the lead physician to the wider team.",
-    "chief": "Lead Physician",
-    "team": "Meet the Team",
-    "teamDescription": "Select a profile to explore their background and academic activities.",
-    "notice": "Design preview only. These AI-generated fictional people are not our lead physician or affiliated doctors. Verified physician information will replace these previews.",
-    "details": "View full profile",
-    "close": "Close profile",
+    "heading": "Our doctors",
+    "description": "Two board-certified plastic surgeons and one board-certified anesthesiologist. Check their training, careers and conference work.",
+    "chief": "Medical Director",
+    "team": "Surgeons working with us",
     "education": "Education",
     "career": "Professional Experience",
-    "publications": "Publications & Academic Activities",
-    "liveSurgery": "Live Surgery"
+    "publications": "Publications & Academic Activities"
   },
   "legal": {
     "notice": "Official policies are being prepared",
@@ -158,10 +179,26 @@
     "subLabel": "Home",
     "toggle": "Homepage sections",
     "sections": [
-      {"id": "services", "label": "Treatments by concern"},
-      {"id": "philosophy", "label": "Our principles"},
-      {"id": "differences", "label": "Choosing a clinic"},
-      {"id": "contact", "label": "Contact"}
+      {
+        "id": "services",
+        "label": "Treatments"
+      },
+      {
+        "id": "doctors",
+        "label": "Doctors"
+      },
+      {
+        "id": "features",
+        "label": "How we work"
+      },
+      {
+        "id": "safety",
+        "label": "Safety"
+      },
+      {
+        "id": "location",
+        "label": "Hours & directions"
+      }
     ]
   },
   "contact": {
@@ -175,119 +212,181 @@
     "channelsLabel": "Contact and social channels",
     "floatingLabel": "Quick contact channels",
     "backToTop": "Back to top",
-    "channels": {"whatsapp": "WhatsApp", "kakao": "KakaoTalk", "instagram": "Instagram", "naver": "Naver", "phone": "Call us"}
+    "channels": {
+      "whatsapp": "WhatsApp",
+      "kakao": "KakaoTalk",
+      "instagram": "Instagram",
+      "naver": "Naver",
+      "phone": "Call us"
+    }
   },
   "meta": {
     "title": "LIAN Plastic Surgery | Eyes, Nose, Contouring, Lifting, Skin and Body",
-    "description": "Treatment areas at LIAN Plastic Surgery and what to check before a consultation. Covers eye, nose, facial contouring, lifting, skin and body procedures.",
+    "description": "Doctors, treatment areas, clinic hours and directions for LIAN Plastic Surgery (a fictional demo clinic). We mainly see revision eyelid surgery, eyelid surgery for middle-aged patients and revision rhinoplasty.",
     "ogLocale": "en_US"
   },
   "site": {
     "name": "LIAN Plastic Surgery",
     "nameEn": "LIAN Plastic Surgery",
     "tagline": "Eyes, nose, contouring, lifting, skin and body",
-    "phone": "",
+    "phone": "02-000-0000 (fictional number)",
     "phoneHref": "",
-    "address": "",
-    "addressDetail": "",
-    "parking": "",
-    "transit": [],
+    "address": "120 Lian-daero, Gangnam-gu, Seoul",
+    "addressDetail": "7F LIAN Medical Building (fictional address)",
+    "parking": "2 hours free in the basement garage",
+    "transit": [
+      "4-minute walk from Exit 3 of the fictional Lian Station"
+    ],
     "landmark": "",
-    "hours": [{"day": "Weekdays", "time": ""}, {"day": "Thursday", "time": ""}, {"day": "Saturday", "time": ""}, {"day": "Sunday & holidays", "time": ""}],
-    "business": {"ceo": "", "registration": "", "manager": ""},
-    "social": [{"label": "Instagram", "href": "#"}, {"label": "Naver Blog", "href": "#"}, {"label": "KakaoTalk", "href": "#"}]
+    "hours": [
+      {
+        "day": "Mon, Tue, Thu, Fri",
+        "time": "10:00 – 19:00"
+      },
+      {
+        "day": "Wed",
+        "time": "10:00 – 21:00 (evening hours)"
+      },
+      {
+        "day": "Sat",
+        "time": "10:00 – 16:00"
+      },
+      {
+        "day": "Sundays & holidays",
+        "time": "Closed"
+      }
+    ],
+    "business": {
+      "ceo": "Seojun Lee",
+      "registration": "000-00-00000 (fictional)",
+      "manager": ""
+    },
+    "social": [
+      {
+        "label": "Instagram",
+        "href": ""
+      },
+      {
+        "label": "Naver Blog",
+        "href": ""
+      },
+      {
+        "label": "KakaoTalk",
+        "href": ""
+      }
+    ]
   },
   "nav": [
-    {"subLabel": "Our clinic", "href": "/about"},
-    {"subLabel": "Treatments", "href": "/service"},
-    {"subLabel": "Insights", "href": "/blog"},
-    {"subLabel": "Contact", "href": "/inquire"}
+    {
+      "subLabel": "Our clinic",
+      "href": "/about"
+    },
+    {
+      "subLabel": "Treatments",
+      "href": "/service"
+    },
+    {
+      "subLabel": "Insights",
+      "href": "/blog"
+    },
+    {
+      "subLabel": "Contact",
+      "href": "/inquire"
+    }
   ],
   "home": {
-    "hero": {
-      "headline": ["Before your consultation,", "start with what to check"],
-      "description": "Each treatment area and the consultation steps, gathered in one place. Pick a procedure to see the concerns it addresses first.",
-      "primaryCta": {"label": "Request a consultation", "href": "#inquire"},
-      "secondaryCta": {"label": "See treatment areas", "href": "#services"},
-      "image": {"src": "/images/hero.png", "alt": "Close portrait of a woman resting among pink peonies in natural light"}
-    },
-    "philosophy": {
-      "heading": ["Before choosing a procedure,", "we check your proportions"],
-      "paragraphs": [
-        "The same procedure suits faces differently depending on face shape and skin thickness. In consultation we look at the proportions of your face and body first, then discuss methods.",
-        "We also talk about how you will look years from now. Recovery time and the aftercare schedule are agreed during consultation."
+    "visual": {
+      "label": "Eye & Nose Revision",
+      "headline": [
+        "The surgeon who consults you",
+        "also performs your surgery and follow-up"
       ],
-      "principles": ["We check facial and body proportions first", "Recovery and aftercare are planned during consultation"],
-      "cta": {"label": "About the clinic", "href": "/about"},
-      "image": {"src": "/images/philosophy.jpg", "alt": "A calm, naturally lit space prepared for a consultation"}
-    },
-    "services": {
-      "heading": "Pick the sentence closest to your concern",
-      "description": "It leads to the treatment guide for that area. If you are not sure where to start, pick what bothers you most."
-    },
-    "beforeAfter": {
-      "heading": "A comparison view using AI-generated images",
-      "description": "Two AI-generated variations of a fictional person. Move the slider to compare them. These are not a real patient or treatment results.",
-      "procedure": "Fictional eye comparison",
-      "timing": "AI generated · no clinical timeline",
-      "condition": "Matching fictional compositions",
-      "disclaimer": "AI illustration · not a real treatment result",
-      "cta": {"label": "Explore the illustrated comparison", "href": "/service/cases"},
-      "before": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI comparison image A · not a real patient"},
-      "after": {"src": "/images/ai-comparison-demo.jpg", "alt": "AI comparison image B · not a real patient"},
-      "isIllustration": true,
-      "notice": "AI illustration · not a real treatment result"
-    },
-    "differences": {
-      "heading": "Four things to check when choosing a clinic",
-      "items": [
+      "description": "We mainly see revision eyelid surgery, eyelid surgery for middle-aged patients and revision rhinoplasty. Follow-up visits are free for one year after surgery.",
+      "primaryCta": "Request a consultation",
+      "secondaryCta": "See clinic hours",
+      "slides": [
         {
-          "title": "Is the plan based on your proportions?",
-          "description": "See whether the clinic suggests a set shape or measures your facial and body proportions before planning."
-        },
-        {
-          "title": "Who consults and who operates?",
-          "description": "Ask whether the consulting doctor is the operating surgeon, and who handles follow-up checks."
-        },
-        {
-          "title": "How are tests and anesthesia handled?",
-          "description": "Check the pre-surgery tests and who manages anesthesia. Ask about emergency procedures as well."
-        },
-        {"title": "Is there a contact during recovery?", "description": "Before surgery, get the follow-up schedule and a contact for any problems."}
+          "alt": "At a consultation desk, a doctor points to a form with a pen while the person across the desk listens with hands folded"
+        }
       ],
-      "notice": "These are general points to check when choosing a clinic. Results and recovery vary by individual."
-    },
-    "process": {
-      "heading": "What to check at each step, from consultation to aftercare",
-      "description": "For each step, here is what is worth confirming with the clinic.",
-      "steps": [
-        {"id": "inquiry", "title": "Getting in touch", "description": "Check available contact channels and booking methods."},
-        {"id": "consultation", "title": "Clinical consultation", "description": "Confirm who provides consultations and which services are available."},
-        {"id": "plan", "title": "Planning and confirmation", "description": "Clarify the proposed procedure, timing, costs and precautions."},
-        {"id": "surgery", "title": "Surgery and treatment", "description": "Confirm assessment, anaesthesia arrangements and the treating physician."},
-        {"id": "aftercare", "title": "Follow-up and aftercare", "description": "Check follow-up scheduling, care coverage and contact options."}
+      "facts": [
+        "Your consulting surgeon operates",
+        "Free follow-up visits for one year",
+        "Open until 9 pm on Wednesdays"
       ],
-      "notice": "This outline describes the general flow. The stages and the time each one takes may differ depending on the procedure and your individual condition."
+      "skip": "Skip intro"
+    },
+    "quick": {
+      "heading": "Which area are you looking for?",
+      "description": "Choose an area to go to its treatment guide.",
+      "notes": {
+        "eyes": "Revision eyelid · Middle-age eyelid",
+        "nose": "Revision rhinoplasty",
+        "contour": "",
+        "lifting": "",
+        "skin": "",
+        "body": ""
+      }
+    },
+    "doctors": {
+      "heading": "Check who will perform your surgery",
+      "description": "Two board-certified plastic surgeons handle consultations and surgery. A board-certified anesthesiologist handles anesthesia.",
+      "more": "Meet the doctors"
+    },
+    "features": {
+      "heading": "One surgeon from consultation to one year after surgery",
+      "followUpHeading": "Follow-up schedule after surgery"
+    },
+    "safety": {
+      "heading": "What we check in the operating room",
+      "description": "On surgery days (Mon–Sat), Dr. Minho Jung handles anesthesia. There are four private recovery rooms and no inpatient ward."
+    },
+    "location": {
+      "heading": "Clinic hours and directions",
+      "description": "Open until 21:00 on Wednesdays.",
+      "addressTitle": "Directions",
+      "consult": "Request a consultation"
     },
     "team": {
-      "heading": "Medical team page draft",
-      "description": "The people below are AI-generated and are not real medical staff. They will be replaced once real profiles and photos are provided.",
-      "cta": {"label": "View fictional profiles", "href": "/about/doctors"}
+      "heading": "Doctors",
+      "description": "Check the specialty and career of the surgeon who will operate on you.",
+      "cta": {
+        "label": "Meet the doctors",
+        "href": "/about/doctors"
+      }
     },
     "inquire": {
-      "heading": ["Before your consultation,", "ask your questions"],
+      "heading": [
+        "Before your consultation,",
+        "ask your questions"
+      ],
       "description": "How consultations work and what to check before visiting.",
-      "primaryCta": {"label": "Request a quick consultation", "href": "#inquire"},
-      "secondaryCta": {"label": "Go to the inquiry page", "href": "/inquire"},
-      "image": {"src": "/images/inquire.jpg", "alt": "A relaxed conversation in a warmly lit setting"},
+      "primaryCta": {
+        "label": "Request a quick consultation",
+        "href": "#inquire"
+      },
+      "secondaryCta": {
+        "label": "Go to the inquiry page",
+        "href": "/inquire"
+      },
+      "image": {
+        "src": "",
+        "alt": "A relaxed conversation in a warmly lit setting"
+      },
       "phoneLabel": "Call us",
       "responseNotice": "Online consultation requests are not open yet."
     },
-    "blog": {"heading": "Read before your consultation", "cta": {"label": "View all articles", "href": "/blog"}}
+    "blog": {
+      "heading": "Read before your consultation",
+      "cta": {
+        "label": "View all articles",
+        "href": "/blog"
+      }
+    }
   },
   "faq": {
     "heading": "Frequently asked questions",
-    "description": "Common questions before a consultation.",
+    "description": "The questions our surgeons hear most in consultations.",
     "linkLabel": "Read the FAQ",
     "groups": [
       {
@@ -295,57 +394,51 @@
         "label": "Consultation",
         "items": [
           {
-            "id": "prepare",
-            "question": "What should I bring to a consultation?",
-            "answer": "Write down your questions and the look you want. Mention any previous surgery records or medication you take."
+            "id": "revision",
+            "question": "Can I consult about surgery done at another clinic?",
+            "answer": "Yes. Bring your previous surgical records and we will give you a written plan with incision sites and an expected recovery schedule."
+          },
+          {
+            "id": "price",
+            "question": "How do I find out the cost?",
+            "answer": "We don't publish prices for non-covered treatments on this site. Once an exam settles the surgical method, we explain the cost in the consultation."
           }
         ]
       },
       {
         "id": "procedure",
-        "label": "Surgery and treatment",
+        "label": "Surgery and anesthesia",
         "items": [
           {
-            "id": "revision",
-            "question": "Can I consult about surgery performed at another clinic?",
-            "answer": "Bring records of the previous surgery. Knowing the method used helps assess whether revision is possible."
+            "id": "scar",
+            "question": "Will there be a scar?",
+            "answer": "Surgery with an incision leaves a scar. We explain where it will be and how much it fades over time during the consultation."
           },
           {
-            "id": "guardian",
-            "question": "Does someone need to accompany me on the day?",
-            "answer": "After sedation or general anesthesia, driving or going home alone on the same day may be difficult. Ask your doctor whether a companion is needed when planning the procedure."
+            "id": "anesthesia",
+            "question": "What kind of anesthesia is used?",
+            "answer": "We choose local, sedation or general anesthesia by the extent of surgery, and confirm you are fit for it with pre-operative blood tests and an ECG."
+          },
+          {
+            "id": "result",
+            "question": "What if I'm not happy with the result?",
+            "answer": "We first watch how you recover. Whether a revision is needed is decided by an exam after you have fully healed."
           }
         ]
       },
       {
         "id": "recovery",
-        "label": "Recovery and care",
+        "label": "Recovery",
         "items": [
-          {
-            "id": "downtime",
-            "question": "How long until I can return to my routine?",
-            "answer": "It depends on the procedure and your condition. In consultation, ask separately when you can return to work and when you can exercise."
-          },
           {
             "id": "swelling",
-            "question": "How are swelling and bruising managed?",
-            "answer": "Follow individual instructions from your treating team. This page does not provide treatment instructions."
-          }
-        ]
-      },
-      {
-        "id": "cost",
-        "label": "Cost",
-        "items": [
-          {
-            "id": "estimate",
-            "question": "How is the cost determined?",
-            "answer": "Cost depends on the surgical method and type of anesthesia. Ask for an itemized list of what the estimate includes."
+            "question": "When does the swelling go down?",
+            "answer": "It varies by surgery and person. After eyelid surgery the main swelling usually goes down in 1–2 weeks, and it takes a few months to look natural."
           },
           {
-            "id": "additional",
-            "question": "Are there additional costs after surgery?",
-            "answer": "Before surgery, check whether revision and additional test costs are included in the estimate."
+            "id": "work",
+            "question": "When can I go back to work?",
+            "answer": "It depends on the surgery and your work. Once the method is decided in the consultation, we give you a plan for it."
           }
         ]
       }
@@ -357,111 +450,143 @@
       "id": "eyes",
       "name": "Eye Surgery",
       "nameEn": "Eyes",
-      "lead": "Natural-adhesion eyelid surgery",
-      "quote": "My eyes look small and heavy",
-      "description": "We consider eye direction, lid thickness, and the distance between brow and eye before defining a crease.",
-      "concerns": ["Tired-looking eyes", "Asymmetry", "Revision", "Ptosis"],
-      "image": "/images/category-eyes.jpg",
+      "lead": "Seen by Medical Director Seojun Lee",
+      "description": "We mainly see revision eyelid surgery and eyelid surgery for middle-aged patients, such as upper blepharoplasty and sub-brow lift. For revisions, we review your previous records and give you a written surgical plan.",
+      "concerns": [
+        "Revision eyelid surgery",
+        "Upper blepharoplasty",
+        "Sub-brow lift"
+      ],
+      "image": "",
       "href": "/service/eyes"
     },
     {
       "id": "nose",
       "name": "Rhinoplasty",
       "nameEn": "Nose",
-      "lead": "Personalized bridge and tip refinement",
-      "quote": "My nose looks flat from the side",
-      "description": "We look at the front and side profile together to set bridge height and tip shape.",
-      "concerns": ["Low bridge", "Wide tip", "Deviated nose", "Revision"],
-      "image": "/images/category-nose.jpg",
+      "lead": "Seen by Dr. Jian Park",
+      "description": "We mainly see revision rhinoplasty. The surgeon who consults you also performs your surgery and follow-up.",
+      "concerns": [
+        "Revision rhinoplasty"
+      ],
+      "image": "",
       "href": "/service/nose"
     },
     {
       "id": "contour",
       "name": "Facial Contour",
       "nameEn": "Contour",
-      "lead": "Cheekbone and jaw contouring",
-      "quote": "My face looks wide and angular",
-      "description": "We consider bone size, face length and soft tissue together to set the scope of surgery.",
-      "concerns": ["Wide face", "Angular jaw", "Prominent cheekbones", "Asymmetry"],
-      "image": "/images/category-contour.jpg",
+      "lead": "Seen by Dr. Jian Park",
+      "description": "The surgeon who consults you also performs your surgery and follow-up. A board-certified anesthesiologist manages anesthesia separately.",
+      "concerns": [],
+      "image": "",
       "href": "/service/contour"
     },
     {
       "id": "lifting",
       "name": "Lifting",
       "nameEn": "Lifting",
-      "lead": "Facelift and thread lifting",
-      "quote": "My jawline sags and I look tired",
-      "description": "We identify whether laxity comes from skin, volume, or deeper tissue before choosing an approach.",
-      "concerns": ["Smile lines", "Jawline laxity", "Volume loss", "Neck lines"],
-      "image": "/images/category-lifting.jpg",
+      "lead": "",
+      "description": "Your surgeon examines you during the consultation and then decides on the method.",
+      "concerns": [],
+      "image": "",
       "href": "/service/lifting"
     },
     {
       "id": "skin",
       "name": "Skin & Injectables",
       "nameEn": "Skin",
-      "lead": "Laser and injectable treatments",
-      "quote": "My skin tone and texture are uneven",
-      "description": "Downtime and your return to daily life guide the intensity and sequence of care.",
-      "concerns": ["Pigmentation", "Pores", "Fine lines", "Elasticity"],
-      "image": "/images/category-skin.jpg",
+      "lead": "",
+      "description": "Skin and injectable treatments are not covered by the free one-year follow-up after surgery.",
+      "concerns": [],
+      "image": "",
       "href": "/service/skin"
     },
     {
       "id": "body",
       "name": "Body",
       "nameEn": "Body",
-      "lead": "Individualized body contouring",
-      "quote": "One area won't slim down even with exercise",
-      "description": "We check fat distribution by area and decide where to reduce and where to keep.",
-      "concerns": ["Abdomen", "Thighs", "Upper arms", "Post-pregnancy shape"],
-      "image": "/images/category-body.jpg",
+      "lead": "",
+      "description": "Your surgeon examines you during the consultation and then decides on the method.",
+      "concerns": [],
+      "image": "",
       "href": "/service/body"
     }
   ],
   "doctors": [
     {
       "id": "doctor-1",
-      "name": "Fictional person 1",
-      "role": "AI fictional person · not an actual clinician",
-      "education": [],
-      "career": [],
-      "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.",
-      "image": "/images/ai-doctor-demo-1.jpg",
+      "name": "Seojun Lee",
+      "role": "Medical Director · Board-certified plastic surgeon · MD, PhD",
+      "education": [
+        "2011 Graduated, Virtual University College of Medicine",
+        "2016 Completed plastic surgery residency, Virtual University Hospital"
+      ],
+      "career": [
+        "2016–2021 Clinical fellow in plastic surgery, Virtual University Hospital",
+        "2021– Medical Director, LIAN Plastic Surgery",
+        "Member, Korean Society of Plastic and Reconstructive Surgeons (fictional)"
+      ],
+      "publications": [
+        "2019 Conference talk: “Deciding incision range by upper-eyelid skin laxity” (fictional)",
+        "2020 Paper: “Adhesion release range and line stability in revision double-eyelid surgery” (fictional)"
+      ],
+      "specialties": [
+        "Eyelid surgery",
+        "Revision eyelid surgery",
+        "Middle-age eyelid surgery"
+      ],
+      "philosophy": "“Your eyes and the eyes in that photo have a different structure, so they won't come out the same. But this much is possible.”",
+      "image": "",
       "href": "/about/doctors/doctor-1",
-      "imageAlt": "AI fictional person · not an actual clinician 1"
+      "imageAlt": ""
     },
     {
       "id": "doctor-2",
-      "name": "Fictional person 2",
-      "role": "AI fictional person · not an actual clinician",
-      "education": [],
-      "career": [],
-      "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.",
-      "image": "/images/ai-doctor-demo-2.jpg",
+      "name": "Jian Park",
+      "role": "Surgeon · Board-certified plastic surgeon",
+      "education": [
+        "2013 Graduated, Virtual University College of Medicine",
+        "2018 Completed plastic surgery residency, Virtual University Hospital"
+      ],
+      "career": [
+        "2018–2022 Director, Virtual Plastic Surgery",
+        "2022– Surgeon, LIAN Plastic Surgery",
+        "Member, Korean Society of Plastic and Reconstructive Surgeons (fictional)"
+      ],
+      "publications": [
+        "2021 Conference talk: “Reconstructing tip support with autologous rib cartilage” (fictional)"
+      ],
+      "specialties": [
+        "Rhinoplasty",
+        "Revision rhinoplasty",
+        "Facial contouring"
+      ],
+      "philosophy": "“Revisions are trickier than a first surgery. If you have records from your previous surgery, please bring them.”",
+      "image": "",
       "href": "/about/doctors/doctor-2",
-      "imageAlt": "AI fictional person · not an actual clinician 2"
+      "imageAlt": ""
     },
     {
       "id": "doctor-3",
-      "name": "Fictional person 3",
-      "role": "AI fictional person · not an actual clinician",
-      "education": [],
-      "career": [],
+      "name": "Minho Jung",
+      "role": "Anesthesiologist · Board-certified anesthesiologist",
+      "education": [
+        "2012 Graduated, Virtual University College of Medicine",
+        "2017 Completed anesthesiology residency, Virtual University Hospital"
+      ],
+      "career": [
+        "2023– Dedicated anesthesiologist, LIAN Plastic Surgery"
+      ],
       "publications": [],
-      "liveSurgery": [],
-      "specialties": [],
-      "philosophy": "A fictional person used to preview the profile design. No real education, experience or specialist qualifications are represented.",
-      "image": "/images/ai-doctor-demo-3.jpg",
+      "specialties": [
+        "Anesthesia",
+        "Pain management"
+      ],
+      "philosophy": "On surgery days (Mon–Sat) he stays in the operating room and handles anesthesia.",
+      "image": "",
       "href": "/about/doctors/doctor-3",
-      "imageAlt": "AI fictional person · not an actual clinician 3"
+      "imageAlt": ""
     }
   ],
   "posts": [
@@ -471,7 +596,7 @@
       "title": "How are eyelid surgery methods selected?",
       "excerpt": "Incisional and non-incisional methods are chosen by eyelid thickness and how much the skin has loosened.",
       "date": "2026-08-28",
-      "image": "/images/blog-1.jpg",
+      "image": "",
       "href": "/blog/post-1",
       "imageAlt": "Guide to choosing an eyelid surgery method"
     },
@@ -497,7 +622,8 @@
     }
   ],
   "ui": {
-    "header": {"demoNotice": "Demo site. LIAN Plastic Surgery, its doctors, address and contact details are fictional.", 
+    "header": {
+      "demoNotice": "Demo site. LIAN Plastic Surgery, its doctors, address and contact details are fictional.",
       "skip": "Skip to main content",
       "mainNav": "Main navigation",
       "mobileNav": "Mobile navigation",
@@ -506,7 +632,12 @@
       "openMenu": "Open menu",
       "closeMenu": "Close menu",
       "language": "Select language",
-      "languages": {"ko": "한국어", "en": "English", "zh": "简体中文", "ja": "日本語"}
+      "languages": {
+        "ko": "한국어",
+        "en": "English",
+        "zh": "简体中文",
+        "ja": "日本語"
+      }
     },
     "footer": {
       "menu": "Menu",
@@ -519,8 +650,15 @@
       "disclaimer": "The medical information on this site is general guidance and does not replace diagnosis or treatment. Results and side effects vary by individual; consult a qualified specialist.",
       "contactLink": "Contact details"
     },
-    "mobileCta": {"phone": "Call", "directions": "Directions", "consult": "Consultation"},
-    "inquiryBar": {"regionLabel": "Quick consultation bar", "dismissLabel": "Close consultation bar"},
+    "mobileCta": {
+      "phone": "Call",
+      "directions": "Directions",
+      "consult": "Consultation"
+    },
+    "inquiryBar": {
+      "regionLabel": "Quick consultation bar",
+      "dismissLabel": "Close consultation bar"
+    },
     "quickInquiry": {
       "dialogLabel": "Quick consultation request",
       "title": "Request a consultation",
@@ -532,7 +670,11 @@
       "category": "Area of interest",
       "categoryEmpty": "I have not decided yet",
       "method": "Preferred contact",
-      "methods": ["Phone", "KakaoTalk", "In-person visit"],
+      "methods": [
+        "Phone",
+        "KakaoTalk",
+        "In-person visit"
+      ],
       "message": "Message",
       "optional": "Optional",
       "messagePlaceholder": "Tell us briefly what you would like to discuss",
@@ -540,18 +682,18 @@
       "consentDetail": "The items collected and retention period will be listed once the privacy policy is published and requests open.",
       "details": "View details"
     },
-    "services": {"tabLabel": "Treatment categories", "concerns": "Common concerns", "detailsSuffix": "Learn more", "imageSuffix": "representative image"},
-    "beforeAfter": {
-      "before": "Concept A",
-      "after": "Concept B",
-      "sliderLabel": "Adjust the Before and After comparison",
-      "valueText": "Before {before} percent, After {after} percent visible",
-      "status": "Before {before}% · After {after}% visible",
-      "procedure": "Comparison",
-      "timing": "Production",
-      "condition": "Image basis"
+    "services": {
+      "tabLabel": "Treatment categories",
+      "concerns": "Common concerns",
+      "detailsSuffix": "Learn more",
+      "imageSuffix": "representative image"
     },
-    "location": {"hours": "Clinic hours", "parking": "Parking", "transit": "Public transit", "consult": "Consultation"}
+    "location": {
+      "hours": "Clinic hours",
+      "parking": "Parking",
+      "transit": "Public transit",
+      "consult": "Consultation"
+    }
   },
   "clinic": {
     "doctors": [
@@ -727,7 +869,8 @@
       "features": "Why LIAN",
       "safety": "Safety System",
       "location": "Location & Hours",
-      "process": "Follow-up"
+      "process": "Follow-up",
+      "services": "Treatments"
     }
   }
 }

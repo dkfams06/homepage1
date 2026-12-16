@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
-import { Hero } from "@/components/sections/Hero";
-import { ConcernCards } from "@/components/sections/ConcernCards";
-import { Philosophy } from "@/components/sections/Philosophy";
-import { Differences } from "@/components/sections/Differences";
-import { Process } from "@/components/sections/Process";
-import { InquireCta } from "@/components/sections/InquireCta";
-import { ContactUs } from "@/components/sections/ContactUs";
+import { MainVisual } from "@/components/sections/MainVisual";
+import { QuickServices } from "@/components/sections/QuickServices";
+import { HomeDoctors } from "@/components/sections/HomeDoctors";
+import { HomeFeatures } from "@/components/sections/HomeFeatures";
+import { HomeSafety } from "@/components/sections/HomeSafety";
+import { LocationHours } from "@/components/sections/LocationHours";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { absoluteUrl, pageMetadata, schemaIds, siteUrl } from "@/lib/seo";
@@ -26,6 +25,7 @@ export default async function Home({ params }: Props) {
   if (!isLocale(locale)) notFound();
 
   const dictionary = await getDictionary(locale);
+  const labels = dictionary.uiParts.labels;
 
   // 확인된 정보(기관명·사이트 주소)만 넣는다. 주소·전화·평점은 확정 전까지 생략.
   const jsonLd = {
@@ -61,18 +61,17 @@ export default async function Home({ params }: Props) {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <Hero content={dictionary.home.hero} locale={locale} />
-      <ConcernCards
-        content={dictionary.home.services}
+      <MainVisual content={dictionary.home.visual} name={dictionary.site.nameEn.split(" ")[0]} />
+      <QuickServices
+        content={dictionary.home.quick}
         categories={dictionary.categories}
-        ui={dictionary.ui.services}
+        label={labels.services}
         locale={locale}
       />
-      <Philosophy content={dictionary.home.philosophy} locale={locale} />
-      <Differences content={dictionary.home.differences} />
-      <Process content={dictionary.home.process} />
-      <InquireCta content={dictionary.home.inquire} site={dictionary.site} locale={locale} />
-      <ContactUs content={dictionary.contact} site={dictionary.site} ui={dictionary.ui.location} />
+      <HomeDoctors content={dictionary.home.doctors} doctors={dictionary.clinic.doctors} label={labels.doctors} locale={locale} />
+      <HomeFeatures content={dictionary.home.features} clinic={dictionary.clinic} label={labels.features} />
+      <HomeSafety content={dictionary.home.safety} items={dictionary.clinic.safety} label={labels.safety} />
+      <LocationHours content={dictionary.home.location} clinic={dictionary.clinic} label={labels.location} />
     </>
   );
 }
