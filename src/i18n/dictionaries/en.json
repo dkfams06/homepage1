@@ -205,7 +205,6 @@
   ],
   "home": {
     "hero": {
-      "video": {"src": "/videos/hero.mp4", "pause": "Pause video", "play": "Play video"},
       "headline": ["Before your consultation,", "start with what to check"],
       "description": "Each treatment area and the consultation steps, gathered in one place. Pick a procedure to see the concerns it addresses first.",
       "primaryCta": {"label": "Request a consultation", "href": "#inquire"},

@@ -169,7 +169,6 @@
   ],
   "home": {
     "hero": {
-      "video": {"src": "/videos/hero.mp4", "pause": "暂停视频", "play": "播放视频"},
       "headline": ["整形咨询之前，", "先整理需要确认的事项"],
       "description": "按诊疗领域整理了说明和咨询流程。选择感兴趣的项目，可以先查看相关困扰。",
       "primaryCta": {"label": "申请咨询", "href": "#inquire"},

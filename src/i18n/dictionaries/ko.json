@@ -193,7 +193,6 @@
   ],
   "home": {
     "hero": {
-      "video": {"src": "/videos/hero.mp4", "pause": "영상 일시정지", "play": "영상 재생"},
       "headline": ["성형 상담 전에", "확인할 것부터 정리했습니다"],
       "description": "진료 분야별 설명과 상담 진행 순서를 한곳에 모았습니다. 관심 있는 시술을 고르면 관련 고민부터 볼 수 있습니다.",
       "primaryCta": {"label": "상담 신청하기", "href": "#inquire"},

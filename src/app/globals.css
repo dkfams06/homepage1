@@ -161,6 +161,60 @@
   }
 }
 
+/* 히어로 첫 등장 — 페이지를 열 때 한 번만 움직인다. 모션 감소 설정에서는 아래 규칙으로 즉시 끝난다. */
+@layer utilities {
+  .hero-rise {
+    animation: hero-rise 0.9s var(--ease-soft) both;
+  }
+  .hero-unveil {
+    animation: hero-unveil 1.3s var(--ease-soft) both;
+  }
+  .hero-settle {
+    animation: hero-settle 2.6s var(--ease-soft) both;
+  }
+  .hero-delay-0 {
+    animation-delay: 0.1s;
+  }
+  .hero-delay-1 {
+    animation-delay: 0.25s;
+  }
+  .hero-delay-2 {
+    animation-delay: 0.4s;
+  }
+  .hero-delay-3 {
+    animation-delay: 0.55s;
+  }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.5em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes hero-unveil {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes hero-settle {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
 /* §11 접근성 — 사용자의 모션 감소 설정을 존중한다 */
 @media (prefers-reduced-motion: reduce) {
   html {

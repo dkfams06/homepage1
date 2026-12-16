@@ -78,20 +78,20 @@ export function Header({
           <Link
             href={`/${locale}`}
             className={`text-heading2 transition-colors ${
-              solid ? "text-ink" : "text-white"
+              "text-ink"
             }`}
           >
             {site.nameEn.split(" ")[0]}
           </Link>
 
           <nav aria-label={ui.mainNav} className="hidden items-center gap-5 xl:gap-9 lg:flex">
-            <HomeNavigation locale={locale} content={homeNavigation} solid={solid} />
+            <HomeNavigation locale={locale} content={homeNavigation} />
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={localizeHref(locale, item.href)}
                 className={`flex min-h-11 items-center text-label1 font-medium transition-colors ${
-                  solid ? "text-ink hover:text-brand" : "text-white/90 hover:text-white"
+                  "text-ink hover:text-brand"
                 }`}
               >
                 {item.subLabel}
@@ -108,7 +108,7 @@ export function Header({
                 aria-haspopup="menu"
                 aria-label={ui.language}
                 className={`flex min-h-11 items-center gap-1.5 px-2 text-caption2 transition-colors ${
-                  solid ? "text-ink-muted hover:text-ink" : "text-white/80 hover:text-white"
+                  "text-ink-muted hover:text-ink"
                 }`}
               >
                 {locale.toUpperCase()}
@@ -147,7 +147,7 @@ export function Header({
             <AvailableLink
               href={site.phoneHref}
               className={`hidden text-label2 transition-colors md:block ${
-                solid ? "text-ink-muted hover:text-ink" : "text-white/80 hover:text-white"
+                "text-ink-muted hover:text-ink"
               }`}
             >
               {site.phone}
@@ -166,7 +166,7 @@ export function Header({
               aria-controls="mobile-menu"
               aria-label={menuOpen ? ui.closeMenu : ui.openMenu}
               className={`-mr-2 flex size-11 flex-col items-center justify-center gap-1.5 lg:hidden ${
-                solid ? "text-ink" : "text-white"
+                "text-ink"
               }`}
             >
               <span
