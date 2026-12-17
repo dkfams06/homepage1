@@ -1,35 +1,33 @@
 @import "tailwindcss";
+@import "./dg.css";
 
 /* ---------------------------------------------------------------
-   디자인 토큰 — AGENTS.md Design rules
-   색: 크림 바탕, 짙은 갈색 강조 섹션, 브랜드 갈색 #5A4636
-   글꼴: 나눔바른고딕(본문·제목), Oswald(영문 이름표)
-   글자: 몽타주 타이포 체계 (packages/theme/src/theme/typography)
-   값을 바꿀 때는 references/design-system.md 표도 함께 고친다.
+   디자인 토큰 — 담결성형외과 레퍼런스(docs/reference/damgyeol)를 따른다.
+   색: 흰 바탕, 따뜻한 회색 보조 바탕, 네이비 차콜 강조 #2D3A49
+   글꼴: Pretendard(본문·제목), Cormorant Garamond(영문 세리프 문장)
+   화면 대부분은 src/app/dg.css의 .dg 클래스로 그린다. 아래 토큰은 Tailwind로 그린 하위 페이지용이다.
    --------------------------------------------------------------- */
 @theme {
-  --color-bg: #fbf8f3;
-  --color-bg-alt: #f3ece1;
+  --color-bg: #ffffff;
+  --color-bg-alt: #f7f6f3;
   --color-surface: #ffffff;
-  --color-ink: #1f1a16;
-  --color-ink-muted: #5a5048;
-  --color-ink-subtle: #6b6158;
-  --color-line: #e6dccd;
-  --color-line-strong: #c9bba7;
-  --color-brand: #5a4636;
-  --color-brand-strong: #43342a;
-  --color-brand-tint: #efe6d9;
-  /* 짙은 강조 섹션과 그 위의 글자색. 두 섹션 연속으로 쓰지 않는다. */
-  --color-deep: #3b3029;
-  --color-on-deep: #fbf8f3;
-  --color-on-deep-muted: #cfc3b4;
-  /* 상태 색. 크림 바탕 모두에서 4.5:1 이상 */
+  --color-ink: #262626;
+  --color-ink-muted: #5b636e;
+  --color-ink-subtle: #6b7079;
+  --color-line: #e6e3dd;
+  --color-line-strong: #c9c4bb;
+  --color-brand: #2d3a49;
+  --color-brand-strong: #1f2731;
+  --color-brand-tint: #e9ecef;
+  --color-deep: #1f2731;
+  --color-on-deep: #ffffff;
+  --color-on-deep-muted: #c9d2dc;
   --color-negative: #b3261e;
-  --color-positive: #0b6b2b;
+  --color-positive: #2e7d4f;
 
-  --font-sans: "나눔바른고딕", "NanumBarunGothic", "Apple SD Gothic Neo", "Malgun Gothic", ui-sans-serif, system-ui, sans-serif;
-  /* 섹션 제목 위 영문 이름표 전용 */
-  --font-label: "Oswald", var(--font-sans);
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-label: var(--font-sans);
+  --font-serif: "Cormorant Garamond", "Times New Roman", serif;
 
   /* Tailwind 기본 글자 크기를 지우고 몽타주 토큰만 남긴다. */
   --text-*: initial;
@@ -102,7 +100,7 @@
   html {
     scroll-behavior: smooth;
     /* 고정 헤더 높이만큼 앵커 오프셋 */
-    scroll-padding-top: 7rem;
+    scroll-padding-top: 6rem;
     /* 하단 고정 상담 바가 포커스된 요소를 가리지 않게 한다 */
     scroll-padding-bottom: var(--inquiry-bar-h, 0px);
   }
@@ -115,11 +113,13 @@
 
   /* 중국어는 한자 자형이 맞도록 시스템 간체 글꼴을 먼저 쓴다. */
 
-  html[lang="ja"] body {
+  html[lang="ja"] body,
+  html[lang="ja"] .dg {
     font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans JP", var(--font-sans);
   }
 
-  html[lang="zh"] body {
+  html[lang="zh"] body,
+  html[lang="zh"] .dg {
     font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", var(--font-sans);
   }
 

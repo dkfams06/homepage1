@@ -176,10 +176,10 @@ Q30. 바탕색
   1) 흰색과 연회색
   2) 따뜻한 크림색
   3) 어두운 색
-답: 2
+답: 1
 
 Q31. 병원 대표 색(색 코드를 알면 적어 주세요. 모르면 "로고 색"이라고 적어 주세요)
-답: #5A4636
+답: #2D3A49
 
 Q32. 큰 제목 글꼴
   1) 고딕(깔끔한 글꼴)
@@ -238,16 +238,16 @@ Q43. 공용 컴포넌트 폴더(기본: src/components/ui)
 답: src/components/ui
 
 Q44. 디자인 시스템 문서 경로(기본: docs/design-system.md)
-답: .agents/skills/homepage-design-system/references/design-system.md
+답: docs/reference/damgyeol
 
 Q45. 본문 글꼴(기본: Pretendard)
-답: 나눔바른고딕
+답: Pretendard
 
 Q46. 영문 이름표 글꼴(기본: Oswald)
-답: Oswald
+답: Pretendard
 
 Q47. 명조 제목 글꼴(기본: Noto Serif KR)
-답: Noto Serif KR
+답: Cormorant Garamond
 
 Q48. 작업 브랜치와 배포 방식(기본: main에서 작업하고 main에 푸시하면 운영에 배포)
 답: main에서 바로 작업한다. 기능 브랜치를 만들지 않는다. main에 푸시하면 Vercel이 운영(www.lianclinic.shop)에 배포하므로 푸시 전에 확인을 받는다.
@@ -257,9 +257,6 @@ Q49. 변경 뒤 실행할 검사 명령(기본: npm run lint, npm run build)
 
 Q50. 추가 프로젝트 규칙(한 줄에 하나)
 답:
-- UI, UX, 레이아웃, 컴포넌트, 반응형, 접근성, 화면 검토 변경에는 저장소 스킬 `$homepage-design-system`을 쓴다.
+- 화면을 고칠 때는 먼저 `docs/reference/damgyeol/`의 같은 부분을 열어 보고 그대로 맞춘다.
+- 시연용 표시는 `ui.header.demoNotice` 문구로 모든 페이지 맨 위에 둔다.
 - 이미지 기획, 생성, 수정, 검토, 배치에는 `$homepage-image-generation`을 쓴다.
-- 시연용 표시는 `ui.header.demoNotice` 문구로 헤더 맨 위에 둔다.
-- 일본어·중국어 페이지의 본문 글꼴은 각 언어의 시스템 고딕 글꼴로 대체한다(나눔바른고딕에 가나가 없다).
-- 외부 디자인 시스템(몽타주, SEED)은 패키지를 설치하지 않고 수치와 패턴만 참고한다. 동작만 담당하는 headless 라이브러리는 예외로 한다.
-- 아이콘은 `src/components/ui/icons.ts`를 거쳐 쓴다. 글자 크기 토큰은 몽타주 타이포 체계(display~caption)를 옮긴 것이다.

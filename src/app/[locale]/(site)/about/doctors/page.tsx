@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DoctorCard } from "@/components/ui/DoctorCard";
-import { PageHero } from "@/components/ui/PageHero";
-import { Container, Section } from "@/components/ui/Section";
+import { DoctorDetail } from "@/components/dg/DoctorDetail";
+import { JsonLd } from "@/components/JsonLd";
 import { getDictionary } from "@/i18n/dictionaries";
 import { isLocale, localizeHref } from "@/i18n/config";
-import { JsonLd } from "@/components/JsonLd";
 import { pageGraph, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -18,49 +16,45 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata({
     locale,
     path: "/about/doctors",
-    title: `${dictionary.home.team.heading} | ${dictionary.site.name}`,
-    description: dictionary.home.team.description,
+    title: `${dictionary.dg.labels.doctors} | ${dictionary.site.name}`,
+    description: dictionary.dg.doctorsPage.lead,
     dictionary,
   });
 }
 
+/** 의료진 페이지. 레퍼런스 docs/reference/damgyeol/doctors.html 과 같은 구성이다. */
 export default async function DoctorsPage({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const dictionary = await getDictionary(locale);
+  const { dg } = dictionary;
 
   return (
     <>
       <JsonLd data={pageGraph({
         locale,
         path: "/about/doctors",
-        name: dictionary.home.team.heading,
+        name: dg.labels.doctors,
         homeName: dictionary.site.name,
-        crumbs: [
-          { name: dictionary.nav[0].subLabel, path: "/about" },
-          { name: dictionary.home.team.heading, path: "/about/doctors" },
-        ],
+        crumbs: [{ name: dg.labels.doctors, path: "/about/doctors" }],
       })} />
-      <PageHero
-        heading={dictionary.home.team.heading}
-        description={dictionary.home.team.description}
-      />
-      <Section tone="base">
-        <Container>
-          <ul className="grid gap-6 md:grid-cols-3">
-            {dictionary.doctors.map((doctor, index) => {
-              const card = dictionary.clinic.doctors[index];
-              return (
-                <li key={doctor.id}>
-                  <Link href={localizeHref(locale, doctor.href)} className="block h-full transition-colors hover:text-brand">
-                    <DoctorCard {...card} />
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        </Container>
-      </Section>
+      <div className="page-head">
+        <div className="container">
+          <ol className="breadcrumb">
+            <li><Link href={localizeHref(locale, "/")}>{dg.labels.home}</Link></li>
+            <li aria-current="page">{dg.labels.doctors}</li>
+          </ol>
+          <h1>{dg.doctorsPage.title}</h1>
+          <p className="lead">{dg.doctorsPage.lead}</p>
+        </div>
+      </div>
+      <div className="section" style={{ paddingTop: 80 }}>
+        <div className="container">
+          {dg.doctors.map((doctor) => (
+            <DoctorDetail key={doctor.id} doctor={doctor} page={dg.doctorsPage} aiExample={dg.labels.aiExample} />
+          ))}
+        </div>
+      </div>
     </>
   );
 }

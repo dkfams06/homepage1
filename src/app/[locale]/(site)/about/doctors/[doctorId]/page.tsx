@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { DoctorDetails } from "@/components/DoctorDetails";
-import { InquiryButton } from "@/components/ui/InquiryButton";
-import { Container, Section } from "@/components/ui/Section";
-import { getDictionary } from "@/i18n/dictionaries";
-import { isLocale } from "@/i18n/config";
+import { DoctorDetail } from "@/components/dg/DoctorDetail";
 import { JsonLd } from "@/components/JsonLd";
+import { getDictionary } from "@/i18n/dictionaries";
+import { isLocale, localizeHref } from "@/i18n/config";
 import { doctorIds, pageGraph, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string; doctorId: string }> };
@@ -20,45 +19,52 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, doctorId } = await params;
   if (!isLocale(locale)) return {};
   const dictionary = await getDictionary(locale);
-  const doctor = dictionary.doctors.find((item) => item.id === doctorId);
+  const doctor = dictionary.dg.doctors.find((item) => item.id === doctorId);
   if (!doctor) return {};
   return pageMetadata({
     locale,
     path: `/about/doctors/${doctorId}`,
     title: `${doctor.name} | ${dictionary.site.name}`,
-    // 세 프로필의 안내 문구가 같아 이름·역할을 앞에 붙여 페이지별로 구분한다.
-    description: `${doctor.name} · ${doctor.role}. ${doctor.philosophy}`,
+    description: `${doctor.role} ${doctor.name} · ${doctor.credential}. ${doctor.intro[0]}`,
     dictionary,
   });
 }
 
+/** 의사 한 명의 프로필. 의료진 페이지와 같은 블록을 쓴다. */
 export default async function DoctorPage({ params }: Props) {
   const { locale, doctorId } = await params;
   if (!isLocale(locale)) notFound();
   const dictionary = await getDictionary(locale);
-  const doctor = dictionary.doctors.find((item) => item.id === doctorId);
+  const { dg } = dictionary;
+  const doctor = dg.doctors.find((item) => item.id === doctorId);
   if (!doctor) notFound();
 
-  // 가상 인물이므로 Physician 구조화 데이터는 넣지 않는다(실제 의료진 확정 후 추가).
   return (
-    <Section tone="alt" className="pt-32 md:pt-40">
+    <>
       <JsonLd data={pageGraph({
         locale,
         path: `/about/doctors/${doctorId}`,
         name: doctor.name,
         homeName: dictionary.site.name,
         crumbs: [
-          { name: dictionary.nav[0].subLabel, path: "/about" },
-          { name: dictionary.home.team.heading, path: "/about/doctors" },
+          { name: dg.labels.doctors, path: "/about/doctors" },
           { name: doctor.name, path: `/about/doctors/${doctorId}` },
         ],
       })} />
-      <Container className="flex flex-col gap-10">
-        <DoctorDetails doctor={doctor} content={dictionary.aboutMedical} headingLevel={1} />
-        <InquiryButton variant="primary" className="self-start">
-          {dictionary.home.inquire.primaryCta.label}
-        </InquiryButton>
-      </Container>
-    </Section>
+      <div className="page-head">
+        <div className="container">
+          <ol className="breadcrumb">
+            <li><Link href={localizeHref(locale, "/")}>{dg.labels.home}</Link></li>
+            <li><Link href={localizeHref(locale, "/about/doctors")}>{dg.labels.doctors}</Link></li>
+            <li aria-current="page">{doctor.name}</li>
+          </ol>
+        </div>
+      </div>
+      <div className="section" style={{ paddingTop: 80 }}>
+        <div className="container">
+          <DoctorDetail doctor={doctor} page={dg.doctorsPage} aiExample={dg.labels.aiExample} as="h1" />
+        </div>
+      </div>
+    </>
   );
 }
