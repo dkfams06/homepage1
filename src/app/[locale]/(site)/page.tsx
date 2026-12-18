@@ -22,6 +22,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 const dayNames = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
 /** 홈. 담결성형외과 레퍼런스(docs/reference/damgyeol/index.html)와 같은 순서와 마크업이다. */
+const journeyImages = ["/images/dg/consult-hands.webp", "/images/dg/records.webp", "/images/dg/prep.webp", "/images/dg/recovery.webp"];
+
 export default async function Home({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
@@ -182,6 +184,30 @@ export default async function Home({ params }: Props) {
               </article>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* 5-1. 상담부터 회복까지 사진 */}
+      <section className="section" aria-labelledby="journey-title">
+        <div className="container">
+          <div className="section-head center">
+            <span className="en">{home.journey.en}</span>
+            <h2 id="journey-title">{home.journey.heading}</h2>
+            <p>{home.journey.body}</p>
+          </div>
+          <ol className="journey">
+            {home.journey.steps.map((step, index) => (
+              <li key={step.title}>
+                <figure>
+                  <Img src={journeyImages[index]} alt={step.alt} sizes="(max-width: 900px) 50vw, 25vw" />
+                  <span className="ai-cap">{index === 0 ? home.journey.stockTag : home.journey.aiTag}</span>
+                </figure>
+                <span className="num">{String(index + 1).padStart(2, "0")}</span>
+                <h3>{step.title}</h3>
+                <p>{step.body}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
@@ -361,6 +387,10 @@ export default async function Home({ params }: Props) {
           <div className="info-sec">
             <span className="en">{home.info.visit.en}</span>
             <h3>{home.info.visit.heading}</h3>
+            <figure className="visit-photo">
+              <Img src="/images/dg/lounge.webp" alt={home.journey.loungeAlt} sizes="(max-width: 900px) 100vw, 1100px" />
+              <span className="ai-cap">{home.journey.aiTag}</span>
+            </figure>
             <TodayHours rows={dg.hours} labels={dg.today} initial={home.info.visit.today} caption={home.info.visit.caption} />
             <dl className="visit-info">
               <div>

@@ -1030,6 +1030,36 @@
         "login": "Sign in to view",
         "legal": "Under Article 56 of the Korean Medical Service Act, treatment stories and before-and-after photos are shown only to members. The photo slots on this site are format examples."
       },
+      "journey": {
+        "en": "From consult to recovery",
+        "heading": "From consultation to recovery",
+        "body": "The first consultation, a review of your records, preparation for surgery and recovery all happen in one place.",
+        "aiTag": "AI-generated image",
+        "stockTag": "Sample image",
+        "loungeAlt": "A waiting area with two light gray armchairs and a wooden table",
+        "steps": [
+          {
+            "title": "Consultation",
+            "body": "The chief surgeon listens for 40 minutes, in person.",
+            "alt": "Hands pointing a pen at a form on a consultation desk, and a client's folded hands"
+          },
+          {
+            "title": "Records",
+            "body": "We lay out your previous surgery records and photos and measure again.",
+            "alt": "Navy folders, a caliper, a ruler, a pencil and a sheet with measurement lines on a wooden desk"
+          },
+          {
+            "title": "Preparation",
+            "body": "With four operations a day at most, each one gets the time it needs.",
+            "alt": "Sterile-wrapped instruments and gauze on a stainless tray before surgery"
+          },
+          {
+            "title": "Recovery",
+            "body": "After surgery you rest in a recovery room before going home.",
+            "alt": "A single recovery room by a window, with white linen and a gray blanket"
+          }
+        ]
+      },
       "mood": {
         "en": "LIAN Plastic Surgery",
         "heading": "LIAN’s space and tools",

@@ -5,6 +5,7 @@ const sizes: Record<string, [number, number]> = {
   "stats-or.webp": [2000, 857],
   "doctor-han.webp": [900, 1125],
   "doctor-seo.webp": [900, 1125],
+  "consult-hands.webp": [889, 667],
 };
 
 /** public/images/dg 사진. 크기는 원본 비율을 그대로 쓰고, 화면 배치는 dg.css가 정한다. */
